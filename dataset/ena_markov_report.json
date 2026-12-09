@@ -1,0 +1,390 @@
+{
+  "n_threads": 200,
+  "n_coded_turns": 2459,
+  "n_common_dual_vendor_turns": 2454,
+  "window_size": 4,
+  "turn_level_cross_vendor_irr": {
+    "epistemic_summoning": {
+      "exact_agreement": 0.8655,
+      "cohens_kappa": 0.7007,
+      "krippendorff_alpha": 0.6982
+    },
+    "transactive_challenge": {
+      "exact_agreement": 0.8582,
+      "cohens_kappa": 0.6161,
+      "krippendorff_alpha": 0.6086
+    },
+    "epistemic_scaffolding": {
+      "exact_agreement": 0.9458,
+      "cohens_kappa": 0.7937,
+      "krippendorff_alpha": 0.7936
+    },
+    "crowd_corroboration": {
+      "exact_agreement": 0.9613,
+      "cohens_kappa": 0.6214,
+      "krippendorff_alpha": 0.6211
+    },
+    "meta_epistemic_commentary": {
+      "exact_agreement": 0.8855,
+      "cohens_kappa": 0.4665,
+      "krippendorff_alpha": 0.4515
+    },
+    "ironic_or_playful_framing": {
+      "exact_agreement": 0.8537,
+      "cohens_kappa": 0.6117,
+      "krippendorff_alpha": 0.61
+    },
+    "topaze_reprompt": {
+      "exact_agreement": 0.8985,
+      "cohens_kappa": 0.5069,
+      "krippendorff_alpha": 0.4974
+    },
+    "turn_function": {
+      "exact_agreement": 0.6822,
+      "cohens_kappa": 0.6283,
+      "krippendorff_alpha": 0.6231
+    }
+  },
+  "post_grok_turn_code_prevalence": {
+    "epistemic_summoning": {
+      "breach_pct": 48.9,
+      "intact_pct": 43.4,
+      "chi2": 2.71,
+      "p": 0.09994242609259141,
+      "cramers_v": 0.054
+    },
+    "transactive_challenge": {
+      "breach_pct": 41.8,
+      "intact_pct": 34.3,
+      "chi2": 5.28,
+      "p": 0.021602537690085903,
+      "cramers_v": 0.075
+    },
+    "epistemic_scaffolding": {
+      "breach_pct": 5.8,
+      "intact_pct": 4.8,
+      "chi2": 0.45,
+      "p": 0.5006894897199453,
+      "cramers_v": 0.022
+    },
+    "crowd_corroboration": {
+      "breach_pct": 9.9,
+      "intact_pct": 2.3,
+      "chi2": 21.4,
+      "p": 3.729081015438834e-06,
+      "cramers_v": 0.152
+    },
+    "meta_epistemic_commentary": {
+      "breach_pct": 27.0,
+      "intact_pct": 10.9,
+      "chi2": 36.72,
+      "p": 1.3605587103098564e-09,
+      "cramers_v": 0.199
+    },
+    "ironic_or_playful_framing": {
+      "breach_pct": 31.3,
+      "intact_pct": 27.3,
+      "chi2": 1.75,
+      "p": 0.18619332636765173,
+      "cramers_v": 0.043
+    },
+    "topaze_reprompt": {
+      "breach_pct": 33.5,
+      "intact_pct": 30.1,
+      "chi2": 1.26,
+      "p": 0.26214648899102944,
+      "cramers_v": 0.037
+    }
+  },
+  "ena_projection": {
+    "mr1_breach_mean": 0.0844,
+    "mr1_intact_mean": -0.0844,
+    "mr1_t": 4.701,
+    "mr1_p": 2.5866455971542304e-06,
+    "mr1_cohens_d": 0.665,
+    "mr1_var_pct": 13.57,
+    "svd2_var_pct": 21.61
+  },
+  "ena_top_edge_differences": [
+    {
+      "code_a": "transactive_challenge",
+      "code_b": "meta_epistemic_commentary",
+      "breach_mean": 0.1641,
+      "intact_mean": 0.0838,
+      "diff_breach_minus_intact": 0.0803,
+      "t": 3.642,
+      "p": 0.00027051142178453213,
+      "cohens_d": 0.515
+    },
+    {
+      "code_a": "epistemic_summoning",
+      "code_b": "epistemic_scaffolding",
+      "breach_mean": 0.2538,
+      "intact_mean": 0.3108,
+      "diff_breach_minus_intact": -0.057,
+      "t": -1.758,
+      "p": 0.0787568054009401,
+      "cohens_d": -0.249
+    },
+    {
+      "code_a": "meta_epistemic_commentary",
+      "code_b": "topaze_reprompt",
+      "breach_mean": 0.1027,
+      "intact_mean": 0.0456,
+      "diff_breach_minus_intact": 0.057,
+      "t": 3.949,
+      "p": 7.849731655352289e-05,
+      "cohens_d": 0.558
+    },
+    {
+      "code_a": "epistemic_summoning",
+      "code_b": "meta_epistemic_commentary",
+      "breach_mean": 0.1614,
+      "intact_mean": 0.1055,
+      "diff_breach_minus_intact": 0.0559,
+      "t": 2.391,
+      "p": 0.016794179064853584,
+      "cohens_d": 0.338
+    },
+    {
+      "code_a": "epistemic_summoning",
+      "code_b": "transactive_challenge",
+      "breach_mean": 0.2746,
+      "intact_mean": 0.2226,
+      "diff_breach_minus_intact": 0.052,
+      "t": 1.892,
+      "p": 0.05845321592702627,
+      "cohens_d": 0.268
+    },
+    {
+      "code_a": "transactive_challenge",
+      "code_b": "topaze_reprompt",
+      "breach_mean": 0.2022,
+      "intact_mean": 0.1507,
+      "diff_breach_minus_intact": 0.0515,
+      "t": 2.084,
+      "p": 0.03715522702741248,
+      "cohens_d": 0.295
+    },
+    {
+      "code_a": "transactive_challenge",
+      "code_b": "crowd_corroboration",
+      "breach_mean": 0.0822,
+      "intact_mean": 0.0376,
+      "diff_breach_minus_intact": 0.0447,
+      "t": 2.53,
+      "p": 0.011398277003742152,
+      "cohens_d": 0.358
+    },
+    {
+      "code_a": "epistemic_summoning",
+      "code_b": "crowd_corroboration",
+      "breach_mean": 0.0618,
+      "intact_mean": 0.0275,
+      "diff_breach_minus_intact": 0.0343,
+      "t": 2.492,
+      "p": 0.012696064160467944,
+      "cohens_d": 0.352
+    },
+    {
+      "code_a": "crowd_corroboration",
+      "code_b": "topaze_reprompt",
+      "breach_mean": 0.0393,
+      "intact_mean": 0.0099,
+      "diff_breach_minus_intact": 0.0294,
+      "t": 3.211,
+      "p": 0.0013227363905773057,
+      "cohens_d": 0.454
+    },
+    {
+      "code_a": "crowd_corroboration",
+      "code_b": "meta_epistemic_commentary",
+      "breach_mean": 0.0461,
+      "intact_mean": 0.0196,
+      "diff_breach_minus_intact": 0.0265,
+      "t": 1.955,
+      "p": 0.050581711633134095,
+      "cohens_d": 0.276
+    },
+    {
+      "code_a": "epistemic_scaffolding",
+      "code_b": "meta_epistemic_commentary",
+      "breach_mean": 0.0748,
+      "intact_mean": 0.0529,
+      "diff_breach_minus_intact": 0.022,
+      "t": 1.6,
+      "p": 0.10966285907109177,
+      "cohens_d": 0.226
+    },
+    {
+      "code_a": "epistemic_scaffolding",
+      "code_b": "ironic_or_playful_framing",
+      "breach_mean": 0.1116,
+      "intact_mean": 0.1317,
+      "diff_breach_minus_intact": -0.0201,
+      "t": -0.937,
+      "p": 0.348700929057548,
+      "cohens_d": -0.133
+    },
+    {
+      "code_a": "meta_epistemic_commentary",
+      "code_b": "ironic_or_playful_framing",
+      "breach_mean": 0.1384,
+      "intact_mean": 0.1192,
+      "diff_breach_minus_intact": 0.0192,
+      "t": 0.71,
+      "p": 0.4777175219636507,
+      "cohens_d": 0.1
+    },
+    {
+      "code_a": "transactive_challenge",
+      "code_b": "epistemic_scaffolding",
+      "breach_mean": 0.176,
+      "intact_mean": 0.1939,
+      "diff_breach_minus_intact": -0.0178,
+      "t": -0.661,
+      "p": 0.5082924142694958,
+      "cohens_d": -0.094
+    },
+    {
+      "code_a": "epistemic_scaffolding",
+      "code_b": "topaze_reprompt",
+      "breach_mean": 0.0885,
+      "intact_mean": 0.1038,
+      "diff_breach_minus_intact": -0.0153,
+      "t": -0.956,
+      "p": 0.33912123118218634,
+      "cohens_d": -0.135
+    },
+    {
+      "code_a": "epistemic_summoning",
+      "code_b": "ironic_or_playful_framing",
+      "breach_mean": 0.2647,
+      "intact_mean": 0.2507,
+      "diff_breach_minus_intact": 0.014,
+      "t": 0.391,
+      "p": 0.69553265637967,
+      "cohens_d": 0.055
+    },
+    {
+      "code_a": "ironic_or_playful_framing",
+      "code_b": "topaze_reprompt",
+      "breach_mean": 0.1035,
+      "intact_mean": 0.0902,
+      "diff_breach_minus_intact": 0.0133,
+      "t": 0.751,
+      "p": 0.4527943589617688,
+      "cohens_d": 0.106
+    },
+    {
+      "code_a": "epistemic_summoning",
+      "code_b": "topaze_reprompt",
+      "breach_mean": 0.1951,
+      "intact_mean": 0.187,
+      "diff_breach_minus_intact": 0.0081,
+      "t": 0.311,
+      "p": 0.7556795354284217,
+      "cohens_d": 0.044
+    },
+    {
+      "code_a": "epistemic_scaffolding",
+      "code_b": "crowd_corroboration",
+      "breach_mean": 0.0343,
+      "intact_mean": 0.029,
+      "diff_breach_minus_intact": 0.0053,
+      "t": 0.461,
+      "p": 0.6445413461669753,
+      "cohens_d": 0.065
+    },
+    {
+      "code_a": "crowd_corroboration",
+      "code_b": "ironic_or_playful_framing",
+      "breach_mean": 0.0434,
+      "intact_mean": 0.0385,
+      "diff_breach_minus_intact": 0.0049,
+      "t": 0.319,
+      "p": 0.7493665085531074,
+      "cohens_d": 0.045
+    },
+    {
+      "code_a": "transactive_challenge",
+      "code_b": "ironic_or_playful_framing",
+      "breach_mean": 0.1986,
+      "intact_mean": 0.2021,
+      "diff_breach_minus_intact": -0.0034,
+      "t": -0.11,
+      "p": 0.9121184543388506,
+      "cohens_d": -0.016
+    }
+  ],
+  "markov_from_grok_synthesis": {
+    "chi2": 5.532,
+    "df": 5,
+    "p": 0.35445691925939504,
+    "cramers_v": 0.125,
+    "by_group": {
+      "breach": {
+        "total": 197,
+        "transitions": {
+          "human_repair": {
+            "count": 54,
+            "prob": 0.2741
+          },
+          "ironic_mockery": {
+            "count": 40,
+            "prob": 0.203
+          },
+          "topaze_nudge": {
+            "count": 39,
+            "prob": 0.198
+          },
+          "authority_endorsement": {
+            "count": 15,
+            "prob": 0.0761
+          },
+          "grok_invocation": {
+            "count": 30,
+            "prob": 0.1523
+          },
+          "other": {
+            "count": 19,
+            "prob": 0.0964
+          }
+        }
+      },
+      "intact": {
+        "total": 157,
+        "transitions": {
+          "human_repair": {
+            "count": 28,
+            "prob": 0.1783
+          },
+          "ironic_mockery": {
+            "count": 39,
+            "prob": 0.2484
+          },
+          "topaze_nudge": {
+            "count": 34,
+            "prob": 0.2166
+          },
+          "authority_endorsement": {
+            "count": 11,
+            "prob": 0.0701
+          },
+          "grok_invocation": {
+            "count": 24,
+            "prob": 0.1529
+          },
+          "other": {
+            "count": 21,
+            "prob": 0.1338
+          }
+        }
+      }
+    }
+  },
+  "figures": [
+    "figures\\fig5_ena_subtracted_network.png",
+    "figures\\fig6_markov_post_grok_transitions.png"
+  ]
+}

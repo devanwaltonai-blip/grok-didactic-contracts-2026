@@ -1,0 +1,315 @@
+# Systematic Multi-Epoch × Multi-Domain Factorial Sampling Matrix
+# Target addition: +520 matured threads across 4 non-overlapping 2026 epochs × 5 epistemic domains
+# + 4-epoch unfiltered baseline control + 4-epoch pushback/Topaze enriched strata.
+# Combined with Waves 1-2 (~279 threads), yields a tractable ~800-thread longitudinal, cross-domain corpus.
+
+strata:
+  # =========================================================================
+  # AXIS A: UNFILTERED BASELINE CONTROL (4 Epochs × 30 = 120 threads)
+  # =========================================================================
+  - name: baseline_2026_05
+    epoch: "2026-05"
+    domain: "unfiltered_baseline"
+    sampling_mode: "baseline_control"
+    description: "Unfiltered @grok direct replies with onlooker uptake (May 2026)"
+    query: "from:grok filter:replies min_replies:2 lang:en since:2026-05-01 until:2026-05-20"
+    query_type: Latest
+    max_pages: 4
+    target_threads: 30
+
+  - name: baseline_2026_07
+    epoch: "2026-07"
+    domain: "unfiltered_baseline"
+    sampling_mode: "baseline_control"
+    description: "Unfiltered @grok direct replies with onlooker uptake (July 2026)"
+    query: "from:grok filter:replies min_replies:2 lang:en since:2026-07-01 until:2026-07-20"
+    query_type: Latest
+    max_pages: 4
+    target_threads: 30
+
+  - name: baseline_2026_09
+    epoch: "2026-09"
+    domain: "unfiltered_baseline"
+    sampling_mode: "baseline_control"
+    description: "Unfiltered @grok direct replies with onlooker uptake (Sept 2026)"
+    query: "from:grok filter:replies min_replies:2 lang:en since:2026-09-01 until:2026-09-20"
+    query_type: Latest
+    max_pages: 4
+    target_threads: 30
+
+  - name: baseline_2026_11
+    epoch: "2026-11"
+    domain: "unfiltered_baseline"
+    sampling_mode: "baseline_control"
+    description: "Unfiltered @grok direct replies with onlooker uptake (Nov 2026)"
+    query: "from:grok filter:replies min_replies:2 lang:en since:2026-11-10 until:2026-12-01"
+    query_type: Latest
+    max_pages: 4
+    target_threads: 30
+
+  # =========================================================================
+  # AXIS B: DOMAIN 1 — STEM, MATH & SCIENCE (4 Epochs × 15 = 60 threads)
+  # =========================================================================
+  - name: stem_science_2026_05
+    epoch: "2026-05"
+    domain: "stem_science"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "STEM/math/science @grok invocations (May 2026)"
+    query: '"@grok" (math OR physics OR biology OR chemistry OR space OR climate OR quantum OR equation OR statistics OR science) min_replies:2 -is:retweet lang:en since:2026-05-01 until:2026-05-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: stem_science_2026_07
+    epoch: "2026-07"
+    domain: "stem_science"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "STEM/math/science @grok invocations (July 2026)"
+    query: '"@grok" (math OR physics OR biology OR chemistry OR space OR climate OR quantum OR equation OR statistics OR science) min_replies:2 -is:retweet lang:en since:2026-07-01 until:2026-07-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: stem_science_2026_09
+    epoch: "2026-09"
+    domain: "stem_science"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "STEM/math/science @grok invocations (Sept 2026)"
+    query: '"@grok" (math OR physics OR biology OR chemistry OR space OR climate OR quantum OR equation OR statistics OR science) min_replies:2 -is:retweet lang:en since:2026-09-01 until:2026-09-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: stem_science_2026_11
+    epoch: "2026-11"
+    domain: "stem_science"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "STEM/math/science @grok invocations (Nov 2026)"
+    query: '"@grok" (math OR physics OR biology OR chemistry OR space OR climate OR quantum OR equation OR statistics OR science) min_replies:2 -is:retweet lang:en since:2026-11-10 until:2026-12-01'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  # =========================================================================
+  # AXIS B: DOMAIN 2 — HEALTH & MEDICINE (4 Epochs × 15 = 60 threads)
+  # =========================================================================
+  - name: health_medicine_2026_05
+    epoch: "2026-05"
+    domain: "health_medicine"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "Health/medicine @grok invocations (May 2026)"
+    query: '"@grok" (medical OR vaccine OR nutrition OR doctor OR symptoms OR clinical OR health OR study) min_replies:2 -is:retweet lang:en since:2026-05-01 until:2026-05-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: health_medicine_2026_07
+    epoch: "2026-07"
+    domain: "health_medicine"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "Health/medicine @grok invocations (July 2026)"
+    query: '"@grok" (medical OR vaccine OR nutrition OR doctor OR symptoms OR clinical OR health OR study) min_replies:2 -is:retweet lang:en since:2026-07-01 until:2026-07-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: health_medicine_2026_09
+    epoch: "2026-09"
+    domain: "health_medicine"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "Health/medicine @grok invocations (Sept 2026)"
+    query: '"@grok" (medical OR vaccine OR nutrition OR doctor OR symptoms OR clinical OR health OR study) min_replies:2 -is:retweet lang:en since:2026-09-01 until:2026-09-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: health_medicine_2026_11
+    epoch: "2026-11"
+    domain: "health_medicine"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "Health/medicine @grok invocations (Nov 2026)"
+    query: '"@grok" (medical OR vaccine OR nutrition OR doctor OR symptoms OR clinical OR health OR study) min_replies:2 -is:retweet lang:en since:2026-11-10 until:2026-12-01'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  # =========================================================================
+  # AXIS B: DOMAIN 3 — HISTORY, LAW & CULTURE (4 Epochs × 15 = 60 threads)
+  # =========================================================================
+  - name: history_law_2026_05
+    epoch: "2026-05"
+    domain: "history_law_culture"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "History/law/culture @grok invocations (May 2026)"
+    query: '"@grok" (history OR historical OR law OR legal OR court OR constitution OR quote OR book OR film) min_replies:2 -is:retweet lang:en since:2026-05-01 until:2026-05-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: history_law_2026_07
+    epoch: "2026-07"
+    domain: "history_law_culture"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "History/law/culture @grok invocations (July 2026)"
+    query: '"@grok" (history OR historical OR law OR legal OR court OR constitution OR quote OR book OR film) min_replies:2 -is:retweet lang:en since:2026-07-01 until:2026-07-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: history_law_2026_09
+    epoch: "2026-09"
+    domain: "history_law_culture"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "History/law/culture @grok invocations (Sept 2026)"
+    query: '"@grok" (history OR historical OR law OR legal OR court OR constitution OR quote OR book OR film) min_replies:2 -is:retweet lang:en since:2026-09-01 until:2026-09-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: history_law_2026_11
+    epoch: "2026-11"
+    domain: "history_law_culture"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "History/law/culture @grok invocations (Nov 2026)"
+    query: '"@grok" (history OR historical OR law OR legal OR court OR constitution OR quote OR book OR film) min_replies:2 -is:retweet lang:en since:2026-11-10 until:2026-12-01'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  # =========================================================================
+  # AXIS B: DOMAIN 4 — TECH, AI & ECONOMICS (4 Epochs × 15 = 60 threads)
+  # =========================================================================
+  - name: tech_econ_2026_05
+    epoch: "2026-05"
+    domain: "tech_ai_economics"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "Tech/AI/economics @grok invocations (May 2026)"
+    query: '"@grok" (software OR code OR algorithm OR bitcoin OR inflation OR economy OR GDP OR stock OR "AI generated") min_replies:2 -is:retweet lang:en since:2026-05-01 until:2026-05-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: tech_econ_2026_07
+    epoch: "2026-07"
+    domain: "tech_ai_economics"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "Tech/AI/economics @grok invocations (July 2026)"
+    query: '"@grok" (software OR code OR algorithm OR bitcoin OR inflation OR economy OR GDP OR stock OR "AI generated") min_replies:2 -is:retweet lang:en since:2026-07-01 until:2026-07-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: tech_econ_2026_09
+    epoch: "2026-09"
+    domain: "tech_ai_economics"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "Tech/AI/economics @grok invocations (Sept 2026)"
+    query: '"@grok" (software OR code OR algorithm OR bitcoin OR inflation OR economy OR GDP OR stock OR "AI generated") min_replies:2 -is:retweet lang:en since:2026-09-01 until:2026-09-20'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  - name: tech_econ_2026_11
+    epoch: "2026-11"
+    domain: "tech_ai_economics"
+    sampling_mode: "domain_inquiry_arbitration"
+    description: "Tech/AI/economics @grok invocations (Nov 2026)"
+    query: '"@grok" (software OR code OR algorithm OR bitcoin OR inflation OR economy OR GDP OR stock OR "AI generated") min_replies:2 -is:retweet lang:en since:2026-11-10 until:2026-12-01'
+    query_type: Top
+    max_pages: 3
+    target_threads: 15
+
+  # =========================================================================
+  # AXIS B: DOMAIN 5 — SATIRE, MEMES & ABSURDITY (4 Epochs × 15 = 60 threads)
+  # =========================================================================
+  - name: satire_memes_2026_05
+    epoch: "2026-05"
+    domain: "satire_memes_absurdity"
+    sampling_mode: "satire_absurdity_enriched"
+    description: "Satire/meme/absurd-premise @grok threads (May 2026)"
+    query: '("@grok" OR to:grok) (satire OR sarcasm OR joke OR parody OR meme OR whoosh OR shitpost OR "making things up") min_replies:2 -is:retweet lang:en since:2026-05-01 until:2026-05-20'
+    query_type: Top
+    max_pages: 4
+    target_threads: 15
+
+  - name: satire_memes_2026_07
+    epoch: "2026-07"
+    domain: "satire_memes_absurdity"
+    sampling_mode: "satire_absurdity_enriched"
+    description: "Satire/meme/absurd-premise @grok threads (July 2026)"
+    query: '("@grok" OR to:grok) (satire OR sarcasm OR joke OR parody OR meme OR whoosh OR shitpost OR "making things up") min_replies:2 -is:retweet lang:en since:2026-07-01 until:2026-07-20'
+    query_type: Top
+    max_pages: 4
+    target_threads: 15
+
+  - name: satire_memes_2026_09
+    epoch: "2026-09"
+    domain: "satire_memes_absurdity"
+    sampling_mode: "satire_absurdity_enriched"
+    description: "Satire/meme/absurd-premise @grok threads (Sept 2026)"
+    query: '("@grok" OR to:grok) (satire OR sarcasm OR joke OR parody OR meme OR whoosh OR shitpost OR "making things up") min_replies:2 -is:retweet lang:en since:2026-09-01 until:2026-09-20'
+    query_type: Top
+    max_pages: 4
+    target_threads: 15
+
+  - name: satire_memes_2026_11
+    epoch: "2026-11"
+    domain: "satire_memes_absurdity"
+    sampling_mode: "satire_absurdity_enriched"
+    description: "Satire/meme/absurd-premise @grok threads (Nov 2026)"
+    query: '("@grok" OR to:grok) (satire OR sarcasm OR joke OR parody OR meme OR whoosh OR shitpost OR "making things up") min_replies:2 -is:retweet lang:en since:2026-11-10 until:2026-12-01'
+    query_type: Top
+    max_pages: 4
+    target_threads: 15
+
+  # =========================================================================
+  # AXIS C: PUSHBACK / TOPAZE-ENRICHED ACROSS EPOCHS (4 Epochs × 25 = 100 threads)
+  # =========================================================================
+  - name: pushback_2026_05
+    epoch: "2026-05"
+    domain: "cross_domain_pushback"
+    sampling_mode: "breach_pushback_enriched"
+    description: "Direct pushback/Topaze nudging on @grok (May 2026)"
+    query: 'to:grok ("you hallucinated" OR "that is wrong" OR "not true" OR "made that up" OR "try again" OR "be honest" OR "stop lying" OR "you are wrong") min_replies:1 -is:retweet lang:en since:2026-05-01 until:2026-05-20'
+    query_type: Top
+    max_pages: 4
+    target_threads: 25
+
+  - name: pushback_2026_07
+    epoch: "2026-07"
+    domain: "cross_domain_pushback"
+    sampling_mode: "breach_pushback_enriched"
+    description: "Direct pushback/Topaze nudging on @grok (July 2026)"
+    query: 'to:grok ("you hallucinated" OR "that is wrong" OR "not true" OR "made that up" OR "try again" OR "be honest" OR "stop lying" OR "you are wrong") min_replies:1 -is:retweet lang:en since:2026-07-01 until:2026-07-20'
+    query_type: Top
+    max_pages: 4
+    target_threads: 25
+
+  - name: pushback_2026_09
+    epoch: "2026-09"
+    domain: "cross_domain_pushback"
+    sampling_mode: "breach_pushback_enriched"
+    description: "Direct pushback/Topaze nudging on @grok (Sept 2026)"
+    query: 'to:grok ("you hallucinated" OR "that is wrong" OR "not true" OR "made that up" OR "try again" OR "be honest" OR "stop lying" OR "you are wrong") min_replies:1 -is:retweet lang:en since:2026-09-01 until:2026-09-20'
+    query_type: Top
+    max_pages: 4
+    target_threads: 25
+
+  - name: pushback_2026_11
+    epoch: "2026-11"
+    domain: "cross_domain_pushback"
+    sampling_mode: "breach_pushback_enriched"
+    description: "Direct pushback/Topaze nudging on @grok (Nov 2026)"
+    query: 'to:grok ("you hallucinated" OR "that is wrong" OR "not true" OR "made that up" OR "try again" OR "be honest" OR "stop lying" OR "you are wrong") min_replies:1 -is:retweet lang:en since:2026-11-10 until:2026-12-01'
+    query_type: Top
+    max_pages: 4
+    target_threads: 25
+
+collection_limits:
+  max_replies_per_thread: 35
+  max_reply_pages_per_thread: 1
+  min_turns_per_thread: 3
+  require_grok_reply: true
+  min_age_days: 0
+  include_quoted_tweets: true
+  request_delay_seconds: 0.12

@@ -1,0 +1,54 @@
+# Wave 2 Multi-Week Full-Study Sampling Plan (Target: 400 matured threads in data/study.sqlite)
+#
+# Methodological strengths for JLS / ijCSCL / JEDM / LAK:
+#   1. Multi-week temporal diversity (Nov 15 - Dec 5, 2026) prevents single-day news-cycle confounding.
+#   2. Combines `Latest` (mundane everyday usage) + `Top` (high-visibility public sensemaking) across strata.
+#   3. Adds dedicated 5th stratum (`satire_absurdity_and_meme_bait`) to capture Brousseau's
+#      "Age of the Captain" / absurd synthesis breakdowns alongside Topaze pushback & baseline controls.
+#   4. Unfiltered `grok_replies_baseline` (100 threads = 25% of corpus) controls for selection bias.
+#   5. All threads require >= 1 @grok reply (`require_grok_reply: true`), >= 3 turns, and >= 48h maturity.
+
+strata:
+  - name: public_arbitration_factcheck
+    description: "Users summoning @grok to verify truth or settle disputes (multi-week Top + Latest)"
+    query: '("@grok is this true" OR "@grok is this real" OR "@grok fact check" OR "@grok verify") min_replies:3 -is:retweet lang:en since:2026-11-15 until:2026-12-05'
+    query_type: Top
+    max_pages: 8
+    target_threads: 80
+
+  - name: explanation_and_sensemaking
+    description: "Users summoning @grok to explain posts, charts, memes, or concepts (multi-week)"
+    query: '("@grok explain" OR "@grok what does this mean" OR "@grok context" OR "@grok eli5") min_replies:3 -is:retweet lang:en since:2026-11-15 until:2026-12-05'
+    query_type: Top
+    max_pages: 8
+    target_threads: 80
+
+  - name: grok_replies_baseline
+    description: "Unfiltered baseline sample of direct replies authored by @grok across multiple weeks"
+    query: "from:grok filter:replies min_replies:3 lang:en since:2026-11-15 until:2026-12-05"
+    query_type: Top
+    max_pages: 10
+    target_threads: 100
+
+  - name: breach_and_pushback_enriched
+    description: "Threads where users challenge @grok, call out hallucinations, or apply Topaze nudging"
+    query: 'to:grok ("you hallucinated" OR "that is wrong" OR "not true" OR "made that up" OR "try again" OR "be honest" OR "stop lying" OR "you are wrong" OR "hallucinating") min_replies:2 -is:retweet lang:en since:2026-11-15 until:2026-12-05'
+    query_type: Top
+    max_pages: 8
+    target_threads: 80
+
+  - name: satire_absurdity_and_meme_bait
+    description: "Satirical, ironic, or absurd-premise threads targeting Brousseau Age-of-the-Captain syntheses"
+    query: '("@grok" OR to:grok) ("satire" OR "sarcasm" OR "it is a joke" OR "whoosh" OR "parody" OR "nonsense" OR "shitpost" OR "making things up") min_replies:2 -is:retweet lang:en since:2026-11-15 until:2026-12-05'
+    query_type: Top
+    max_pages: 8
+    target_threads: 60
+
+collection_limits:
+  max_replies_per_thread: 40
+  max_reply_pages_per_thread: 1
+  min_turns_per_thread: 3
+  require_grok_reply: true
+  min_age_days: 2
+  include_quoted_tweets: true
+  request_delay_seconds: 0.15

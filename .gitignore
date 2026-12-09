@@ -1,0 +1,30 @@
+# Secrets & environment
+.env
+.env.local
+*.key
+*.pem
+
+# Raw SQLite databases & raw non-deidentified exports (root /data/ only — keep /docs/data/)
+/data/
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+
+# Unpublished blinded manuscript drafts
+manuscript/
+
+# Preliminary exploratory figures (keep figures/pub/ and docs/assets/)
+figures/*.png
+figures/*.pdf
+
+# Python & IDE artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db

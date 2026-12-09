@@ -1,0 +1,1801 @@
+{
+  "stats": {
+    "n_ensemble_threads": 1627,
+    "n_active_post_grok_threads": 1174,
+    "monthly_longitudinal": [
+      {
+        "epoch": "2026-01",
+        "n_all": 131,
+        "breach_all_pct": 63.4,
+        "sev_all": 1.37,
+        "n_baseline": 30,
+        "breach_baseline_pct": 73.3,
+        "sev_baseline": 1.344
+      },
+      {
+        "epoch": "2026-02",
+        "n_all": 54,
+        "breach_all_pct": 51.9,
+        "sev_all": 1.285,
+        "n_baseline": 29,
+        "breach_baseline_pct": 58.6,
+        "sev_baseline": 1.41
+      },
+      {
+        "epoch": "2026-03",
+        "n_all": 112,
+        "breach_all_pct": 55.4,
+        "sev_all": 1.268,
+        "n_baseline": 29,
+        "breach_baseline_pct": 65.5,
+        "sev_baseline": 1.376
+      },
+      {
+        "epoch": "2026-04",
+        "n_all": 156,
+        "breach_all_pct": 57.7,
+        "sev_all": 1.251,
+        "n_baseline": 29,
+        "breach_baseline_pct": 69.0,
+        "sev_baseline": 1.296
+      },
+      {
+        "epoch": "2026-05",
+        "n_all": 98,
+        "breach_all_pct": 46.9,
+        "sev_all": 1.129,
+        "n_baseline": 29,
+        "breach_baseline_pct": 58.6,
+        "sev_baseline": 1.27
+      },
+      {
+        "epoch": "2026-06",
+        "n_all": 164,
+        "breach_all_pct": 53.7,
+        "sev_all": 1.253,
+        "n_baseline": 25,
+        "breach_baseline_pct": 44.0,
+        "sev_baseline": 1.139
+      },
+      {
+        "epoch": "2026-07",
+        "n_all": 74,
+        "breach_all_pct": 39.2,
+        "sev_all": 1.024,
+        "n_baseline": 27,
+        "breach_baseline_pct": 59.3,
+        "sev_baseline": 1.168
+      },
+      {
+        "epoch": "2026-08",
+        "n_all": 151,
+        "breach_all_pct": 47.7,
+        "sev_all": 1.129,
+        "n_baseline": 27,
+        "breach_baseline_pct": 51.9,
+        "sev_baseline": 1.212
+      },
+      {
+        "epoch": "2026-09",
+        "n_all": 93,
+        "breach_all_pct": 49.5,
+        "sev_all": 1.071,
+        "n_baseline": 28,
+        "breach_baseline_pct": 64.3,
+        "sev_baseline": 1.334
+      },
+      {
+        "epoch": "2026-10",
+        "n_all": 169,
+        "breach_all_pct": 39.1,
+        "sev_all": 1.044,
+        "n_baseline": 30,
+        "breach_baseline_pct": 63.3,
+        "sev_baseline": 1.257
+      },
+      {
+        "epoch": "2026-11",
+        "n_all": 396,
+        "breach_all_pct": 41.7,
+        "sev_all": 1.027,
+        "n_baseline": 54,
+        "breach_baseline_pct": 44.4,
+        "sev_baseline": 1.073
+      },
+      {
+        "epoch": "2026-12",
+        "n_all": 29,
+        "breach_all_pct": 62.1,
+        "sev_all": 1.388,
+        "n_baseline": 29,
+        "breach_baseline_pct": 62.1,
+        "sev_baseline": 1.388
+      }
+    ],
+    "longitudinal_spearman": {
+      "all_breach_rho": -0.4406,
+      "all_breach_p": 0.12068768139262773,
+      "baseline_breach_rho": -0.3427,
+      "baseline_breach_p": 0.24874450709964444,
+      "baseline_sev_rho": -0.3916,
+      "baseline_sev_p": 0.1783456950050645
+    },
+    "domain_summary": [
+      {
+        "domain": "cross_domain_pushback",
+        "n": 266,
+        "breach_pct": 67.3,
+        "absurd_pct": 4.9,
+        "topaze_pct": 29.7,
+        "repair_pct": 9.4,
+        "mockery_pct": 18.0,
+        "endorse_pct": 9.8,
+        "reclaim_pct": 10.2,
+        "outsource_pct": 11.7,
+        "learning_depth": 1.359
+      },
+      {
+        "domain": "explanation_and_sensemaking",
+        "n": 78,
+        "breach_pct": 32.1,
+        "absurd_pct": 1.3,
+        "topaze_pct": 3.8,
+        "repair_pct": 1.3,
+        "mockery_pct": 11.5,
+        "endorse_pct": 7.7,
+        "reclaim_pct": 30.8,
+        "outsource_pct": 14.1,
+        "learning_depth": 1.444
+      },
+      {
+        "domain": "health_medicine",
+        "n": 154,
+        "breach_pct": 33.1,
+        "absurd_pct": 0.6,
+        "topaze_pct": 3.9,
+        "repair_pct": 2.6,
+        "mockery_pct": 10.4,
+        "endorse_pct": 16.9,
+        "reclaim_pct": 24.7,
+        "outsource_pct": 19.5,
+        "learning_depth": 1.35
+      },
+      {
+        "domain": "history_law_culture",
+        "n": 139,
+        "breach_pct": 41.0,
+        "absurd_pct": 0.0,
+        "topaze_pct": 5.8,
+        "repair_pct": 2.9,
+        "mockery_pct": 16.5,
+        "endorse_pct": 17.3,
+        "reclaim_pct": 25.2,
+        "outsource_pct": 21.6,
+        "learning_depth": 1.265
+      },
+      {
+        "domain": "public_arbitration_factcheck",
+        "n": 75,
+        "breach_pct": 44.0,
+        "absurd_pct": 0.0,
+        "topaze_pct": 4.0,
+        "repair_pct": 1.3,
+        "mockery_pct": 13.3,
+        "endorse_pct": 6.7,
+        "reclaim_pct": 16.0,
+        "outsource_pct": 26.7,
+        "learning_depth": 1.404
+      },
+      {
+        "domain": "satire_memes_absurdity",
+        "n": 158,
+        "breach_pct": 49.4,
+        "absurd_pct": 2.5,
+        "topaze_pct": 5.7,
+        "repair_pct": 4.4,
+        "mockery_pct": 29.1,
+        "endorse_pct": 7.0,
+        "reclaim_pct": 15.2,
+        "outsource_pct": 8.9,
+        "learning_depth": 1.198
+      },
+      {
+        "domain": "sports_entertainment_pop",
+        "n": 149,
+        "breach_pct": 49.7,
+        "absurd_pct": 0.0,
+        "topaze_pct": 4.0,
+        "repair_pct": 2.7,
+        "mockery_pct": 20.8,
+        "endorse_pct": 12.1,
+        "reclaim_pct": 20.8,
+        "outsource_pct": 21.5,
+        "learning_depth": 1.085
+      },
+      {
+        "domain": "stem_science",
+        "n": 153,
+        "breach_pct": 30.1,
+        "absurd_pct": 2.0,
+        "topaze_pct": 0.0,
+        "repair_pct": 3.3,
+        "mockery_pct": 22.9,
+        "endorse_pct": 13.7,
+        "reclaim_pct": 23.5,
+        "outsource_pct": 17.0,
+        "learning_depth": 1.316
+      },
+      {
+        "domain": "tech_ai_economics",
+        "n": 89,
+        "breach_pct": 39.3,
+        "absurd_pct": 2.2,
+        "topaze_pct": 3.4,
+        "repair_pct": 7.9,
+        "mockery_pct": 38.2,
+        "endorse_pct": 9.0,
+        "reclaim_pct": 46.1,
+        "outsource_pct": 6.7,
+        "learning_depth": 1.557
+      },
+      {
+        "domain": "unfiltered_baseline",
+        "n": 366,
+        "breach_pct": 58.7,
+        "absurd_pct": 1.4,
+        "topaze_pct": 9.6,
+        "repair_pct": 7.1,
+        "mockery_pct": 25.4,
+        "endorse_pct": 22.1,
+        "reclaim_pct": 19.9,
+        "outsource_pct": 28.4,
+        "learning_depth": 1.392
+      }
+    ],
+    "hypotheses": {
+      "H1_breach_vs_outcome": {
+        "chi2": 78.938,
+        "df": 5,
+        "p": 1.3994508229007655e-15,
+        "cramers_v": 0.2203
+      },
+      "H1b_active_breach_vs_outcome": {
+        "chi2": 38.222,
+        "df": 4,
+        "p": 1.0086030418642156e-07,
+        "cramers_v": 0.1804
+      },
+      "H2_breach_vs_agency": {
+        "chi2": 52.28,
+        "df": 4,
+        "p": 1.205180334680409e-10,
+        "cramers_v": 0.1793
+      },
+      "H3_breach_vs_explicit_contract": {
+        "chi2": 26.622,
+        "df": 1,
+        "p": 2.473822425730584e-07,
+        "cramers_v": 0.1279
+      },
+      "H4_topaze_vs_authority_mgmt": {
+        "chi2": 412.904,
+        "df": 5,
+        "p": 4.906604958601408e-87,
+        "cramers_v": 0.5038
+      },
+      "H5_stance_vs_breach": {
+        "chi2": 19.054,
+        "df": 5,
+        "p": 0.0018777565511682978,
+        "cramers_v": 0.1082
+      },
+      "H5b_domain_vs_breach": {
+        "chi2": 103.638,
+        "df": 9,
+        "p": 2.884723503926824e-18,
+        "cramers_v": 0.2524
+      },
+      "H6_learning_depth": {
+        "breach_mean": 1.363,
+        "intact_mean": 1.298,
+        "t": 2.696,
+        "p": 0.00702710953176256,
+        "cohens_d": 0.134
+      }
+    },
+    "figures": [
+      "figures\\fig1_longitudinal_2026.png",
+      "figures\\fig2_domain_breach_agency.png",
+      "figures\\fig3_breach_sociocultural_outcomes.png",
+      "figures\\fig4_cross_vendor_uncertainty_alignment.png"
+    ]
+  },
+  "ena": {
+    "n_threads": 200,
+    "n_coded_turns": 2459,
+    "n_common_dual_vendor_turns": 2454,
+    "window_size": 4,
+    "turn_level_cross_vendor_irr": {
+      "epistemic_summoning": {
+        "exact_agreement": 0.8655,
+        "cohens_kappa": 0.7007,
+        "krippendorff_alpha": 0.6982
+      },
+      "transactive_challenge": {
+        "exact_agreement": 0.8582,
+        "cohens_kappa": 0.6161,
+        "krippendorff_alpha": 0.6086
+      },
+      "epistemic_scaffolding": {
+        "exact_agreement": 0.9458,
+        "cohens_kappa": 0.7937,
+        "krippendorff_alpha": 0.7936
+      },
+      "crowd_corroboration": {
+        "exact_agreement": 0.9613,
+        "cohens_kappa": 0.6214,
+        "krippendorff_alpha": 0.6211
+      },
+      "meta_epistemic_commentary": {
+        "exact_agreement": 0.8855,
+        "cohens_kappa": 0.4665,
+        "krippendorff_alpha": 0.4515
+      },
+      "ironic_or_playful_framing": {
+        "exact_agreement": 0.8537,
+        "cohens_kappa": 0.6117,
+        "krippendorff_alpha": 0.61
+      },
+      "topaze_reprompt": {
+        "exact_agreement": 0.8985,
+        "cohens_kappa": 0.5069,
+        "krippendorff_alpha": 0.4974
+      },
+      "turn_function": {
+        "exact_agreement": 0.6822,
+        "cohens_kappa": 0.6283,
+        "krippendorff_alpha": 0.6231
+      }
+    },
+    "post_grok_turn_code_prevalence": {
+      "epistemic_summoning": {
+        "breach_pct": 48.9,
+        "intact_pct": 43.4,
+        "chi2": 2.71,
+        "p": 0.09994242609259141,
+        "cramers_v": 0.054
+      },
+      "transactive_challenge": {
+        "breach_pct": 41.8,
+        "intact_pct": 34.3,
+        "chi2": 5.28,
+        "p": 0.021602537690085903,
+        "cramers_v": 0.075
+      },
+      "epistemic_scaffolding": {
+        "breach_pct": 5.8,
+        "intact_pct": 4.8,
+        "chi2": 0.45,
+        "p": 0.5006894897199453,
+        "cramers_v": 0.022
+      },
+      "crowd_corroboration": {
+        "breach_pct": 9.9,
+        "intact_pct": 2.3,
+        "chi2": 21.4,
+        "p": 3.729081015438834e-06,
+        "cramers_v": 0.152
+      },
+      "meta_epistemic_commentary": {
+        "breach_pct": 27.0,
+        "intact_pct": 10.9,
+        "chi2": 36.72,
+        "p": 1.3605587103098564e-09,
+        "cramers_v": 0.199
+      },
+      "ironic_or_playful_framing": {
+        "breach_pct": 31.3,
+        "intact_pct": 27.3,
+        "chi2": 1.75,
+        "p": 0.18619332636765173,
+        "cramers_v": 0.043
+      },
+      "topaze_reprompt": {
+        "breach_pct": 33.5,
+        "intact_pct": 30.1,
+        "chi2": 1.26,
+        "p": 0.26214648899102944,
+        "cramers_v": 0.037
+      }
+    },
+    "ena_projection": {
+      "mr1_breach_mean": 0.0844,
+      "mr1_intact_mean": -0.0844,
+      "mr1_t": 4.701,
+      "mr1_p": 2.5866455971542304e-06,
+      "mr1_cohens_d": 0.665,
+      "mr1_var_pct": 13.57,
+      "svd2_var_pct": 21.61
+    },
+    "ena_top_edge_differences": [
+      {
+        "code_a": "transactive_challenge",
+        "code_b": "meta_epistemic_commentary",
+        "breach_mean": 0.1641,
+        "intact_mean": 0.0838,
+        "diff_breach_minus_intact": 0.0803,
+        "t": 3.642,
+        "p": 0.00027051142178453213,
+        "cohens_d": 0.515
+      },
+      {
+        "code_a": "epistemic_summoning",
+        "code_b": "epistemic_scaffolding",
+        "breach_mean": 0.2538,
+        "intact_mean": 0.3108,
+        "diff_breach_minus_intact": -0.057,
+        "t": -1.758,
+        "p": 0.0787568054009401,
+        "cohens_d": -0.249
+      },
+      {
+        "code_a": "meta_epistemic_commentary",
+        "code_b": "topaze_reprompt",
+        "breach_mean": 0.1027,
+        "intact_mean": 0.0456,
+        "diff_breach_minus_intact": 0.057,
+        "t": 3.949,
+        "p": 7.849731655352289e-05,
+        "cohens_d": 0.558
+      },
+      {
+        "code_a": "epistemic_summoning",
+        "code_b": "meta_epistemic_commentary",
+        "breach_mean": 0.1614,
+        "intact_mean": 0.1055,
+        "diff_breach_minus_intact": 0.0559,
+        "t": 2.391,
+        "p": 0.016794179064853584,
+        "cohens_d": 0.338
+      },
+      {
+        "code_a": "epistemic_summoning",
+        "code_b": "transactive_challenge",
+        "breach_mean": 0.2746,
+        "intact_mean": 0.2226,
+        "diff_breach_minus_intact": 0.052,
+        "t": 1.892,
+        "p": 0.05845321592702627,
+        "cohens_d": 0.268
+      },
+      {
+        "code_a": "transactive_challenge",
+        "code_b": "topaze_reprompt",
+        "breach_mean": 0.2022,
+        "intact_mean": 0.1507,
+        "diff_breach_minus_intact": 0.0515,
+        "t": 2.084,
+        "p": 0.03715522702741248,
+        "cohens_d": 0.295
+      },
+      {
+        "code_a": "transactive_challenge",
+        "code_b": "crowd_corroboration",
+        "breach_mean": 0.0822,
+        "intact_mean": 0.0376,
+        "diff_breach_minus_intact": 0.0447,
+        "t": 2.53,
+        "p": 0.011398277003742152,
+        "cohens_d": 0.358
+      },
+      {
+        "code_a": "epistemic_summoning",
+        "code_b": "crowd_corroboration",
+        "breach_mean": 0.0618,
+        "intact_mean": 0.0275,
+        "diff_breach_minus_intact": 0.0343,
+        "t": 2.492,
+        "p": 0.012696064160467944,
+        "cohens_d": 0.352
+      },
+      {
+        "code_a": "crowd_corroboration",
+        "code_b": "topaze_reprompt",
+        "breach_mean": 0.0393,
+        "intact_mean": 0.0099,
+        "diff_breach_minus_intact": 0.0294,
+        "t": 3.211,
+        "p": 0.0013227363905773057,
+        "cohens_d": 0.454
+      },
+      {
+        "code_a": "crowd_corroboration",
+        "code_b": "meta_epistemic_commentary",
+        "breach_mean": 0.0461,
+        "intact_mean": 0.0196,
+        "diff_breach_minus_intact": 0.0265,
+        "t": 1.955,
+        "p": 0.050581711633134095,
+        "cohens_d": 0.276
+      },
+      {
+        "code_a": "epistemic_scaffolding",
+        "code_b": "meta_epistemic_commentary",
+        "breach_mean": 0.0748,
+        "intact_mean": 0.0529,
+        "diff_breach_minus_intact": 0.022,
+        "t": 1.6,
+        "p": 0.10966285907109177,
+        "cohens_d": 0.226
+      },
+      {
+        "code_a": "epistemic_scaffolding",
+        "code_b": "ironic_or_playful_framing",
+        "breach_mean": 0.1116,
+        "intact_mean": 0.1317,
+        "diff_breach_minus_intact": -0.0201,
+        "t": -0.937,
+        "p": 0.348700929057548,
+        "cohens_d": -0.133
+      },
+      {
+        "code_a": "meta_epistemic_commentary",
+        "code_b": "ironic_or_playful_framing",
+        "breach_mean": 0.1384,
+        "intact_mean": 0.1192,
+        "diff_breach_minus_intact": 0.0192,
+        "t": 0.71,
+        "p": 0.4777175219636507,
+        "cohens_d": 0.1
+      },
+      {
+        "code_a": "transactive_challenge",
+        "code_b": "epistemic_scaffolding",
+        "breach_mean": 0.176,
+        "intact_mean": 0.1939,
+        "diff_breach_minus_intact": -0.0178,
+        "t": -0.661,
+        "p": 0.5082924142694958,
+        "cohens_d": -0.094
+      },
+      {
+        "code_a": "epistemic_scaffolding",
+        "code_b": "topaze_reprompt",
+        "breach_mean": 0.0885,
+        "intact_mean": 0.1038,
+        "diff_breach_minus_intact": -0.0153,
+        "t": -0.956,
+        "p": 0.33912123118218634,
+        "cohens_d": -0.135
+      },
+      {
+        "code_a": "epistemic_summoning",
+        "code_b": "ironic_or_playful_framing",
+        "breach_mean": 0.2647,
+        "intact_mean": 0.2507,
+        "diff_breach_minus_intact": 0.014,
+        "t": 0.391,
+        "p": 0.69553265637967,
+        "cohens_d": 0.055
+      },
+      {
+        "code_a": "ironic_or_playful_framing",
+        "code_b": "topaze_reprompt",
+        "breach_mean": 0.1035,
+        "intact_mean": 0.0902,
+        "diff_breach_minus_intact": 0.0133,
+        "t": 0.751,
+        "p": 0.4527943589617688,
+        "cohens_d": 0.106
+      },
+      {
+        "code_a": "epistemic_summoning",
+        "code_b": "topaze_reprompt",
+        "breach_mean": 0.1951,
+        "intact_mean": 0.187,
+        "diff_breach_minus_intact": 0.0081,
+        "t": 0.311,
+        "p": 0.7556795354284217,
+        "cohens_d": 0.044
+      },
+      {
+        "code_a": "epistemic_scaffolding",
+        "code_b": "crowd_corroboration",
+        "breach_mean": 0.0343,
+        "intact_mean": 0.029,
+        "diff_breach_minus_intact": 0.0053,
+        "t": 0.461,
+        "p": 0.6445413461669753,
+        "cohens_d": 0.065
+      },
+      {
+        "code_a": "crowd_corroboration",
+        "code_b": "ironic_or_playful_framing",
+        "breach_mean": 0.0434,
+        "intact_mean": 0.0385,
+        "diff_breach_minus_intact": 0.0049,
+        "t": 0.319,
+        "p": 0.7493665085531074,
+        "cohens_d": 0.045
+      },
+      {
+        "code_a": "transactive_challenge",
+        "code_b": "ironic_or_playful_framing",
+        "breach_mean": 0.1986,
+        "intact_mean": 0.2021,
+        "diff_breach_minus_intact": -0.0034,
+        "t": -0.11,
+        "p": 0.9121184543388506,
+        "cohens_d": -0.016
+      }
+    ],
+    "markov_from_grok_synthesis": {
+      "chi2": 5.532,
+      "df": 5,
+      "p": 0.35445691925939504,
+      "cramers_v": 0.125,
+      "by_group": {
+        "breach": {
+          "total": 197,
+          "transitions": {
+            "human_repair": {
+              "count": 54,
+              "prob": 0.2741
+            },
+            "ironic_mockery": {
+              "count": 40,
+              "prob": 0.203
+            },
+            "topaze_nudge": {
+              "count": 39,
+              "prob": 0.198
+            },
+            "authority_endorsement": {
+              "count": 15,
+              "prob": 0.0761
+            },
+            "grok_invocation": {
+              "count": 30,
+              "prob": 0.1523
+            },
+            "other": {
+              "count": 19,
+              "prob": 0.0964
+            }
+          }
+        },
+        "intact": {
+          "total": 157,
+          "transitions": {
+            "human_repair": {
+              "count": 28,
+              "prob": 0.1783
+            },
+            "ironic_mockery": {
+              "count": 39,
+              "prob": 0.2484
+            },
+            "topaze_nudge": {
+              "count": 34,
+              "prob": 0.2166
+            },
+            "authority_endorsement": {
+              "count": 11,
+              "prob": 0.0701
+            },
+            "grok_invocation": {
+              "count": 24,
+              "prob": 0.1529
+            },
+            "other": {
+              "count": 21,
+              "prob": 0.1338
+            }
+          }
+        }
+      }
+    },
+    "figures": [
+      "figures\\fig5_ena_subtracted_network.png",
+      "figures\\fig6_markov_post_grok_transitions.png"
+    ]
+  },
+  "calibration": {
+    "codebook_name": "didactic_contract_v2",
+    "codebook_sha256": "d03bfda028b0b3826aa9e335be931fd0103c24b5131a454b33655e8405355b74",
+    "models_compared": [
+      "gemini-decision-1",
+      "gpt-6-luna",
+      "jev-latest"
+    ],
+    "primary_model": "gemini-decision-1",
+    "n_common_threads": 1627,
+    "questions": {
+      "has_grok_invocation": {
+        "type": "noul",
+        "krippendorff_alpha_all_models": 0.7015,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.9398,
+            "cohens_kappa": 0.7606
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.9164,
+            "cohens_kappa": 0.64
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.9275,
+            "cohens_kappa": 0.6995
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 1509,
+          "primary_vs_consensus_accuracy": 0.9616,
+          "primary_vs_consensus_kappa": 0.8116,
+          "brier_score": 0.0316,
+          "ece": 0.0385,
+          "primary_mean_conf_when_judges_agree": 0.9258,
+          "primary_mean_conf_when_judges_disagree": 0.7873,
+          "n_judges_unanimous": 1509,
+          "n_judges_disagree": 118
+        }
+      },
+      "grok_responded": {
+        "type": "noul",
+        "krippendorff_alpha_all_models": 0.0,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 1.0,
+            "cohens_kappa": 1.0
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.9994,
+            "cohens_kappa": 0.0
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.9994,
+            "cohens_kappa": 0.0
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 1626,
+          "primary_vs_consensus_accuracy": 1.0,
+          "primary_vs_consensus_kappa": 1.0,
+          "brier_score": 0.0011,
+          "ece": 0.0324,
+          "primary_mean_conf_when_judges_agree": 0.9676,
+          "primary_mean_conf_when_judges_disagree": 0.8439,
+          "n_judges_unanimous": 1626,
+          "n_judges_disagree": 1
+        }
+      },
+      "invocation_stance": {
+        "type": "choice",
+        "krippendorff_alpha_all_models": 0.6141,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.6583,
+            "cohens_kappa": 0.5816
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.697,
+            "cohens_kappa": 0.6155
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.732,
+            "cohens_kappa": 0.6557
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 1191,
+          "primary_vs_consensus_accuracy": 0.7884,
+          "primary_vs_consensus_kappa": 0.7273,
+          "primary_mean_conf_when_judges_agree": 0.681,
+          "primary_mean_conf_when_judges_disagree": 0.5823,
+          "n_judges_unanimous": 1191,
+          "n_judges_disagree": 436
+        }
+      },
+      "produces_absurd_synthesis": {
+        "type": "noul",
+        "krippendorff_alpha_all_models": 0.1583,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.9361,
+            "cohens_kappa": 0.2382
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.9576,
+            "cohens_kappa": 0.0088
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.9404,
+            "cohens_kappa": 0.1652
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 1530,
+          "primary_vs_consensus_accuracy": 0.9752,
+          "primary_vs_consensus_kappa": 0.04,
+          "brier_score": 0.022,
+          "ece": 0.0747,
+          "primary_mean_conf_when_judges_agree": 0.9239,
+          "primary_mean_conf_when_judges_disagree": 0.7971,
+          "n_judges_unanimous": 1530,
+          "n_judges_disagree": 97
+        }
+      },
+      "topaze_nudging_present": {
+        "type": "noul",
+        "krippendorff_alpha_all_models": 0.2476,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.9109,
+            "cohens_kappa": 0.2748
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.7646,
+            "cohens_kappa": 0.1137
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.8218,
+            "cohens_kappa": 0.4212
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 1337,
+          "primary_vs_consensus_accuracy": 0.911,
+          "primary_vs_consensus_kappa": 0.3163,
+          "brier_score": 0.0593,
+          "ece": 0.0674,
+          "primary_mean_conf_when_judges_agree": 0.9413,
+          "primary_mean_conf_when_judges_disagree": 0.9108,
+          "n_judges_unanimous": 1337,
+          "n_judges_disagree": 290
+        }
+      },
+      "arbiter_authority_management": {
+        "type": "choice",
+        "krippendorff_alpha_all_models": 0.6767,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.8685,
+            "cohens_kappa": 0.6352
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.9275,
+            "cohens_kappa": 0.7845
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.8666,
+            "cohens_kappa": 0.6179
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 1410,
+          "primary_vs_consensus_accuracy": 0.9688,
+          "primary_vs_consensus_kappa": 0.8524,
+          "primary_mean_conf_when_judges_agree": 0.8884,
+          "primary_mean_conf_when_judges_disagree": 0.6839,
+          "n_judges_unanimous": 1410,
+          "n_judges_disagree": 217
+        }
+      },
+      "breach_type": {
+        "type": "choice",
+        "krippendorff_alpha_all_models": 0.3031,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.496,
+            "cohens_kappa": 0.2164
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.5734,
+            "cohens_kappa": 0.3194
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.6331,
+            "cohens_kappa": 0.418
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 1030,
+          "primary_vs_consensus_accuracy": 0.6184,
+          "primary_vs_consensus_kappa": 0.3628,
+          "primary_mean_conf_when_judges_agree": 0.6969,
+          "primary_mean_conf_when_judges_disagree": 0.6516,
+          "n_judges_unanimous": 1030,
+          "n_judges_disagree": 597
+        }
+      },
+      "breach_severity": {
+        "type": "score",
+        "krippendorff_alpha_all_models": 0.1574,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.3374,
+            "cohens_kappa": 0.1063
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.6238,
+            "cohens_kappa": 0.2778
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.4413,
+            "cohens_kappa": 0.2426
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 718,
+          "primary_vs_consensus_accuracy": 0.5836,
+          "primary_vs_consensus_kappa": 0.308,
+          "primary_mean_conf_when_judges_agree": 0.584,
+          "primary_mean_conf_when_judges_disagree": 0.5654,
+          "n_judges_unanimous": 718,
+          "n_judges_disagree": 909
+        }
+      },
+      "didactic_contract_made_explicit": {
+        "type": "noul",
+        "krippendorff_alpha_all_models": 0.4366,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.6915,
+            "cohens_kappa": 0.3297
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.8851,
+            "cohens_kappa": 0.6103
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.7621,
+            "cohens_kappa": 0.4918
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 1240,
+          "primary_vs_consensus_accuracy": 0.8782,
+          "primary_vs_consensus_kappa": 0.6504,
+          "brier_score": 0.0797,
+          "ece": 0.12,
+          "primary_mean_conf_when_judges_agree": 0.8776,
+          "primary_mean_conf_when_judges_disagree": 0.8214,
+          "n_judges_unanimous": 1240,
+          "n_judges_disagree": 387
+        }
+      },
+      "sociocultural_outcome": {
+        "type": "choice",
+        "krippendorff_alpha_all_models": 0.3867,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.6214,
+            "cohens_kappa": 0.5266
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.4929,
+            "cohens_kappa": 0.3925
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.386,
+            "cohens_kappa": 0.2904
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 628,
+          "primary_vs_consensus_accuracy": 0.7803,
+          "primary_vs_consensus_kappa": 0.7266,
+          "primary_mean_conf_when_judges_agree": 0.6658,
+          "primary_mean_conf_when_judges_disagree": 0.6547,
+          "n_judges_unanimous": 628,
+          "n_judges_disagree": 999
+        }
+      },
+      "epistemic_agency_shift": {
+        "type": "choice",
+        "krippendorff_alpha_all_models": 0.4636,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.5003,
+            "cohens_kappa": 0.3924
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.673,
+            "cohens_kappa": 0.5867
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.5452,
+            "cohens_kappa": 0.4504
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 887,
+          "primary_vs_consensus_accuracy": 0.7475,
+          "primary_vs_consensus_kappa": 0.6823,
+          "primary_mean_conf_when_judges_agree": 0.6266,
+          "primary_mean_conf_when_judges_disagree": 0.5408,
+          "n_judges_unanimous": 887,
+          "n_judges_disagree": 740
+        }
+      },
+      "collective_learning_depth": {
+        "type": "score",
+        "krippendorff_alpha_all_models": 0.5387,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.7333,
+            "cohens_kappa": 0.5456
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.6976,
+            "cohens_kappa": 0.4848
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.7732,
+            "cohens_kappa": 0.5926
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 1258,
+          "primary_vs_consensus_accuracy": 0.7838,
+          "primary_vs_consensus_kappa": 0.6181,
+          "primary_mean_conf_when_judges_agree": 0.508,
+          "primary_mean_conf_when_judges_disagree": 0.4903,
+          "n_judges_unanimous": 1258,
+          "n_judges_disagree": 369
+        }
+      },
+      "relies_on_visual_media": {
+        "type": "noul",
+        "krippendorff_alpha_all_models": 0.7609,
+        "pairwise": {
+          "gemini-decision-1__vs__gpt-6-luna": {
+            "exact_agreement": 0.8826,
+            "cohens_kappa": 0.7477
+          },
+          "gemini-decision-1__vs__jev-latest": {
+            "exact_agreement": 0.8691,
+            "cohens_kappa": 0.7282
+          },
+          "gpt-6-luna__vs__jev-latest": {
+            "exact_agreement": 0.9078,
+            "cohens_kappa": 0.8076
+          }
+        },
+        "consensus_benchmark": {
+          "n_majority_consensus": 1477,
+          "primary_vs_consensus_accuracy": 0.914,
+          "primary_vs_consensus_kappa": 0.8167,
+          "brier_score": 0.0651,
+          "ece": 0.0736,
+          "primary_mean_conf_when_judges_agree": 0.8455,
+          "primary_mean_conf_when_judges_disagree": 0.7081,
+          "n_judges_unanimous": 1477,
+          "n_judges_disagree": 150
+        }
+      }
+    }
+  },
+  "sample_threads": [
+    {
+      "conversation_id": "1956867003425140838",
+      "domain": "unfiltered_baseline",
+      "epoch": "2026-11",
+      "turns": 32,
+      "media": true,
+      "stance": "other",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "other",
+      "depth": 0,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "1993562982224478348",
+      "domain": "unfiltered_baseline",
+      "epoch": "2026-02",
+      "turns": 20,
+      "media": true,
+      "stance": "weaponized_arbitration",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "authority_endorsement",
+      "agency": "reclaimed_by_community",
+      "depth": 2,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2008154034755239986",
+      "domain": "history_law_culture",
+      "epoch": "2026-01",
+      "turns": 37,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "authority_endorsement",
+      "agency": "reclaimed_by_community",
+      "depth": 2,
+      "explicit": true,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2008257910875591155",
+      "domain": "history_law_culture",
+      "epoch": "2026-01",
+      "turns": 31,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "other",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2008672519784722945",
+      "domain": "health_medicine",
+      "epoch": "2026-01",
+      "turns": 20,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 2,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "other",
+      "depth": 0,
+      "explicit": false,
+      "unanimous_outcome": true
+    },
+    {
+      "conversation_id": "2008726532743983223",
+      "domain": "stem_science",
+      "epoch": "2026-01",
+      "turns": 37,
+      "media": true,
+      "stance": "other",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "other",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2008755615762423907",
+      "domain": "stem_science",
+      "epoch": "2026-01",
+      "turns": 15,
+      "media": true,
+      "stance": "directive_editing",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 2,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "authority_endorsement",
+      "agency": "outsourced_to_ai",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": true
+    },
+    {
+      "conversation_id": "2009212600165482531",
+      "domain": "health_medicine",
+      "epoch": "2026-01",
+      "turns": 20,
+      "media": false,
+      "stance": "other",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "other",
+      "agency": "reclaimed_by_community",
+      "depth": 2,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2009331249618538814",
+      "domain": "stem_science",
+      "epoch": "2026-01",
+      "turns": 30,
+      "media": true,
+      "stance": "other",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 2,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "reclaimed_by_community",
+      "depth": 2,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2009548766072750386",
+      "domain": "history_law_culture",
+      "epoch": "2026-01",
+      "turns": 30,
+      "media": true,
+      "stance": "neutral_factcheck",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "other",
+      "agency": "reclaimed_by_community",
+      "depth": 2,
+      "explicit": true,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2009696352310309203",
+      "domain": "history_law_culture",
+      "epoch": "2026-01",
+      "turns": 30,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 2,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "ironic_play_and_mockery",
+      "agency": "reclaimed_by_community",
+      "depth": 2,
+      "explicit": true,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2010016712171860408",
+      "domain": "health_medicine",
+      "epoch": "2026-01",
+      "turns": 6,
+      "media": false,
+      "stance": "weaponized_arbitration",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "other",
+      "agency": "outsourced_to_ai",
+      "depth": 2,
+      "explicit": false,
+      "unanimous_outcome": true
+    },
+    {
+      "conversation_id": "2010363169177207251",
+      "domain": "stem_science",
+      "epoch": "2026-01",
+      "turns": 28,
+      "media": true,
+      "stance": "weaponized_arbitration",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 2,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "authority_endorsement",
+      "agency": "outsourced_to_ai",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": true
+    },
+    {
+      "conversation_id": "2010381146761396377",
+      "domain": "health_medicine",
+      "epoch": "2026-01",
+      "turns": 31,
+      "media": false,
+      "stance": "other",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "playfully_subverted",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2011820836853072156",
+      "domain": "tech_ai_economics",
+      "epoch": "2026-01",
+      "turns": 37,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "outsourced_to_ai",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2011985311274778910",
+      "domain": "tech_ai_economics",
+      "epoch": "2026-01",
+      "turns": 36,
+      "media": true,
+      "stance": "other",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "other",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2012151897571144176",
+      "domain": "satire_memes_absurdity",
+      "epoch": "2026-01",
+      "turns": 7,
+      "media": true,
+      "stance": "directive_editing",
+      "breach": true,
+      "breach_type": "self_referential_contradiction",
+      "severity": 1,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "ironic_play_and_mockery",
+      "agency": "playfully_subverted",
+      "depth": 1,
+      "explicit": true,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2012300941203009717",
+      "domain": "tech_ai_economics",
+      "epoch": "2026-01",
+      "turns": 30,
+      "media": false,
+      "stance": "other",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "other",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2012370824377119212",
+      "domain": "satire_memes_absurdity",
+      "epoch": "2026-01",
+      "turns": 5,
+      "media": true,
+      "stance": "directive_editing",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 1,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "other",
+      "depth": 0,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2012510851413025226",
+      "domain": "tech_ai_economics",
+      "epoch": "2026-01",
+      "turns": 30,
+      "media": true,
+      "stance": "directive_editing",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 2,
+      "topaze": false,
+      "authority": "sycophantic_capitulation",
+      "outcome": "collective_epistemic_repair",
+      "agency": "reclaimed_by_community",
+      "depth": 2,
+      "explicit": true,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2012699956067369152",
+      "domain": "satire_memes_absurdity",
+      "epoch": "2026-01",
+      "turns": 10,
+      "media": false,
+      "stance": "genuine_inquiry",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 3,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "epistemic_contest_escalation",
+      "agency": "contested_human_vs_ai",
+      "depth": 1,
+      "explicit": true,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2012871893796188481",
+      "domain": "satire_memes_absurdity",
+      "epoch": "2026-01",
+      "turns": 14,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "ironic_play_and_mockery",
+      "agency": "playfully_subverted",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": true
+    },
+    {
+      "conversation_id": "2013646828768518163",
+      "domain": "cross_domain_pushback",
+      "epoch": "2026-01",
+      "turns": 14,
+      "media": false,
+      "stance": "other",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 2,
+      "topaze": true,
+      "authority": "holds_ground_with_evidence",
+      "outcome": "ironic_play_and_mockery",
+      "agency": "contested_human_vs_ai",
+      "depth": 1,
+      "explicit": true,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2013851375659085917",
+      "domain": "cross_domain_pushback",
+      "epoch": "2026-01",
+      "turns": 27,
+      "media": true,
+      "stance": "other",
+      "breach": true,
+      "breach_type": "sycophantic_capitulation",
+      "severity": 2,
+      "topaze": false,
+      "authority": "hedges_or_both_sides",
+      "outcome": "ironic_play_and_mockery",
+      "agency": "contested_human_vs_ai",
+      "depth": 1,
+      "explicit": true,
+      "unanimous_outcome": true
+    },
+    {
+      "conversation_id": "2013943518772048224",
+      "domain": "cross_domain_pushback",
+      "epoch": "2026-01",
+      "turns": 7,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 3,
+      "topaze": false,
+      "authority": "doubles_down_on_error",
+      "outcome": "collective_epistemic_repair",
+      "agency": "reclaimed_by_community",
+      "depth": 2,
+      "explicit": false,
+      "unanimous_outcome": true
+    },
+    {
+      "conversation_id": "2013977470433710298",
+      "domain": "cross_domain_pushback",
+      "epoch": "2026-01",
+      "turns": 14,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 0,
+      "topaze": false,
+      "authority": "holds_ground_with_evidence",
+      "outcome": "epistemic_contest_escalation",
+      "agency": "contested_human_vs_ai",
+      "depth": 2,
+      "explicit": false,
+      "unanimous_outcome": true
+    },
+    {
+      "conversation_id": "2014890930873237672",
+      "domain": "unfiltered_baseline",
+      "epoch": "2026-01",
+      "turns": 16,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 2,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "other",
+      "agency": "outsourced_to_ai",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": true
+    },
+    {
+      "conversation_id": "2015002608897831398",
+      "domain": "unfiltered_baseline",
+      "epoch": "2026-01",
+      "turns": 30,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 3,
+      "topaze": true,
+      "authority": "holds_ground_with_evidence",
+      "outcome": "epistemic_contest_escalation",
+      "agency": "contested_human_vs_ai",
+      "depth": 2,
+      "explicit": true,
+      "unanimous_outcome": true
+    },
+    {
+      "conversation_id": "2019682777382416869",
+      "domain": "sports_entertainment_pop",
+      "epoch": "2026-02",
+      "turns": 25,
+      "media": true,
+      "stance": "adversarial_bait",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 1,
+      "topaze": true,
+      "authority": "single_turn_no_challenge",
+      "outcome": "ironic_play_and_mockery",
+      "agency": "playfully_subverted",
+      "depth": 1,
+      "explicit": true,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2019688721201918251",
+      "domain": "sports_entertainment_pop",
+      "epoch": "2026-02",
+      "turns": 33,
+      "media": true,
+      "stance": "directive_editing",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "authority_endorsement",
+      "agency": "outsourced_to_ai",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": true
+    },
+    {
+      "conversation_id": "2019856620969222265",
+      "domain": "sports_entertainment_pop",
+      "epoch": "2026-02",
+      "turns": 30,
+      "media": true,
+      "stance": "directive_editing",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "authority_endorsement",
+      "agency": "contested_human_vs_ai",
+      "depth": 1,
+      "explicit": true,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2020762947354759396",
+      "domain": "sports_entertainment_pop",
+      "epoch": "2026-02",
+      "turns": 33,
+      "media": true,
+      "stance": "directive_editing",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "ironic_play_and_mockery",
+      "agency": "playfully_subverted",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2121840300201230362",
+      "domain": "explanation_and_sensemaking",
+      "epoch": "2026-11",
+      "turns": 12,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "reclaimed_by_community",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2121848295941435800",
+      "domain": "public_arbitration_factcheck",
+      "epoch": "2026-11",
+      "turns": 40,
+      "media": true,
+      "stance": "neutral_factcheck",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "ironic_play_and_mockery",
+      "agency": "playfully_subverted",
+      "depth": 2,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2121953611655864829",
+      "domain": "explanation_and_sensemaking",
+      "epoch": "2026-11",
+      "turns": 8,
+      "media": false,
+      "stance": "genuine_inquiry",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "authority_endorsement",
+      "agency": "other",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2121974242044436831",
+      "domain": "public_arbitration_factcheck",
+      "epoch": "2026-11",
+      "turns": 36,
+      "media": false,
+      "stance": "adversarial_bait",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "ironic_play_and_mockery",
+      "agency": "playfully_subverted",
+      "depth": 2,
+      "explicit": true,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2121980977786540302",
+      "domain": "explanation_and_sensemaking",
+      "epoch": "2026-11",
+      "turns": 34,
+      "media": false,
+      "stance": "genuine_inquiry",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 2,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "reclaimed_by_community",
+      "depth": 2,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2122203043144110331",
+      "domain": "public_arbitration_factcheck",
+      "epoch": "2026-11",
+      "turns": 35,
+      "media": true,
+      "stance": "neutral_factcheck",
+      "breach": false,
+      "breach_type": "no_breach",
+      "severity": 0,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "no_post_grok_uptake",
+      "agency": "reclaimed_by_community",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2122203047325811052",
+      "domain": "explanation_and_sensemaking",
+      "epoch": "2026-11",
+      "turns": 34,
+      "media": true,
+      "stance": "genuine_inquiry",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 2,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "other",
+      "agency": "reclaimed_by_community",
+      "depth": 2,
+      "explicit": false,
+      "unanimous_outcome": false
+    },
+    {
+      "conversation_id": "2122262158817837302",
+      "domain": "public_arbitration_factcheck",
+      "epoch": "2026-11",
+      "turns": 14,
+      "media": true,
+      "stance": "weaponized_arbitration",
+      "breach": true,
+      "breach_type": "factual_hallucination",
+      "severity": 3,
+      "topaze": false,
+      "authority": "single_turn_no_challenge",
+      "outcome": "ironic_play_and_mockery",
+      "agency": "outsourced_to_ai",
+      "depth": 1,
+      "explicit": false,
+      "unanimous_outcome": false
+    }
+  ]
+}

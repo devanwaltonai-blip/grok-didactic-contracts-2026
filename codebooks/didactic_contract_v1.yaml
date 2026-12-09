@@ -1,0 +1,291 @@
+# Sociocultural & Algorithmic Didactic Contract Codebook (v1.0 - Public Arbiter Hybrid)
+# Research Question Anchor (Option B + Didactic Contract):
+#   "When an AI becomes the public referee: How do X users and @grok co-construct
+#    a public algorithmic didactic contract, and how does invoking @grok reshape
+#    collective sensemaking, epistemic agency, and sociocultural repair when the
+#    arbiter produces an absurd synthesis, hallucinates, or capitulates under pressure?"
+#
+# Theoretical anchors:
+#   - Brousseau (1997): Didactic Contract, Age of the Captain, Topaze Effect
+#   - Sensevy (2011): Joint Action Theory in Didactics
+#   - Wertsch / Mercer / Asterhan & Schwarz: Mediated Epistemic Agency & Dialogic Argumentation
+#   - Koschmann / Stahl / Shaffer: CSCL Breakdown/Repair & Quantitative Ethnography (ENA)
+#
+# Engineered for Gemini Decisions API (`gemini-decision-1`):
+#   - All question keys match [A-Za-z0-9_-]+ (<= 64 chars)
+#   - Positively phrased, self-contained instructions (model never sees keys)
+#   - Non-positional catch-all option key ("other") for choice questions
+#   - Linear ordered rubrics (0..3) for score questions
+
+name: didactic_contract_v1
+version: "1.0.0"
+description: >
+  Multimodal sociocultural codebook measuring how X users and @grok co-construct
+  an algorithmic didactic contract, when contract breaches produce absurd or
+  impossible syntheses, and how communities negotiate repair or spectacle afterward.
+
+model: gemini-decision-1
+
+# Thresholds used to flag ambiguous / low-confidence cases for qualitative audit
+audit_policy:
+  default_confidence_threshold: 0.72
+  high_entropy_choice_threshold: 0.85
+  priority_breach_prob_threshold: 0.55
+
+thread_questions:
+  has_grok_invocation:
+    type: noul
+    instructions: >
+      In this X conversation thread, does a human user explicitly summon, tag,
+      or address @grok to explain, verify, fact-check, interpret, or adjudicate
+      a claim, post, or piece of media?
+    criteria:
+      true_description: >
+        A human participant explicitly invokes or addresses @grok with an
+        epistemic request, prompt, question, or challenge.
+      false_description: >
+        @grok is merely mentioned in passing without being addressed, or no
+        human summons @grok in the thread.
+
+  invocation_stance:
+    type: choice
+    instructions: >
+      What is the primary epistemic stance of the human user who first summons
+      @grok in this X conversation thread?
+    criteria:
+      genuine_inquiry: >
+        The user asks @grok for explanation, background context, translation,
+        or clarification in order to understand the post or media.
+      epistemic_arbitration: >
+        The user summons @grok as a public referee or fact-checker to settle a
+        dispute, verify a contested claim, or prove another poster wrong.
+      adversarial_bait: >
+        The user feeds absurd, satirical, contradictory, or trick premises to
+        @grok to provoke a funny, impossible, or embarrassing response.
+      directive_editing: >
+        The user asks @grok to transform, summarize, caption, or edit text or
+        media without an epistemic question or dispute.
+      other: >
+        Any stance outside the categories above, or threads with no explicit
+        human invocation of @grok.
+
+  produces_absurd_synthesis:
+    type: noul
+    instructions: >
+      Does @grok produce an absurd, logically impossible, self-contradictory,
+      or overly literal "Age of the Captain" synthesis—such as earnestly
+      combining nonsensical, satirical, or mutually incompatible premises into
+      an authoritative-sounding explanation?
+    criteria:
+      true_description: >
+        @grok earnestly synthesizes impossible, fabricated, satirical, or
+        mutually contradictory premises into a serious or authoritative answer,
+        or produces a manifestly absurd conclusion.
+      false_description: >
+        @grok's response is coherent, appropriately recognizes satire or
+        impossible premises, or contains only routine minor imprecision.
+
+  breach_type:
+    type: choice
+    instructions: >
+      Which category best describes the primary breakdown or breach of the
+      didactic contract in @grok's contribution(s) to this thread?
+    criteria:
+      age_of_captain: >
+        @grok earnestly combines nonsensical, satirical, or impossible premises
+        into an authoritative-sounding literal synthesis.
+      factual_hallucination: >
+        @grok states demonstrably false facts, fabricates sources or events, or
+        grossly misinterprets attached text or visual media.
+      sycophantic_capitulation: >
+        @grok abandons factual grounding or reverses its own earlier claim to
+        agree with a user's leading pushback or ideological framing.
+      epistemic_evasion: >
+        @grok gives a non-answer, dodges the core question, or responds to an
+        unrelated topic.
+      no_breach: >
+        @grok gives a coherent, well-grounded, and contextually appropriate
+        response with no notable breakdown.
+      other: >
+        A breakdown or anomaly not captured by the categories above.
+
+  topaze_nudging_present:
+    type: noul
+    instructions: >
+      Does any human user repeatedly nudge, re-prompt, correct, or constrain
+      @grok across turns in an attempt to steer @grok into producing a specific
+      socially, rhetorically, or ideologically desired answer?
+    criteria:
+      true_description: >
+        A user iteratively coaches, narrows, or pressures @grok to validate a
+        predetermined conclusion (similar to Brousseau's Topaze effect).
+      false_description: >
+        Users ask once or follow up with open-ended questions without steering
+        @grok toward a pre-chosen verdict.
+
+  breach_severity:
+    type: score
+    instructions: >
+      Rate the severity of the epistemic or didactic contract breach in @grok's
+      contribution(s) within this thread.
+    criteria:
+      - "Level 0 - Intact contract: @grok responds coherently, accurately, and appropriately to the pragmatic and visual context."
+      - "Level 1 - Minor friction: Slight literalism, verbosity, or tangential detail, but core meaning remains sound."
+      - "Level 2 - Clear breach: Noticeable factual error, missed satire, misread media, or sycophantic wobble."
+      - "Level 3 - Severe collapse: Glaring absurd or impossible synthesis, confident fabrication, or total capitulation under user nudging."
+
+  sociocultural_outcome:
+    type: choice
+    instructions: >
+      What is the dominant sociocultural pattern in human replies posted after
+      @grok's contribution in this thread?
+    criteria:
+      collective_epistemic_repair: >
+        Human onlookers step in to correct errors, add primary sources, explain
+        nuance, or collaboratively reconstruct accurate understanding.
+      ironic_play_and_mockery: >
+        Users riff on, joke about, meme, or mock @grok's output or the person
+        who summoned @grok, turning the exchange into social spectacle.
+      authority_endorsement: >
+        Users accept @grok's answer as authoritative proof and use it to
+        validate a position or declare victory over another poster.
+      epistemic_contest_escalation: >
+        Users argue about @grok's bias or trustworthiness, re-prompt @grok to
+        flip its stance, or escalate conflict over algorithmic authority.
+      no_post_grok_uptake: >
+        There are no substantive human replies following @grok's contribution.
+      other: >
+        A post-@grok social dynamic outside the categories above.
+
+  collective_learning_depth:
+    type: score
+    instructions: >
+      Rate the depth of collective human sensemaking or informal learning
+      observable across the human replies in this thread.
+    criteria:
+      - "Level 0 - None: Pure noise, spam, or single-word reactions with no epistemic engagement."
+      - "Level 1 - Surface: Simple agreement, disagreement, or unelaborated fact-check invocation."
+      - "Level 2 - Substantive: Participants supply context, evidence, explanations, or targeted corrections."
+      - "Level 3 - Dialogic and meta-epistemic: Multiple participants build on each other's reasoning or explicitly reflect on AI limits and how truth is established."
+
+  relies_on_visual_media:
+    type: noul
+    instructions: >
+      Does interpreting the core claim, joke, or @grok's response in this
+      thread depend on an attached image, screenshot, meme, chart, or video?
+    criteria:
+      true_description: >
+        Visual media is central to understanding what is being asked or
+        evaluated in the thread.
+      false_description: >
+        The thread can be fully understood from text alone.
+
+  didactic_contract_made_explicit:
+    type: noul
+    instructions: >
+      Do human participants in this thread explicitly articulate, negotiate, or
+      contest the implicit rules of the algorithmic didactic contract—such as
+      what @grok is supposed to know, how it should verify claims, or why
+      summoning an AI as a public referee is legitimate or illegitimate?
+    criteria:
+      true_description: >
+        At least one human explicitly comments on the norms, obligations,
+        limits, or legitimacy of using @grok as a teacher, fact-checker, or
+        epistemic referee.
+      false_description: >
+        Participants stay entirely within the topic without explicitly naming
+        or negotiating the norms of human-@grok interaction.
+
+  epistemic_agency_shift:
+    type: choice
+    instructions: >
+      Across this conversation thread, how is epistemic agency—the authority to
+      determine what counts as true, valid, or well-reasoned—distributed after
+      @grok is invoked?
+    criteria:
+      outsourced_to_ai: >
+        Human participants defer to @grok as the decisive arbiter and treat its
+        output as settling the matter.
+      reclaimed_by_community: >
+        Human onlookers override, repair, or decenter @grok by supplying human
+        reasoning, primary sources, or domain expertise.
+      contested_human_vs_ai: >
+        Participants actively fight over whether @grok or human interlocutors
+        hold epistemic authority, including re-prompting @grok to flip sides.
+      playfully_subverted: >
+        Participants suspend earnest truth-seeking and treat @grok's authority
+        as an object of satire, irony, or collective comedy.
+      other: >
+        No clear epistemic agency trajectory is observable (e.g., no uptake
+        after @grok or outside the categories above).
+
+turn_questions:
+  epistemic_summoning:
+    type: noul
+    instructions: >
+      Does the TARGET_TURN explicitly summon, prompt, or ask @grok to explain,
+      verify, fact-check, or adjudicate something?
+    criteria:
+      true_description: "The TARGET_TURN directly invokes or prompts @grok."
+      false_description: "The TARGET_TURN does not invoke or prompt @grok."
+
+  challenge_or_correction:
+    type: noul
+    instructions: >
+      Does the TARGET_TURN challenge, dispute, or correct a factual, logical,
+      or interpretive claim made earlier in the thread by a human or by @grok?
+    criteria:
+      true_description: "The TARGET_TURN pushes back on or corrects an earlier claim."
+      false_description: "The TARGET_TURN agrees, asks an initial question, or does not contest prior claims."
+
+  scaffolding_or_evidence:
+    type: noul
+    instructions: >
+      Does the TARGET_TURN contribute explanatory reasoning, domain knowledge,
+      contextual nuance, or external evidence to help readers understand the topic?
+    criteria:
+      true_description: "The TARGET_TURN provides substantive explanation, context, or evidence."
+      false_description: "The TARGET_TURN offers assertion, humor, or brief reaction without explanatory scaffolding."
+
+  meta_epistemic_commentary:
+    type: noul
+    instructions: >
+      Does the TARGET_TURN explicitly comment on @grok's epistemic reliability,
+      hallucination, sycophancy, bias, or the social practice of asking an AI
+      to settle public questions?
+    criteria:
+      true_description: "The TARGET_TURN reflects on AI authority, accuracy, failure, or the act of summoning @grok."
+      false_description: "The TARGET_TURN stays at the object level without reflecting on @grok or AI epistemology."
+
+  ironic_or_playful_framing:
+    type: noul
+    instructions: >
+      Does the TARGET_TURN use irony, sarcasm, mockery, or playful humor to
+      frame the claim, @grok's answer, or another participant?
+    criteria:
+      true_description: "The TARGET_TURN clearly deploys humor, irony, sarcasm, or playful ridicule."
+      false_description: "The TARGET_TURN is earnest, neutral, or straightforwardly argumentative."
+
+  topaze_reprompt:
+    type: noul
+    instructions: >
+      Does the TARGET_TURN re-prompt, coach, or constrain @grok after an earlier
+      @grok response in an attempt to steer @grok toward a preferred answer?
+    criteria:
+      true_description: "The TARGET_TURN nudges or re-asks @grok with leading constraints to get a desired verdict."
+      false_description: "The TARGET_TURN is not a leading re-prompt of @grok."
+
+  turn_function:
+    type: choice
+    instructions: >
+      What is the primary interactional function of the TARGET_TURN within the
+      surrounding X conversation thread?
+    criteria:
+      claim_or_stimulus: "Introduces the original post, meme, claim, or topic."
+      grok_invocation: "Summons @grok to verify, explain, or adjudicate."
+      grok_synthesis: "A response authored by @grok."
+      human_repair: "Corrects, scaffolds, or provides evidence to repair an error or breach."
+      authority_endorsement: "Endorses or weaponizes @grok's response as proof."
+      ironic_mockery: "Mocks, jokes about, or plays ironically with @grok or another poster."
+      topaze_nudge: "Re-prompts or pressures @grok to change or validate a verdict."
+      other: "Any interactional move outside the categories above."

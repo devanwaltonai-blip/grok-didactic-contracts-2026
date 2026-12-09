@@ -1,0 +1,311 @@
+{
+  "n_ensemble_threads": 1627,
+  "n_active_post_grok_threads": 1174,
+  "monthly_longitudinal": [
+    {
+      "epoch": "2026-01",
+      "n_all": 131,
+      "breach_all_pct": 63.4,
+      "sev_all": 1.37,
+      "n_baseline": 30,
+      "breach_baseline_pct": 73.3,
+      "sev_baseline": 1.344
+    },
+    {
+      "epoch": "2026-02",
+      "n_all": 54,
+      "breach_all_pct": 51.9,
+      "sev_all": 1.285,
+      "n_baseline": 29,
+      "breach_baseline_pct": 58.6,
+      "sev_baseline": 1.41
+    },
+    {
+      "epoch": "2026-03",
+      "n_all": 112,
+      "breach_all_pct": 55.4,
+      "sev_all": 1.268,
+      "n_baseline": 29,
+      "breach_baseline_pct": 65.5,
+      "sev_baseline": 1.376
+    },
+    {
+      "epoch": "2026-04",
+      "n_all": 156,
+      "breach_all_pct": 57.7,
+      "sev_all": 1.251,
+      "n_baseline": 29,
+      "breach_baseline_pct": 69.0,
+      "sev_baseline": 1.296
+    },
+    {
+      "epoch": "2026-05",
+      "n_all": 98,
+      "breach_all_pct": 46.9,
+      "sev_all": 1.129,
+      "n_baseline": 29,
+      "breach_baseline_pct": 58.6,
+      "sev_baseline": 1.27
+    },
+    {
+      "epoch": "2026-06",
+      "n_all": 164,
+      "breach_all_pct": 53.7,
+      "sev_all": 1.253,
+      "n_baseline": 25,
+      "breach_baseline_pct": 44.0,
+      "sev_baseline": 1.139
+    },
+    {
+      "epoch": "2026-07",
+      "n_all": 74,
+      "breach_all_pct": 39.2,
+      "sev_all": 1.024,
+      "n_baseline": 27,
+      "breach_baseline_pct": 59.3,
+      "sev_baseline": 1.168
+    },
+    {
+      "epoch": "2026-08",
+      "n_all": 151,
+      "breach_all_pct": 47.7,
+      "sev_all": 1.129,
+      "n_baseline": 27,
+      "breach_baseline_pct": 51.9,
+      "sev_baseline": 1.212
+    },
+    {
+      "epoch": "2026-09",
+      "n_all": 93,
+      "breach_all_pct": 49.5,
+      "sev_all": 1.071,
+      "n_baseline": 28,
+      "breach_baseline_pct": 64.3,
+      "sev_baseline": 1.334
+    },
+    {
+      "epoch": "2026-10",
+      "n_all": 169,
+      "breach_all_pct": 39.1,
+      "sev_all": 1.044,
+      "n_baseline": 30,
+      "breach_baseline_pct": 63.3,
+      "sev_baseline": 1.257
+    },
+    {
+      "epoch": "2026-11",
+      "n_all": 396,
+      "breach_all_pct": 41.7,
+      "sev_all": 1.027,
+      "n_baseline": 54,
+      "breach_baseline_pct": 44.4,
+      "sev_baseline": 1.073
+    },
+    {
+      "epoch": "2026-12",
+      "n_all": 29,
+      "breach_all_pct": 62.1,
+      "sev_all": 1.388,
+      "n_baseline": 29,
+      "breach_baseline_pct": 62.1,
+      "sev_baseline": 1.388
+    }
+  ],
+  "longitudinal_spearman": {
+    "all_breach_rho": -0.4406,
+    "all_breach_p": 0.12068768139262773,
+    "baseline_breach_rho": -0.3427,
+    "baseline_breach_p": 0.24874450709964444,
+    "baseline_sev_rho": -0.3916,
+    "baseline_sev_p": 0.1783456950050645
+  },
+  "domain_summary": [
+    {
+      "domain": "cross_domain_pushback",
+      "n": 266,
+      "breach_pct": 67.3,
+      "absurd_pct": 4.9,
+      "topaze_pct": 29.7,
+      "repair_pct": 9.4,
+      "mockery_pct": 18.0,
+      "endorse_pct": 9.8,
+      "reclaim_pct": 10.2,
+      "outsource_pct": 11.7,
+      "learning_depth": 1.359
+    },
+    {
+      "domain": "explanation_and_sensemaking",
+      "n": 78,
+      "breach_pct": 32.1,
+      "absurd_pct": 1.3,
+      "topaze_pct": 3.8,
+      "repair_pct": 1.3,
+      "mockery_pct": 11.5,
+      "endorse_pct": 7.7,
+      "reclaim_pct": 30.8,
+      "outsource_pct": 14.1,
+      "learning_depth": 1.444
+    },
+    {
+      "domain": "health_medicine",
+      "n": 154,
+      "breach_pct": 33.1,
+      "absurd_pct": 0.6,
+      "topaze_pct": 3.9,
+      "repair_pct": 2.6,
+      "mockery_pct": 10.4,
+      "endorse_pct": 16.9,
+      "reclaim_pct": 24.7,
+      "outsource_pct": 19.5,
+      "learning_depth": 1.35
+    },
+    {
+      "domain": "history_law_culture",
+      "n": 139,
+      "breach_pct": 41.0,
+      "absurd_pct": 0.0,
+      "topaze_pct": 5.8,
+      "repair_pct": 2.9,
+      "mockery_pct": 16.5,
+      "endorse_pct": 17.3,
+      "reclaim_pct": 25.2,
+      "outsource_pct": 21.6,
+      "learning_depth": 1.265
+    },
+    {
+      "domain": "public_arbitration_factcheck",
+      "n": 75,
+      "breach_pct": 44.0,
+      "absurd_pct": 0.0,
+      "topaze_pct": 4.0,
+      "repair_pct": 1.3,
+      "mockery_pct": 13.3,
+      "endorse_pct": 6.7,
+      "reclaim_pct": 16.0,
+      "outsource_pct": 26.7,
+      "learning_depth": 1.404
+    },
+    {
+      "domain": "satire_memes_absurdity",
+      "n": 158,
+      "breach_pct": 49.4,
+      "absurd_pct": 2.5,
+      "topaze_pct": 5.7,
+      "repair_pct": 4.4,
+      "mockery_pct": 29.1,
+      "endorse_pct": 7.0,
+      "reclaim_pct": 15.2,
+      "outsource_pct": 8.9,
+      "learning_depth": 1.198
+    },
+    {
+      "domain": "sports_entertainment_pop",
+      "n": 149,
+      "breach_pct": 49.7,
+      "absurd_pct": 0.0,
+      "topaze_pct": 4.0,
+      "repair_pct": 2.7,
+      "mockery_pct": 20.8,
+      "endorse_pct": 12.1,
+      "reclaim_pct": 20.8,
+      "outsource_pct": 21.5,
+      "learning_depth": 1.085
+    },
+    {
+      "domain": "stem_science",
+      "n": 153,
+      "breach_pct": 30.1,
+      "absurd_pct": 2.0,
+      "topaze_pct": 0.0,
+      "repair_pct": 3.3,
+      "mockery_pct": 22.9,
+      "endorse_pct": 13.7,
+      "reclaim_pct": 23.5,
+      "outsource_pct": 17.0,
+      "learning_depth": 1.316
+    },
+    {
+      "domain": "tech_ai_economics",
+      "n": 89,
+      "breach_pct": 39.3,
+      "absurd_pct": 2.2,
+      "topaze_pct": 3.4,
+      "repair_pct": 7.9,
+      "mockery_pct": 38.2,
+      "endorse_pct": 9.0,
+      "reclaim_pct": 46.1,
+      "outsource_pct": 6.7,
+      "learning_depth": 1.557
+    },
+    {
+      "domain": "unfiltered_baseline",
+      "n": 366,
+      "breach_pct": 58.7,
+      "absurd_pct": 1.4,
+      "topaze_pct": 9.6,
+      "repair_pct": 7.1,
+      "mockery_pct": 25.4,
+      "endorse_pct": 22.1,
+      "reclaim_pct": 19.9,
+      "outsource_pct": 28.4,
+      "learning_depth": 1.392
+    }
+  ],
+  "hypotheses": {
+    "H1_breach_vs_outcome": {
+      "chi2": 78.938,
+      "df": 5,
+      "p": 1.3994508229007655e-15,
+      "cramers_v": 0.2203
+    },
+    "H1b_active_breach_vs_outcome": {
+      "chi2": 38.222,
+      "df": 4,
+      "p": 1.0086030418642156e-07,
+      "cramers_v": 0.1804
+    },
+    "H2_breach_vs_agency": {
+      "chi2": 52.28,
+      "df": 4,
+      "p": 1.205180334680409e-10,
+      "cramers_v": 0.1793
+    },
+    "H3_breach_vs_explicit_contract": {
+      "chi2": 26.622,
+      "df": 1,
+      "p": 2.473822425730584e-07,
+      "cramers_v": 0.1279
+    },
+    "H4_topaze_vs_authority_mgmt": {
+      "chi2": 412.904,
+      "df": 5,
+      "p": 4.906604958601408e-87,
+      "cramers_v": 0.5038
+    },
+    "H5_stance_vs_breach": {
+      "chi2": 19.054,
+      "df": 5,
+      "p": 0.0018777565511682978,
+      "cramers_v": 0.1082
+    },
+    "H5b_domain_vs_breach": {
+      "chi2": 103.638,
+      "df": 9,
+      "p": 2.884723503926824e-18,
+      "cramers_v": 0.2524
+    },
+    "H6_learning_depth": {
+      "breach_mean": 1.363,
+      "intact_mean": 1.298,
+      "t": 2.696,
+      "p": 0.00702710953176256,
+      "cohens_d": 0.134
+    }
+  },
+  "figures": [
+    "figures\\fig1_longitudinal_2026.png",
+    "figures\\fig2_domain_breach_agency.png",
+    "figures\\fig3_breach_sociocultural_outcomes.png",
+    "figures\\fig4_cross_vendor_uncertainty_alignment.png"
+  ]
+}

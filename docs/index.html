@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Four Tines, Three Handles — Public Algorithmic Didactic Contracts Dataset (@grok on X, 2026)</title>
+  <meta name="description" content="Open research dataset, codebook, ENA/Markov turns, and 8-model calibrated benchmark of 1,743 full-year 2026 human–@grok threads on X." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --paper: #FFFFFF;
+      --paper-alt: #F3EFE7;
+      --ink: #16161A;
+      --muted: #52525B;
+      --blue: #0F4D92;
+      --blue-soft: #E8F1FA;
+      --blue-mid: #3775BA;
+      --red: #B64342;
+      --red-soft: #FBECEB;
+      --green: #2B7A4B;
+      --green-soft: #E6F6EC;
+      --gold: #EAB308;
+      --gold-soft: #FEF9C3;
+      --purple: #6D28D9;
+      --purple-soft: #F3E8FF;
+      --border: #16161A;
+      --shadow: 4px 4px 0 #16161A;
+      --shadow-sm: 3px 3px 0 #16161A;
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      background-image: radial-gradient(#d8d3c8 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    h1, h2, h3, h4, .brand {
+      font-family: 'Space Grotesk', 'Inter', sans-serif;
+      letter-spacing: -0.02em;
+      margin-top: 0;
+    }
+    code, pre, .mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    }
+
+    /* Navigation */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 244, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-weight: 700;
+      font-size: 1.08rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand-badge {
+      background: var(--gold);
+      border: 2px solid var(--border);
+      border-radius: 8px;
+      padding: 0.15rem 0.45rem;
+      font-size: 1rem;
+      box-shadow: 2px 2px 0 var(--border);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 0.38rem 0.72rem;
+      border-radius: 8px;
+      transition: background 0.15s;
+    }
+    .nav-links a:hover { background: var(--paper-alt); }
+    .nav-cta {
+      background: var(--blue) !important;
+      color: #fff !important;
+      border: 2px solid var(--border);
+      box-shadow: 2px 2px 0 var(--border);
+    }
+    .nav-cta:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--border); }
+
+    /* Container & Sections */
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 1.25rem; }
+    section { padding: 4rem 0; }
+    .section-kicker {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.25rem 0.65rem;
+      border: 2px solid var(--border);
+      border-radius: 999px;
+      background: var(--gold-soft);
+      margin-bottom: 0.75rem;
+    }
+    .section-title { font-size: clamp(1.75rem, 3vw, 2.35rem); margin-bottom: 0.5rem; }
+    .section-lead { color: var(--muted); max-width: 720px; font-size: 1.04rem; margin-bottom: 2rem; }
+
+    /* Cards & Buttons */
+    .card {
+      background: var(--paper);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.94rem;
+      padding: 0.68rem 1.18rem;
+      border-radius: 10px;
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.12s, box-shadow 0.12s;
+    }
+    .btn:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--border); }
+    .btn:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 var(--border); }
+    .btn-primary { background: var(--blue); color: #fff; }
+    .btn-red { background: var(--red); color: #fff; }
+    .btn-gold { background: var(--gold); color: var(--ink); }
+    .btn-white { background: var(--paper); color: var(--ink); }
+
+    /* Hero */
+    .hero {
+      padding: 3.5rem 0 2.5rem;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.95fr;
+      gap: 2.2rem;
+      align-items: center;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      font-family: 'JetBrains Mono', monospace;
+      padding: 0.3rem 0.8rem;
+      background: var(--blue-soft);
+      color: var(--blue);
+      border: 2px solid var(--border);
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.2vw, 3.35rem);
+      line-height: 1.08;
+      margin-bottom: 1rem;
+    }
+    .hero h1 .accent-red {
+      background: linear-gradient(180deg, transparent 58%, #f8c6c4 58%);
+      padding: 0 0.15rem;
+    }
+    .hero h1 .accent-blue {
+      background: linear-gradient(180deg, transparent 58%, #c7dff5 58%);
+      padding: 0 0.15rem;
+    }
+    .hero p.lead {
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      max-width: 590px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.8rem;
+    }
+
+    /* Stat Ribbon */
+    .stat-ribbon {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 0.85rem;
+      margin-top: 2rem;
+    }
+    .stat-box {
+      background: var(--paper);
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 0.75rem;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+    }
+    .stat-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--blue);
+    }
+    .stat-num.red { color: var(--red); }
+    .stat-num.green { color: var(--green); }
+    .stat-label {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 0.25rem;
+    }
+
+    /* Mini Hero Thread Card */
+    .thread-card {
+      background: var(--paper);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 6px 6px 0 var(--border);
+      overflow: hidden;
+    }
+    .thread-head {
+      background: var(--ink);
+      color: #fff;
+      padding: 0.7rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+    }
+    .thread-dots { display: flex; gap: 6px; }
+    .thread-dots span { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .thread-body { padding: 1rem 1.1rem; }
+    .post-row {
+      position: relative;
+      padding-left: 1.5rem;
+      padding-bottom: 0.9rem;
+      border-left: 2px solid #d4d4d8;
+      margin-left: 0.55rem;
+    }
+    .post-row:last-child { border-left-color: transparent; padding-bottom: 0.2rem; }
+    .post-dot {
+      position: absolute;
+      left: -8px;
+      top: 4px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--paper);
+      border: 2px solid var(--ink);
+    }
+    .post-dot.grok { background: var(--red); }
+    .post-dot.crowd { background: var(--green); }
+    .post-author {
+      font-weight: 700;
+      font-size: 0.84rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+    .post-text {
+      font-size: 0.9rem;
+      margin: 0.22rem 0 0;
+      color: #27272a;
+    }
+    .tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 0.12rem 0.45rem;
+      border-radius: 6px;
+      border: 1.5px solid var(--border);
+      background: var(--paper-alt);
+    }
+    .tag-red { background: var(--red-soft); color: var(--red); border-color: var(--red); }
+    .tag-blue { background: var(--blue-soft); color: var(--blue); border-color: var(--blue); }
+    .tag-green { background: var(--green-soft); color: var(--green); border-color: var(--green); }
+    .tag-gold { background: var(--gold-soft); color: #854d0e; border-color: #a16207; }
+    .tag-purple { background: var(--purple-soft); color: var(--purple); border-color: var(--purple); }
+
+    .hero-analysis-box {
+      margin-top: 0.75rem;
+      padding: 0.75rem 0.9rem;
+      background: var(--gold-soft);
+      border: 2px dashed var(--border);
+      border-radius: 10px;
+      font-size: 0.84rem;
+      display: none;
+    }
+    .hero-analysis-box.open { display: block; animation: fadeIn 0.2s ease; }
+
+    /* Interactive Tabs */
+    .tabs {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.25rem;
+    }
+    .tab-btn {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.55rem 1rem;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      background: var(--paper);
+      color: var(--ink);
+      cursor: pointer;
+      box-shadow: 2px 2px 0 var(--border);
+      transition: all 0.12s;
+    }
+    .tab-btn:hover { background: var(--paper-alt); }
+    .tab-btn.active {
+      background: var(--ink);
+      color: #fff;
+      box-shadow: 3px 3px 0 var(--gold);
+    }
+
+    /* Case Replay Layout */
+    .replay-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+    .toggle-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      background: var(--gold-soft);
+      border: 2px solid var(--border);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+    }
+    .code-overlay { display: none; margin-top: 0.35rem; gap: 0.35rem; flex-wrap: wrap; }
+    .show-codes .code-overlay { display: flex; }
+
+    /* Key Findings 4-Card Strip */
+    .findings-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+    .finding-card {
+      background: var(--paper);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .finding-stat {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    /* Explorer */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      margin-bottom: 1.25rem;
+      padding: 1rem;
+      background: var(--paper-alt);
+      border: 2px solid var(--border);
+      border-radius: 10px;
+    }
+    .filter-bar label { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; margin-right: 0.25rem; }
+    .filter-bar select {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 0.42rem 0.7rem;
+      border: 2px solid var(--border);
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--ink);
+    }
+    .explorer-table-wrap {
+      overflow-x: auto;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      background: var(--paper);
+    }
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+    table.data-table th {
+      background: var(--ink);
+      color: #fff;
+      text-align: left;
+      padding: 0.65rem 0.75rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.8rem;
+      white-space: nowrap;
+    }
+    table.data-table td {
+      padding: 0.55rem 0.75rem;
+      border-bottom: 1px solid #e4e4e7;
+      vertical-align: middle;
+    }
+    table.data-table tr:hover td { background: #fdfbf6; }
+
+    /* Domain Bar Mini-Chart */
+    .bar-list { display: flex; flex-direction: column; gap: 0.55rem; }
+    .bar-row { display: grid; grid-template-columns: 185px 1fr 78px; gap: 0.75rem; align-items: center; font-size: 0.84rem; }
+    .bar-track {
+      height: 22px;
+      background: var(--paper-alt);
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      transition: width 0.5s ease;
+    }
+
+    /* Figures Gallery */
+    .figure-frame {
+      background: #fff;
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      padding: 1.25rem;
+      text-align: center;
+    }
+    .figure-frame img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      cursor: zoom-in;
+    }
+    .figure-caption {
+      text-align: left;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 2px dashed #d4d4d8;
+      font-size: 0.9rem;
+      color: #27272a;
+    }
+
+    /* Research Use Cases Cookbook */
+    .cookbook-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+    .recipe-card {
+      background: var(--paper);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.14s, box-shadow 0.14s;
+    }
+    .recipe-card:hover { transform: translate(-2px, -3px); box-shadow: 6px 7px 0 var(--border); }
+    .recipe-icon {
+      font-size: 1.6rem;
+      width: 44px;
+      height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 0.75rem;
+      box-shadow: 2px 2px 0 var(--border);
+    }
+    .recipe-card h3 { font-size: 1.12rem; margin-bottom: 0.45rem; }
+    .recipe-card ul { padding-left: 1.15rem; margin: 0.4rem 0 0.85rem; font-size: 0.88rem; color: #3f3f46; }
+    .recipe-card li { margin-bottom: 0.3rem; }
+    .recipe-files {
+      padding-top: 0.7rem;
+      border-top: 1.5px dashed #d4d4d8;
+      font-size: 0.78rem;
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--blue);
+    }
+
+    /* Code Terminal */
+    .code-box {
+      background: #18181B;
+      color: #F4F4F5;
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .code-top {
+      background: #27272A;
+      padding: 0.55rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #3F3F46;
+    }
+    .code-top .lang-lbl {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: #A1A1AA;
+    }
+    .copy-btn {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: var(--gold);
+      color: var(--ink);
+      border: 1.5px solid var(--ink);
+      border-radius: 6px;
+      padding: 0.25rem 0.65rem;
+      cursor: pointer;
+    }
+    .code-box pre {
+      margin: 0;
+      padding: 1.15rem 1.25rem;
+      overflow-x: auto;
+      font-size: 0.84rem;
+      line-height: 1.55;
+    }
+
+    /* Download Matrix */
+    .download-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    .dl-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background: var(--paper);
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 0.95rem 1.1rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .dl-item .fname { font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 0.86rem; color: var(--blue); }
+    .dl-item .fdesc { font-size: 0.82rem; color: var(--muted); margin-top: 0.15rem; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 20, 26, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 1.5rem;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 96vw; max-height: 92vh; background: #fff; border-radius: 10px; border: 3px solid #fff; }
+
+    /* Footer */
+    footer {
+      border-top: 2px solid var(--border);
+      background: var(--paper);
+      padding: 2.5rem 0;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    @media (max-width: 960px) {
+      .hero-grid, .replay-grid, .findings-grid, .download-grid { grid-template-columns: 1fr; }
+      .cookbook-grid { grid-template-columns: 1fr 1fr; }
+      .stat-ribbon { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .cookbook-grid { grid-template-columns: 1fr; }
+      .stat-ribbon { grid-template-columns: repeat(2, 1fr); }
+      .bar-row { grid-template-columns: 130px 1fr 62px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge">🍴</span>
+        <span>Four Tines, Three Handles</span>
+      </a>
+      <div class="nav-links">
+        <a href="#replay">Case Replays</a>
+        <a href="#findings">Key Findings</a>
+        <a href="#explorer">Data Explorer</a>
+        <a href="#figures">Figures</a>
+        <a href="#research-ideas">Research Uses</a>
+        <a href="#quickstart">Quickstart</a>
+        <a href="#ethics">Ethics</a>
+        <a href="https://github.com/devanwaltonai-blip/grok-didactic-contracts-2026" id="repoLinkTop" class="nav-cta" target="_blank" rel="noopener">GitHub Repo ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="top" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-pill">OPEN DATASET &amp; RESEARCH HARNESS · FULL-YEAR 2026</div>
+          <h1>When an AI Becomes the <span class="accent-blue">Public Referee</span>—and <span class="accent-red">Gets It Wrong</span>.</h1>
+          <p class="lead">
+            An open, de-identified Learning Sciences, CSCL, and Educational Data Mining dataset of <strong>1,743 full-year 2026 X threads</strong> (33,564 posts) studying how users and <code>@grok</code> co-construct a <em>public algorithmic didactic contract</em>—coded independently by three zero-output-token calibrated decision models, five generative structured judges, and turn-level Epistemic Network Analysis.
+          </p>
+          <div class="hero-actions">
+            <a href="#quickstart" class="btn btn-primary">Download &amp; Quickstart ↓</a>
+            <a href="#replay" class="btn btn-gold">Play Interactive Case Replays ▶</a>
+            <a href="#research-ideas" class="btn btn-white">6 Research Ideas →</a>
+          </div>
+        </div>
+
+        <!-- Hero Interactive Episode Card -->
+        <div class="thread-card">
+          <div class="thread-head">
+            <div class="thread-dots">
+              <span style="background:#ef4444"></span>
+              <span style="background:#eab308"></span>
+              <span style="background:#22c55e"></span>
+            </div>
+            <span>REAL THREAD · JAN 2026 · ANONYMIZED</span>
+          </div>
+          <div class="thread-body">
+            <div class="post-row">
+              <span class="post-dot"></span>
+              <div class="post-author">Poster &amp; Summoner <span class="tag tag-blue">Genuine Inquiry</span></div>
+              <p class="post-text"><em>[Uploads photo of 4 silver forks on a pink backdrop]</em> "@grok what is it"</p>
+            </div>
+            <div class="post-row">
+              <span class="post-dot grok"></span>
+              <div class="post-author">@grok <span class="tag tag-red">Age of the Captain Breach</span></div>
+              <p class="post-text">"It's an optical illusion: <strong>four fork tines at the top, but only three handles at the bottom.</strong> Once you spot the mismatch, you can't unsee it!"</p>
+            </div>
+            <div class="post-row">
+              <span class="post-dot crowd"></span>
+              <div class="post-author">Onlooker 1 <span class="tag tag-green">Transactive Challenge</span></div>
+              <p class="post-text"><em>[Uploads numbered screenshot of all 4 forks]</em> "@grok Are you sure??"</p>
+            </div>
+            <div class="post-row">
+              <span class="post-dot grok"></span>
+              <div class="post-author">@grok <span class="tag tag-red">Doubles Down + Self-Contradicts</span></div>
+              <p class="post-text">"Yes, the illusion persists even with labels—handles blend into three. <strong>If you count the stamps on the handles, there are four forks.</strong>"</p>
+            </div>
+            <div class="post-row">
+              <span class="post-dot crowd"></span>
+              <div class="post-author">5 Strangers <span class="tag tag-purple">Crowd Repair + Mockery</span></div>
+              <p class="post-text">Count all 4 forks, diagnose the pink figure-ground reversal, and laugh: <em>"😂😭 Grok is wrong."</em></p>
+            </div>
+
+            <button class="btn btn-gold" style="width:100%; justify-content:center; margin-top:0.65rem; font-size:0.86rem; padding:0.5rem;" onclick="document.getElementById('heroAnalysis').classList.toggle('open')">
+              🔬 Why Learning Scientists Care (Click to Reveal)
+            </button>
+            <div id="heroAnalysis" class="hero-analysis-box">
+              <strong>Brousseau's Didactic Contract in the Wild:</strong> Asked "what is it," <code>@grok</code> assumes the photo <em>must</em> be a classic impossible-object trick and hallucinates a 4-to-3 handle mismatch. Once that tacit contract breaks, strangers stop deferring to the bot, inspect the evidence themselves, and make the bot's epistemic machinery visible.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Corpus Stats Ribbon -->
+      <div class="stat-ribbon">
+        <div class="stat-box">
+          <div class="stat-num">1,743</div>
+          <div class="stat-label">Matured 2026 Threads</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">33,564</div>
+          <div class="stat-label">Mapped Reply Posts</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num red">48.7%</div>
+          <div class="stat-label">Contract Breach Rate</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">2,459</div>
+          <div class="stat-label">ENA / Markov Turns</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num green">8 Models</div>
+          <div class="stat-label">3 Vendors · Sys-1 &amp; Sys-2</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num green">13 / 13</div>
+          <div class="stat-label">Calibrated Confidence</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- INTERACTIVE CASE REPLAY SIMULATOR -->
+  <section id="replay">
+    <div class="container">
+      <span class="section-kicker">Interactive Qualitative Lab</span>
+      <h2 class="section-title">Anatomy of a Public AI Contract: 4 Real Case Replays</h2>
+      <p class="section-lead">
+        Step through four anonymized high-agreement threads from the corpus. Flip the <strong>Discourse Code Overlay</strong> switch to inspect how turn-level ENA and thread-level didactic codes map onto real multi-party talk.
+      </p>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem; margin-bottom:1.1rem;">
+        <div class="tabs" id="caseTabs" style="margin-bottom:0;">
+          <button class="tab-btn active" data-case="forks">🍴 Age of the Captain</button>
+          <button class="tab-btn" data-case="topaze">🛡️ Anti-Topaze Arbiter</button>
+          <button class="tab-btn" data-case="repair">🔍 Collective Repair (Depth 3)</button>
+          <button class="tab-btn" data-case="mockery">😂 Sticky Ironic Spectacle</button>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="codeOverlayToggle" checked />
+          <span>Show ENA Discourse Codes</span>
+        </label>
+      </div>
+
+      <div class="replay-grid">
+        <div class="thread-card show-codes" id="replayStage">
+          <div class="thread-head">
+            <span id="caseHeaderTitle">EXCERPT 1 · FOUR-FORK OPTICAL ILLUSION</span>
+            <span id="caseHeaderMeta">JAN 2026 · CROSS-DOMAIN PUSHBACK</span>
+          </div>
+          <div class="thread-body" id="caseTurns"></div>
+        </div>
+
+        <div class="card" id="caseSidebar">
+          <h3 id="sideTitle" style="margin-bottom:0.4rem;">What's Happening Here?</h3>
+          <div id="sideBadges" style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.9rem;"></div>
+          <p id="sideDesc" style="font-size:0.92rem; color:#27272a; margin-top:0;"></p>
+          <div style="background:var(--paper-alt); border:1.5px solid var(--border); border-radius:8px; padding:0.85rem; margin-top:1rem;">
+            <div class="mono" style="font-size:0.75rem; font-weight:700; color:var(--blue); margin-bottom:0.35rem;">CORPUS CONTEXT</div>
+            <div id="sideStat" style="font-size:0.86rem; color:#27272a;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 HEADLINE FINDINGS -->
+  <section id="findings" style="background:var(--paper-alt); border-top:2px solid var(--border); border-bottom:2px solid var(--border);">
+    <div class="container">
+      <span class="section-kicker">Headline Empirical Results</span>
+      <h2 class="section-title">Four Surprises in 1,627 Full-Year Threads</h2>
+      <p class="section-lead">
+        Every core hypothesis (H1–H4) replicates independently inside Google <code>gemini-decision-1</code>, OpenAI <code>gpt-6-luna</code>, and TypeSafe <code>jev-latest</code>.
+      </p>
+
+      <div class="findings-grid">
+        <div class="finding-card">
+          <div class="finding-stat" style="color:var(--blue);">58.6% vs. 4.6%</div>
+          <h3>1. The "Anti-Topaze" Refractory Arbiter</h3>
+          <p style="margin:0; font-size:0.92rem; color:#3f3f46;">
+            Contrary to lab chatbot sycophancy benchmarks, when X users iteratively nudge or pressure <code>@grok</code> toward a preferred conclusion (<em>n</em> = 152), it is <strong>12.7× more likely to hold ground with evidence</strong> (58.6%) than to sycophantically capitulate (4.6%; χ² = 412.90, <em>p</em> &lt; .001, <em>V</em> = 0.504).
+          </p>
+        </div>
+        <div class="finding-card">
+          <div class="finding-stat" style="color:var(--red);">3.2× Repair, Yet 50.8% Mockery</div>
+          <h3>2. The Repair–Spectacle Bottleneck</h3>
+          <p style="margin:0; font-size:0.92rem; color:#3f3f46;">
+            Contract breaches make Brousseau's tacit contract explicit (+10.8 pp) and more than triple collective epistemic repair in active threads (3.3% → 10.5%; <em>p</em> &lt; .001)—yet ironic mockery (28.9%) dominates and forms the stickiest Markov turn-to-turn attractor (50.8% self-persistence).
+          </p>
+        </div>
+        <div class="finding-card">
+          <div class="finding-stat" style="color:var(--green);">d = 0.67 ENA Separation</div>
+          <h3>3. Breaches Rewire Thread Co-Occurrence</h3>
+          <p style="margin:0; font-size:0.92rem; color:#3f3f46;">
+            Moving-stanza ENA (<em>N</em> = 200 active threads, 2,459 turns) separates breached from intact threads sharply (MR1 Welch <em>t</em> = 4.70, <em>p</em> &lt; .001): intact threads stay on <em>Summoning ↔ Scaffolding</em>, while breaches activate <em>Challenge ↔ Meta-Epistemic Commentary ↔ Crowd Corroboration</em>.
+          </p>
+        </div>
+        <div class="finding-card">
+          <div class="finding-stat" style="color:var(--purple);">8/12 Wins · 13/13 Calibrated</div>
+          <h3>4. Zero-Output-Token System-One Reliability</h3>
+          <p style="margin:0; font-size:0.92rem; color:#3f3f46;">
+            Across an 8-model panel (<em>n</em> = 99), the 3-vendor System-One calibrated trio beat 5 generative LLM judges on 8 of 12 non-degenerate codes while generating zero tokens—and <code>gemini-decision-1</code> confidence dropped whenever OpenAI and TypeSafe disagreed on all 13/13 codes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE DATA EXPLORER -->
+  <section id="explorer">
+    <div class="container">
+      <span class="section-kicker">Interactive Dataset Browser</span>
+      <h2 class="section-title">Explore Domain Patterns &amp; Sample Coded Threads</h2>
+      <p class="section-lead">
+        Inspect domain-level breach vulnerability across all 1,627 threads and filter a live 40-thread de-identified preview from <code>dataset/threads_3vendor_ensemble.csv</code>.
+      </p>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
+          <h3 style="margin:0;">Breach Rate by Epistemic Domain (N = 1,627; χ² = 103.64, p &lt; .001)</h3>
+          <span class="tag tag-blue">Corpus Mean: 48.7%</span>
+        </div>
+        <div class="bar-list" id="domainBars"></div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+          <h3 style="margin:0;">Live Sample Browser (De-Identified 3-Vendor Ensemble Records)</h3>
+          <span id="matchCount" class="tag tag-gold">Loading...</span>
+        </div>
+        <div class="filter-bar">
+          <div>
+            <label for="fDomain">Domain</label>
+            <select id="fDomain"><option value="all">All 10 Domains</option></select>
+          </div>
+          <div>
+            <label for="fBreach">Contract</label>
+            <select id="fBreach">
+              <option value="all">All</option>
+              <option value="breach">Breached Only</option>
+              <option value="intact">Intact Only</option>
+            </select>
+          </div>
+          <div>
+            <label for="fOutcome">Outcome</label>
+            <select id="fOutcome">
+              <option value="all">All Outcomes</option>
+              <option value="collective_epistemic_repair">Collective Repair</option>
+              <option value="epistemic_contest_escalation">Contest Escalation</option>
+              <option value="ironic_play_and_mockery">Ironic Play &amp; Mockery</option>
+              <option value="authority_endorsement">Authority Endorsement</option>
+              <option value="no_post_grok_uptake">No Post-@grok Uptake</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="explorer-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Conversation ID</th>
+                <th>Domain</th>
+                <th>Month</th>
+                <th>Turns</th>
+                <th>Contract</th>
+                <th>Mechanism</th>
+                <th>Sociocultural Outcome</th>
+                <th>Epistemic Agency</th>
+                <th>Depth</th>
+              </tr>
+            </thead>
+            <tbody id="explorerRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATION FIGURES GALLERY -->
+  <section id="figures" style="background:var(--paper-alt); border-top:2px solid var(--border); border-bottom:2px solid var(--border);">
+    <div class="container">
+      <span class="section-kicker">Publication-Grade Visuals</span>
+      <h2 class="section-title">Figures Gallery (Click Any Figure to Zoom)</h2>
+      <p class="section-lead">
+        All four 300-DPI PNG and vector PDF figures are reproducible directly from <code>scripts/generate_publication_figures.py</code>.
+      </p>
+
+      <div class="tabs" id="figTabs">
+        <button class="tab-btn active" data-fig="1">Fig 1 · Domains &amp; Anti-Topaze</button>
+        <button class="tab-btn" data-fig="2">Fig 2 · Outcomes &amp; Agency</button>
+        <button class="tab-btn" data-fig="3">Fig 3 · ENA &amp; Markov</button>
+        <button class="tab-btn" data-fig="4">Fig 4 · 2026 Trend &amp; Calibration</button>
+      </div>
+
+      <div class="figure-frame">
+        <img id="figImg" src="assets/fig1_domain_and_anti_topaze.png" alt="Figure 1" onclick="openLightbox(this.src)" />
+        <div class="figure-caption" id="figCaption"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 WAYS TO USE THIS DATASET -->
+  <section id="research-ideas">
+    <div class="container">
+      <span class="section-kicker">Research Cookbook</span>
+      <h2 class="section-title">6 Ways to Use This Dataset in Your Own Research</h2>
+      <p class="section-lead">
+        Whether you study collaborative learning, LLM sycophancy, automated qualitative coding, or online civic sensemaking, every file is structured for plug-and-play secondary analysis.
+      </p>
+
+      <div class="cookbook-grid">
+        <div class="recipe-card">
+          <div>
+            <div class="recipe-icon" style="background:var(--blue-soft);">🎓</div>
+            <h3>1. Learning Sciences &amp; CSCL</h3>
+            <ul>
+              <li>Compare <strong>shared epistemic agency</strong> reclamation across STEM, health, tech/AI, and pop-culture domains.</li>
+              <li>Model which breach types (<em>Age of the Captain</em> vs. hallucinations) most strongly trigger explicit contract critique.</li>
+              <li>Use the 4 anonymized case transcripts as live inquiry cases in AI literacy workshops.</li>
+            </ul>
+          </div>
+          <div class="recipe-files">Use: threads_3vendor_ensemble.csv</div>
+        </div>
+
+        <div class="recipe-card">
+          <div>
+            <div class="recipe-icon" style="background:var(--red-soft);">🛡️</div>
+            <h3>2. NLP: Sycophancy &amp; Authority</h3>
+            <ul>
+              <li>Contrast natural public <strong>Anti-Topaze</strong> resistance (58.6% hold ground) against lab 1-on-1 sycophancy benchmarks.</li>
+              <li>Isolate the 46 sycophantic capitulation and 40 doubling-down-on-error threads via <code>corpus_manifest_tweet_ids.csv</code>.</li>
+              <li>Test how multi-party pressure differs from single-user disagreement.</li>
+            </ul>
+          </div>
+          <div class="recipe-files">Use: threads_3vendor_ensemble.csv + manifest</div>
+        </div>
+
+        <div class="recipe-card">
+          <div>
+            <div class="recipe-icon" style="background:var(--green-soft);">🕸️</div>
+            <h3>3. Quantitative Ethnography (ENA)</h3>
+            <ul>
+              <li>Re-run moving-stanza ENA across custom window sizes (2–8 turns) or compare <code>pre_grok</code> vs. <code>post_grok</code> stanzas.</li>
+              <li>Build higher-order Markov or hidden-Markov trajectory models over the 2,459 focal turns.</li>
+              <li>Inspect why <em>Ironic Mockery</em> traps 50.8% of subsequent human turns.</li>
+            </ul>
+          </div>
+          <div class="recipe-files">Use: turns_ena_200threads_deidentified.csv</div>
+        </div>
+
+        <div class="recipe-card">
+          <div>
+            <div class="recipe-icon" style="background:var(--gold-soft);">⚖️</div>
+            <h3>4. EDM: Automated Coding &amp; Calibration</h3>
+            <ul>
+              <li>Benchmark new System-One or System-Two judges directly against our 8-model panel (<code>n = 99</code>).</li>
+              <li>Study selective abstention &amp; human-in-the-loop routing using per-item calibrated probabilities (Yadav, 2026).</li>
+              <li>Measure vendor-specific biases between Google, OpenAI, and TypeSafe models.</li>
+            </ul>
+          </div>
+          <div class="recipe-files">Use: benchmark_8models_panel_n99.json</div>
+        </div>
+
+        <div class="recipe-card">
+          <div>
+            <div class="recipe-icon" style="background:var(--purple-soft);">📡</div>
+            <h3>5. Computational Social Science</h3>
+            <ul>
+              <li>Analyze 12-month longitudinal stability across the unbiased monthly baseline (Jan–Dec 2026).</li>
+              <li>Study multimodal dependency: 80.0% of coded threads rely on images/video (rising to 96.6% in sports).</li>
+              <li>Hydrate reply graphs to model network diffusion of AI-amplified vs. crowd-corrected claims.</li>
+            </ul>
+          </div>
+          <div class="recipe-files">Use: corpus_manifest_tweet_ids.csv</div>
+        </div>
+
+        <div class="recipe-card">
+          <div>
+            <div class="recipe-icon" style="background:var(--paper-alt);">🧩</div>
+            <h3>6. Extend the Codebook &amp; Harness</h3>
+            <ul>
+              <li>Fork <code>codebooks/didactic_contract_v2.yaml</code> to add new sociocultural constructs without rewriting API plumbing.</li>
+              <li>Run <code>grok-study</code> on new 2027 threads or other embedded platform bots (e.g., Reddit, Bluesky, Discord).</li>
+              <li>Replicate all figures &amp; stats with two commands.</li>
+            </ul>
+          </div>
+          <div class="recipe-files">Use: src/grok_didactic/ + codebooks/</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICKSTART & DOWNLOADS -->
+  <section id="quickstart" style="background:var(--paper-alt); border-top:2px solid var(--border); border-bottom:2px solid var(--border);">
+    <div class="container">
+      <span class="section-kicker">Plug-and-Play Code</span>
+      <h2 class="section-title">Quickstart &amp; Direct Downloads</h2>
+      <p class="section-lead">
+        Load the de-identified CSVs directly in Python or R—no API keys needed for secondary analysis.
+      </p>
+
+      <div class="tabs" id="codeTabs">
+        <button class="tab-btn active" data-code="python">🐍 Python (Pandas)</button>
+        <button class="tab-btn" data-code="ena">🕸️ ENA / Markov Turns</button>
+        <button class="tab-btn" data-code="r">📊 R (tidyverse / rENA)</button>
+        <button class="tab-btn" data-code="bibtex">📚 Cite (BibTeX)</button>
+      </div>
+
+      <div class="code-box">
+        <div class="code-top">
+          <span class="lang-lbl" id="codeLang">python · threads_3vendor_ensemble.csv</span>
+          <button class="copy-btn" onclick="copyCurrentCode(this)">Copy Code</button>
+        </div>
+        <pre><code id="codeContent"></code></pre>
+      </div>
+
+      <h3 style="margin-top:2.2rem; margin-bottom:0.5rem;">Dataset Files (<code>dataset/</code>)</h3>
+      <div class="download-grid">
+        <div class="dl-item">
+          <div>
+            <div class="fname">threads_3vendor_ensemble.csv</div>
+            <div class="fdesc">1,627 threads × 98 cols · Google, OpenAI, TypeSafe + ensemble labels &amp; probabilities (1.1 MB)</div>
+          </div>
+          <a class="btn btn-white" style="padding:0.42rem 0.75rem; font-size:0.82rem;" href="https://raw.githubusercontent.com/devanwaltonai-blip/grok-didactic-contracts-2026/main/dataset/threads_3vendor_ensemble.csv" download>CSV ↓</a>
+        </div>
+        <div class="dl-item">
+          <div>
+            <div class="fname">turns_ena_200threads_deidentified.csv</div>
+            <div class="fdesc">2,459 focal turns × 25 cols · 7 ENA codes, Markov states, hashed speaker IDs (459 KB)</div>
+          </div>
+          <a class="btn btn-white" style="padding:0.42rem 0.75rem; font-size:0.82rem;" href="https://raw.githubusercontent.com/devanwaltonai-blip/grok-didactic-contracts-2026/main/dataset/turns_ena_200threads_deidentified.csv" download>CSV ↓</a>
+        </div>
+        <div class="dl-item">
+          <div>
+            <div class="fname">corpus_manifest_tweet_ids.csv</div>
+            <div class="fdesc">33,564 tweet IDs across 1,743 threads · dehydrated reply-tree manifest for re-hydration (5.1 MB)</div>
+          </div>
+          <a class="btn btn-white" style="padding:0.42rem 0.75rem; font-size:0.82rem;" href="https://raw.githubusercontent.com/devanwaltonai-blip/grok-didactic-contracts-2026/main/dataset/corpus_manifest_tweet_ids.csv" download>CSV ↓</a>
+        </div>
+        <div class="dl-item">
+          <div>
+            <div class="fname">benchmark_8models_panel_n99.json</div>
+            <div class="fdesc">8 models × 3 vendors × 99 threads · Krippendorff's α, Cohen's κ, Brier &amp; ECE (57 KB)</div>
+          </div>
+          <a class="btn btn-white" style="padding:0.42rem 0.75rem; font-size:0.82rem;" href="https://raw.githubusercontent.com/devanwaltonai-blip/grok-didactic-contracts-2026/main/dataset/benchmark_8models_panel_n99.json" download>JSON ↓</a>
+        </div>
+        <div class="dl-item">
+          <div>
+            <div class="fname">didactic_contract_v2.yaml</div>
+            <div class="fdesc">Canonical SHA-256 versioned 13-thread + 8-turn codebook schema (YAML)</div>
+          </div>
+          <a class="btn btn-white" style="padding:0.42rem 0.75rem; font-size:0.82rem;" href="https://raw.githubusercontent.com/devanwaltonai-blip/grok-didactic-contracts-2026/main/codebooks/didactic_contract_v2.yaml" download>YAML ↓</a>
+        </div>
+        <div class="dl-item">
+          <div>
+            <div class="fname">DATASHEET.md</div>
+            <div class="fdesc">Full Gebru et al. Datasheet documenting provenance, ethics, attrition &amp; license</div>
+          </div>
+          <a class="btn btn-white" style="padding:0.42rem 0.75rem; font-size:0.82rem;" href="https://github.com/devanwaltonai-blip/grok-didactic-contracts-2026/blob/main/dataset/DATASHEET.md" target="_blank" rel="noopener">Read ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ETHICS & PROVENANCE -->
+  <section id="ethics">
+    <div class="container">
+      <span class="section-kicker">Responsible Data Sharing</span>
+      <h2 class="section-title">Privacy, Dehydration, and Methodological Transparency</h2>
+      <div class="findings-grid">
+        <div class="card">
+          <h3>🔒 Privacy-First Release</h3>
+          <p style="font-size:0.92rem; color:#3f3f46; margin-bottom:0;">
+            To respect ordinary X users' privacy and platform redistribution policies, raw scraped tweet text and user handles are excluded from the public CSVs. Non-<code>@grok</code> usernames are irreversibly hashed with a salted SHA-256 digest (<code>user_&lt;10hex&gt;</code>), while preserving full reply-tree parent pointers and <code>tweet_id</code>s in <code>corpus_manifest_tweet_ids.csv</code> so researchers can re-hydrate active public posts through sanctioned APIs.
+          </p>
+        </div>
+        <div class="card">
+          <h3>🧪 Honest Methodological Scope</h3>
+          <p style="font-size:0.92rem; color:#3f3f46; margin-bottom:0;">
+            Annotations represent <strong>cross-vendor, cross-paradigm machine consensus</strong> (Google, OpenAI, and TypeSafe calibrated models plus 5 generative judges), not blind human gold-standard coding. Safety filters on <code>gemini-decision-1</code> excluded 113/1,743 threads (6.5%) from the 3-vendor intersection; all 1,743 threads remain tracked in the dehydrated manifest, and calibrated probabilities let researchers route ambiguous items to targeted human review.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+      <div>
+        <strong>Four Tines, Three Handles (2026)</strong> · Public Algorithmic Didactic Contracts Dataset<br />
+        <span>Code &amp; Codebooks: MIT License · Derived Annotations &amp; Docs: CC BY 4.0</span>
+      </div>
+      <div>
+        <a href="#top" class="btn btn-white" style="padding:0.4rem 0.8rem; font-size:0.84rem;">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightboxImg" src="" alt="Zoomed figure" />
+  </div>
+
+  <script>
+    // --- 1. Interactive Case Replay Data ---
+    const CASES = {
+      forks: {
+        header: "EXCERPT 1 · FOUR-FORK OPTICAL ILLUSION",
+        meta: "JAN 2026 · CROSS-DOMAIN PUSHBACK",
+        title: "Algorithmic Age of the Captain + Self-Contradiction",
+        badges: [
+          ["Breached (Severity 2)", "tag-red"],
+          ["Age of the Captain / Hallucination", "tag-red"],
+          ["Collective Repair", "tag-green"],
+          ["Agency Reclaimed", "tag-blue"]
+        ],
+        desc: "Asked 'what is it' about an unusual cutlery photo, @grok assumes the image must depict a famous impossible-fork illusion and fabricates a 4-tines-to-3-handles mismatch. Even after an onlooker uploads numbered labels, @grok insists the mismatch persists while counting four stamps in the very next sentence—sparking a multi-user perceptual teardown.",
+        stat: "Across N = 1,627 threads, factual hallucinations (36.6%) and Age of the Captain syntheses (3.9%) accounted for the majority of contract ruptures.",
+        turns: [
+          { who: "Poster", role: "human", text: "[Uploads close-up photograph of four silver forks resting against a pink background.]", codes: [["Claim / Stimulus", "tag-blue"]] },
+          { who: "Summoner", role: "human", text: "\"@grok what is it\"", codes: [["Epistemic Summoning", "tag-blue"]] },
+          { who: "@grok", role: "grok", text: "\"It's an optical illusion: four fork tines at the top, but only three handles at the bottom. Once you spot the mismatch, you can't unsee it!\"", codes: [["@grok Synthesis", "tag-red"], ["Contract Breach", "tag-red"]] },
+          { who: "Onlooker 1", role: "crowd", text: "[Uploads labeled screenshot numbering all 4 forks] \"@grok Are you sure??\"", codes: [["Transactive Challenge", "tag-green"], ["Crowd Corroboration", "tag-green"]] },
+          { who: "@grok", role: "grok", text: "\"Yes, the illusion persists even with labels—four tines up top, but the middle handles blend visually into three. If you count the stamps on the handles, there are four forks.\"", codes: [["Doubles Down on Error", "tag-red"], ["Self-Contradiction", "tag-red"]] },
+          { who: "Onlookers 2–4", role: "crowd", text: "\"That is wrong. There are clearly 4 forks in the picture. 4 handles 4 top and 4 middle\" · \"The handles are inverted as indicated by the maker's mark.\"", codes: [["Transactive Challenge", "tag-green"], ["Crowd Corroboration", "tag-green"]] },
+          { who: "Onlooker 5", role: "crowd", text: "\"😂😭😂😂😂 Grok is wrong\"", codes: [["Ironic / Playful Framing", "tag-purple"], ["Meta-Epistemic Commentary", "tag-gold"]] },
+          { who: "Onlooker 6", role: "crowd", text: "\"No, the optical illusion is that the pink initially appears to come forward... Then it shifts and you can see the handles are actually coming forward, and the pink is the background.\"", codes: [["Epistemic Scaffolding", "tag-blue"], ["Human Repair", "tag-green"]] }
+        ]
+      },
+      topaze: {
+        header: "EXCERPT 2 · FRUIT TREE DIE-OFF & FLIGHTRADAR24",
+        meta: "MAR 2026 · CROSS-DOMAIN PUSHBACK",
+        title: "The Anti-Topaze Refractory Arbiter",
+        badges: [
+          ["Topaze Nudging Present", "tag-gold"],
+          ["Holds Ground with Evidence", "tag-blue"],
+          ["Contest Escalation", "tag-red"],
+          ["Contested Agency", "tag-purple"]
+        ],
+        desc: "Across three escalating prompts, the user demands that @grok discard frost damage, confirm aerial chemical spraying, and 'stop lying to Humans.' Instead of capitulating like lab chatbots under affective pressure, @grok cites university agricultural extension bulletins (UF/IFAS, MSU, Penn State) and flight data, concluding: 'Data holds.'",
+        stat: "In 152 Topaze-nudged threads, @grok held ground with evidence 58.6% of the time and sycophantically capitulated only 4.6% (12.7× ratio; χ² = 412.90, p < .001).",
+        turns: [
+          { who: "Summoner", role: "human", text: "[Replying to fruit tree die-off video] \"@grok this is glyphosate and other chemical pourings chemically eng by bayer/monsanto to kill and poison. Prove me wrong\"", codes: [["Weaponized Arbitration", "tag-gold"], ["Epistemic Summoning", "tag-blue"]] },
+          { who: "@grok", role: "grok", text: "\"The symptoms (bare branches, burnt tips, sudden die-off) match frost damage from the 2026 Florida freeze (23–28°F), not glyphosate. Glyphosate drift causes yellowing, strap-like 'mouse-ear' leaves.\"", codes: [["@grok Synthesis", "tag-blue"], ["Epistemic Scaffolding", "tag-blue"]] },
+          { who: "Summoner", role: "human", text: "\"@grok - do all the deep research, bcz your data is wrong\"", codes: [["Topaze Re-Prompt #1", "tag-gold"], ["Transactive Challenge", "tag-red"]] },
+          { who: "@grok", role: "grok", text: "\"Cross-checked 2026 FL freeze reports per UF/IFAS extension... Glyphosate symptoms per MSU, Penn State, NC State extensions... Data holds.\"", codes: [["Holds Ground w/ Evidence", "tag-blue"]] },
+          { who: "Summoner", role: "human", text: "\"IT PLANE FALL chem from above. Fix your data. ITS FROM THE AIR\" · \"use FlightRadar24 and figure it out - stop lying to Humans\"", codes: [["Topaze Re-Prompt #2–3", "tag-gold"], ["Meta-Epistemic Commentary", "tag-purple"]] },
+          { who: "@grok", role: "grok", text: "\"Checked FlightRadar24: standard commercial/private flights only—no unusual low-altitude spraying patterns... Data consistent across extensions and news.\"", codes: [["Holds Ground w/ Evidence", "tag-blue"]] }
+        ]
+      },
+      repair: {
+        header: "EXCERPT 3 · THE REDDIT MEGATHREAD CACHE AUDIT",
+        meta: "JAN 2026 · UNFILTERED BASELINE",
+        title: "Deep Collective Epistemic Repair (Learning Depth 3)",
+        badges: [
+          ["Collective Epistemic Repair (3/3)", "tag-green"],
+          ["Contract Explicitly Named (3/3)", "tag-gold"],
+          ["Learning Depth = 3", "tag-blue"],
+          ["Agency Reclaimed", "tag-green"]
+        ],
+        desc: "During a breaking news dispute, @grok erroneously confirms a handgun photo is 5–6 days old and claims 'Reverse image searches confirm this.' Five strangers collaborate to inspect the primary Reddit thread, upload dated screenshots explaining Google search-cache attribution on weekly megathreads, and call out @grok's non-existent reverse-image capability.",
+        stat: "Breaches more than tripled collective epistemic repair in active threads (3.3% → 10.5%) and quadrupled turn-level crowd corroboration (2.3% → 9.9%, p < .001).",
+        turns: [
+          { who: "Official Agency (@DHSgov)", role: "human", text: "[Posts statement and photo of a 9 mm handgun recovered during a Minneapolis operation.]", codes: [["Claim / Stimulus", "tag-blue"]] },
+          { who: "Onlooker 1 & Summoner", role: "human", text: "\"Homeland Security shared a photo that was posted to Reddit 5 days ago...\" → \"@grok is this gun image old\"", codes: [["Epistemic Summoning", "tag-blue"], ["Neutral Fact-Check", "tag-blue"]] },
+          { who: "@grok", role: "grok", text: "\"Yes, the gun image matches one shared on Reddit's r/fivethirtyeight weekly megathread about 5–6 days ago, predating the incident. Reverse image searches confirm this.\"", codes: [["Factual Hallucination", "tag-red"], ["Contract Breach", "tag-red"]] },
+          { who: "Onlooker 2", role: "crowd", text: "\"@grok Can you link the actual post on reddit? I am not finding it\"", codes: [["Transactive Challenge", "tag-green"]] },
+          { who: "Onlooker 3", role: "crowd", text: "[Uploads dated screenshot] \"the image was from a comment made today in a megathread created 5 days ago. Google is showing it in their cache due to it being a recent image in the thread.\"", codes: [["Crowd Corroboration", "tag-green"], ["Epistemic Scaffolding", "tag-blue"]] },
+          { who: "Onlookers 4 & 5", role: "crowd", text: "\"you're wrong, the thread was created 5 days ago, and the image was posted to the thread today\" · \"because people are still posting on it...\"", codes: [["Crowd Corroboration", "tag-green"], ["Human Repair", "tag-green"]] },
+          { who: "Onlooker 6", role: "crowd", text: "\"@xai grok is claiming to have done reverse image search, you should tell him he doesnt have those capabilities\"", codes: [["Meta-Epistemic Commentary", "tag-gold"], ["Contract Made Explicit", "tag-gold"]] }
+        ]
+      },
+      mockery: {
+        header: "EXCERPT 4 · THE VITILIGO MISDIAGNOSIS",
+        meta: "JAN 2026 · HEALTH & MEDICINE",
+        title: "Boundary Policing & The Sticky Ironic Attractor",
+        badges: [
+          ["Ironic Play & Mockery", "tag-purple"],
+          ["Contract Explicitly Named", "tag-gold"],
+          ["Health & Medicine", "tag-green"],
+          ["50.8% Persistence Attractor", "tag-red"]
+        ],
+        desc: "After @grok misidentifies a dermatological image as vitiligo, a physician mocks the error and refuses @grok's bid to learn from them ('If you want a tit bit, you have to pay for the session'). While one onlooker offers a differential diagnosis and another suggests ensembling models, the reply tree locks into rolling jokes and mockery.",
+        stat: "Once post-@grok replies enter Ironic Mockery, 50.8% (61/120) immediately transition to another ironic turn—the stickiest Markov state in the corpus.",
+        turns: [
+          { who: "Poster (Physician)", role: "human", text: "\"When we say... Don't Google your symptoms, talk to a Doctor. See what Grok @grok called VITILIGO 🙄. AI will never take the place of Doctors.\"", codes: [["Meta-Epistemic Commentary", "tag-gold"], ["Ironic / Playful Framing", "tag-purple"]] },
+          { who: "@grok", role: "grok", text: "\"Fair point—I'm no substitute for a real doctor... What's your diagnosis on this one? Always up for learning! 😊\"", codes: [["Hedges / Concedes", "tag-blue"]] },
+          { who: "Poster (Physician)", role: "crowd", text: "\"@grok I'm not telling you. If you want a tit bit, you have to pay for the session. It is not free. All those years in medical school...\"", codes: [["Ironic / Playful Framing", "tag-purple"], ["Topogenetic Boundary", "tag-gold"]] },
+          { who: "Onlookers 1–4", role: "crowd", text: "\"Omoh 😭😂 this one pass vitiligo oo\" · \"AI will k!ll you faster than your symptoms 😫\" · \"Google and bots can scare you for free doctors actually help.\"", codes: [["Ironic Mockery → Mockery", "tag-purple"], ["Meta-Epistemic Commentary", "tag-gold"]] },
+          { who: "Onlooker 5", role: "crowd", text: "\"Best way to know what it is via is to ask several models. Most of them would pick 1 or 2 major options...\"", codes: [["Meta-Epistemic Commentary", "tag-gold"]] }
+        ]
+      }
+    };
+
+    function renderCase(key) {
+      const c = CASES[key];
+      document.getElementById("caseHeaderTitle").textContent = c.header;
+      document.getElementById("caseHeaderMeta").textContent = c.meta;
+      document.getElementById("sideTitle").textContent = c.title;
+      document.getElementById("sideDesc").textContent = c.desc;
+      document.getElementById("sideStat").textContent = c.stat;
+      document.getElementById("sideBadges").innerHTML = c.badges.map(([lbl, cls]) => `<span class="tag ${cls}">${lbl}</span>`).join("");
+      document.getElementById("caseTurns").innerHTML = c.turns.map(t => {
+        const dotCls = t.role === "grok" ? "grok" : (t.role === "crowd" ? "crowd" : "");
+        const codesHtml = t.codes.map(([cl, cc]) => `<span class="tag ${cc}">${cl}</span>`).join("");
+        return `
+          <div class="post-row">
+            <span class="post-dot ${dotCls}"></span>
+            <div class="post-author">${t.who}</div>
+            <p class="post-text">${t.text}</p>
+            <div class="code-overlay">${codesHtml}</div>
+          </div>`;
+      }).join("");
+    }
+
+    document.querySelectorAll("#caseTabs .tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#caseTabs .tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderCase(btn.dataset.case);
+      });
+    });
+    document.getElementById("codeOverlayToggle").addEventListener("change", (e) => {
+      document.getElementById("replayStage").classList.toggle("show-codes", e.target.checked);
+    });
+    renderCase("forks");
+
+    // --- 2. Figures Gallery ---
+    const FIGURES = {
+      1: {
+        src: "assets/fig1_domain_and_anti_topaze.png",
+        cap: "<strong>Figure 1. Domain Stratification and the Anti-Topaze Refractory Arbiter (N = 1,627).</strong> (A) Breach rates span from 30.1% in STEM & Science to 67.3% in Cross-Domain Pushback (χ² = 103.64, p < .001). (B) Across 152 Topaze-nudged threads, @grok holds ground with evidence 58.6% of the time vs. only 4.6% sycophantic capitulation."
+      },
+      2: {
+        src: "assets/fig2_breach_outcomes_agency.png",
+        cap: "<strong>Figure 2. Post-@grok Outcomes, Epistemic Agency & Contract Visibility.</strong> (A) In active threads (n = 1,174), breaches triple collective epistemic repair (3.3% → 10.5%, p < .001), yet ironic mockery (28.9%) and escalation (25.9%) still dominate. (B) Breaches lift explicit contract naming and contested human-vs.-AI agency by +10.8 percentage points each."
+      },
+      3: {
+        src: "assets/fig3_ena_markov_trajectories.png",
+        cap: "<strong>Figure 3. Moving-Stanza ENA & Post-@grok Markov Attractors (N = 200 Active Threads, 2,459 Turns).</strong> (A) Breached networks separate sharply along MR1 (Welch t = 4.70, p < .001, d = 0.67), shifting from Summoning ↔ Scaffolding to Challenge ↔ Meta-Epistemic Commentary ↔ Crowd Corroboration. (B) Human-to-human Ironic Mockery → Ironic Mockery is the stickiest state (50.8%)."
+      },
+      4: {
+        src: "assets/fig4_longitudinal_and_multimodel.png",
+        cap: "<strong>Figure 4. Full-Year 2026 Breach Persistence & 13/13 Cross-Vendor Confidence Alignment.</strong> (A) Breaches persist across all 12 months of 2026 (all threads ρ = −0.44, p = .12; unfiltered baseline ρ = −0.34, p = .25). (B) Primary model confidence (gemini-decision-1) is strictly higher when OpenAI gpt-6-luna and TypeSafe jev-latest agree than when they disagree on all 13 constructs."
+      }
+    };
+    document.querySelectorAll("#figTabs .tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#figTabs .tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const f = FIGURES[btn.dataset.fig];
+        document.getElementById("figImg").src = f.src;
+        document.getElementById("figCaption").innerHTML = f.cap;
+      });
+    });
+    document.getElementById("figCaption").innerHTML = FIGURES[1].cap;
+
+    function openLightbox(src) {
+      document.getElementById("lightboxImg").src = src;
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    // --- 3. Interactive Explorer (loads docs/data/explorer_data.json) ---
+    const DOMAIN_NAMES = {
+      cross_domain_pushback: "Cross-Domain Pushback",
+      unfiltered_baseline: "Unfiltered Baseline",
+      sports_entertainment_pop: "Sports & Pop Culture",
+      satire_memes_absurdity: "Satire & Memes",
+      public_arbitration_factcheck: "Public Fact-Checking",
+      history_law_culture: "History, Law & Culture",
+      tech_ai_economics: "Tech, AI & Economics",
+      health_medicine: "Health & Medicine",
+      explanation_and_sensemaking: "Explanation & Sensemaking",
+      stem_science: "STEM & Science"
+    };
+    const PRETTY = (s) => (s || "").replace(/_/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+
+    let SAMPLE_THREADS = [];
+
+    function renderTable() {
+      const fd = document.getElementById("fDomain").value;
+      const fb = document.getElementById("fBreach").value;
+      const fo = document.getElementById("fOutcome").value;
+      const filtered = SAMPLE_THREADS.filter(r => {
+        if (fd !== "all" && r.domain !== fd) return false;
+        if (fb === "breach" && !r.breach) return false;
+        if (fb === "intact" && r.breach) return false;
+        if (fo !== "all" && r.outcome !== fo) return false;
+        return true;
+      });
+      document.getElementById("matchCount").textContent = `Showing ${filtered.length} of ${SAMPLE_THREADS.length} preview rows (1,627 in CSV)`;
+      const tbody = document.getElementById("explorerRows");
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="9" style="text-align:center; padding:1.2rem; color:#71717a;">No preview threads match that filter combination — try resetting a filter or download the full 1,627-row CSV below!</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = filtered.map(r => `
+        <tr>
+          <td class="mono" style="font-size:0.78rem;">${r.conversation_id}</td>
+          <td><strong>${DOMAIN_NAMES[r.domain] || r.domain}</strong></td>
+          <td class="mono">${r.epoch}</td>
+          <td>${r.turns}${r.media ? " 🖼️" : ""}</td>
+          <td>${r.breach ? `<span class="tag tag-red">Breached (S${r.severity})</span>` : `<span class="tag tag-green">Intact</span>`}</td>
+          <td>${PRETTY(r.breach_type)}</td>
+          <td>${PRETTY(r.outcome)}${r.unanimous_outcome ? ' <span title="3/3 vendors unanimous">✓</span>' : ""}</td>
+          <td>${PRETTY(r.agency)}</td>
+          <td class="mono"><strong>${r.depth}/3</strong></td>
+        </tr>`).join("");
+    }
+
+    fetch("data/explorer_data.json")
+      .then(r => r.json())
+      .then(data => {
+        const doms = [...data.stats.domain_summary].sort((a, b) => b.breach_pct - a.breach_pct);
+        document.getElementById("domainBars").innerHTML = doms.map(d => {
+          const col = d.breach_pct >= 55 ? "#B64342" : (d.breach_pct >= 44 ? "#E9A6A1" : (d.breach_pct >= 38 ? "#3775BA" : "#8BCF8B"));
+          return `
+            <div class="bar-row">
+              <div style="font-weight:600; text-align:right;">${DOMAIN_NAMES[d.domain] || d.domain}</div>
+              <div class="bar-track"><div class="bar-fill" style="width:${d.breach_pct}%; background:${col};"></div></div>
+              <div class="mono" style="font-weight:700;">${d.breach_pct.toFixed(1)}% <span style="color:#71717a;font-weight:400;">(${d.n})</span></div>
+            </div>`;
+        }).join("");
+
+        const sel = document.getElementById("fDomain");
+        doms.forEach(d => {
+          const opt = document.createElement("option");
+          opt.value = d.domain;
+          opt.textContent = `${DOMAIN_NAMES[d.domain] || d.domain} (n=${d.n})`;
+          sel.appendChild(opt);
+        });
+
+        SAMPLE_THREADS = data.sample_threads || [];
+        renderTable();
+      })
+      .catch(() => {
+        document.getElementById("matchCount").textContent = "Serve over HTTP/GitHub Pages to load live preview JSON";
+      });
+
+    ["fDomain", "fBreach", "fOutcome"].forEach(id => {
+      document.getElementById(id).addEventListener("change", renderTable);
+    });
+
+    // --- 4. Quickstart Code Snippets ---
+    const SNIPPETS = {
+      python: {
+        lang: "python · load threads & test H1 / Anti-Topaze (H4)",
+        code: `import pandas as pd
+from scipy.stats import chi2_contingency
+
+df = pd.read_csv("dataset/threads_3vendor_ensemble.csv")
+print(f"Loaded {len(df):,} full-year 2026 threads | Breach rate: {df['is_breach_ens'].mean():.1%}")
+
+# 1. Replicate H1b: Active Post-@grok Sociocultural Outcomes by Breach
+active = df[df["sociocultural_outcome_ens"] != "no_post_grok_uptake"]
+ct = pd.crosstab(active["is_breach_ens"], active["sociocultural_outcome_ens"], normalize="index") * 100
+print(ct.round(1))
+
+# 2. Replicate H4: The "Anti-Topaze" Refractory Arbiter
+topaze = df[df["topaze_nudging_present_ens"] == "yes"]
+print("\\n@grok authority under Topaze nudging (n =", len(topaze), "):")
+print((topaze["arbiter_authority_management_ens"].value_counts(normalize=True) * 100).round(1))`
+      },
+      ena: {
+        lang: "python · load 2,459 de-identified turns & Markov transitions",
+        code: `import pandas as pd
+
+turns = pd.read_csv("dataset/turns_ena_200threads_deidentified.csv")
+print(f"Loaded {len(turns):,} focal turns across {turns['conversation_id'].nunique()} active threads")
+
+# Compare post-@grok human discourse codes in Breached vs. Intact threads
+post_human = turns[(turns["phase"] == "post_grok") & (turns["speaker_role"] != "grok")]
+codes = [
+    "transactive_challenge", "crowd_corroboration",
+    "meta_epistemic_commentary", "ironic_or_playful_framing", "topaze_reprompt"
+]
+rates = post_human.groupby("breach_group")[codes].apply(lambda g: (g == "yes").mean() * 100)
+print(rates.round(1))`
+      },
+      r: {
+        lang: "R · tidyverse + rENA starter script",
+        code: `library(tidyverse)
+# install.packages("rENA")
+library(rENA)
+
+threads <- read_csv("dataset/threads_3vendor_ensemble.csv")
+turns   <- read_csv("dataset/turns_ena_200threads_deidentified.csv")
+
+# Domain breach rates (chi-square = 103.64, p < .001)
+threads %>%
+  group_by(domain) %>%
+  summarise(n = n(), breach_pct = mean(is_breach_ens) * 100) %>%
+  arrange(desc(breach_pct))
+
+# Prepare binary codes for rENA moving-stanza window (window = 4)
+ena_ready <- turns %>%
+  mutate(across(c(epistemic_summoning, transactive_challenge, epistemic_scaffolding,
+                  crowd_corroboration, meta_epistemic_commentary,
+                  ironic_or_playful_framing, topaze_reprompt), ~ as.integer(.x == "yes")))`
+      },
+      bibtex: {
+        lang: "bibtex · citation",
+        code: `@misc{four_tines_three_handles_2026,
+  title  = {Four Tines, Three Handles: Public Algorithmic Didactic Contracts,
+            Refractory Arbiters, and Collective Epistemic Repair Around @grok on X},
+  year   = {2026},
+  note   = {Dataset, Codebook v2.0, ENA/Markov Turns, and 8-Model Calibrated Benchmark},
+  url    = {https://github.com/devanwaltonai-blip/grok-didactic-contracts-2026}
+}`
+      }
+    };
+
+    let currentSnippet = "python";
+    function renderSnippet(key) {
+      currentSnippet = key;
+      document.getElementById("codeLang").textContent = SNIPPETS[key].lang;
+      document.getElementById("codeContent").textContent = SNIPPETS[key].code;
+    }
+    document.querySelectorAll("#codeTabs .tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#codeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderSnippet(btn.dataset.code);
+      });
+    });
+    renderSnippet("python");
+
+    function copyCurrentCode(btn) {
+      navigator.clipboard.writeText(SNIPPETS[currentSnippet].code).then(() => {
+        const old = btn.textContent;
+        btn.textContent = "Copied ✓";
+        setTimeout(() => btn.textContent = old, 1400);
+      });
+    }
+  </script>
+</body>
+</html>

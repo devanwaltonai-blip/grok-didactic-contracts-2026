@@ -1,0 +1,376 @@
+{
+  "codebook_name": "didactic_contract_v2",
+  "codebook_sha256": "d03bfda028b0b3826aa9e335be931fd0103c24b5131a454b33655e8405355b74",
+  "models_compared": [
+    "gemini-decision-1",
+    "gpt-6-luna",
+    "jev-latest"
+  ],
+  "primary_model": "gemini-decision-1",
+  "n_common_threads": 1627,
+  "questions": {
+    "has_grok_invocation": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.7015,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.9398,
+          "cohens_kappa": 0.7606
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.9164,
+          "cohens_kappa": 0.64
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.9275,
+          "cohens_kappa": 0.6995
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 1509,
+        "primary_vs_consensus_accuracy": 0.9616,
+        "primary_vs_consensus_kappa": 0.8116,
+        "brier_score": 0.0316,
+        "ece": 0.0385,
+        "primary_mean_conf_when_judges_agree": 0.9258,
+        "primary_mean_conf_when_judges_disagree": 0.7873,
+        "n_judges_unanimous": 1509,
+        "n_judges_disagree": 118
+      }
+    },
+    "grok_responded": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.0,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.9994,
+          "cohens_kappa": 0.0
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.9994,
+          "cohens_kappa": 0.0
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 1626,
+        "primary_vs_consensus_accuracy": 1.0,
+        "primary_vs_consensus_kappa": 1.0,
+        "brier_score": 0.0011,
+        "ece": 0.0324,
+        "primary_mean_conf_when_judges_agree": 0.9676,
+        "primary_mean_conf_when_judges_disagree": 0.8439,
+        "n_judges_unanimous": 1626,
+        "n_judges_disagree": 1
+      }
+    },
+    "invocation_stance": {
+      "type": "choice",
+      "krippendorff_alpha_all_models": 0.6141,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.6583,
+          "cohens_kappa": 0.5816
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.697,
+          "cohens_kappa": 0.6155
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.732,
+          "cohens_kappa": 0.6557
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 1191,
+        "primary_vs_consensus_accuracy": 0.7884,
+        "primary_vs_consensus_kappa": 0.7273,
+        "primary_mean_conf_when_judges_agree": 0.681,
+        "primary_mean_conf_when_judges_disagree": 0.5823,
+        "n_judges_unanimous": 1191,
+        "n_judges_disagree": 436
+      }
+    },
+    "produces_absurd_synthesis": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.1583,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.9361,
+          "cohens_kappa": 0.2382
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.9576,
+          "cohens_kappa": 0.0088
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.9404,
+          "cohens_kappa": 0.1652
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 1530,
+        "primary_vs_consensus_accuracy": 0.9752,
+        "primary_vs_consensus_kappa": 0.04,
+        "brier_score": 0.022,
+        "ece": 0.0747,
+        "primary_mean_conf_when_judges_agree": 0.9239,
+        "primary_mean_conf_when_judges_disagree": 0.7971,
+        "n_judges_unanimous": 1530,
+        "n_judges_disagree": 97
+      }
+    },
+    "topaze_nudging_present": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.2476,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.9109,
+          "cohens_kappa": 0.2748
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.7646,
+          "cohens_kappa": 0.1137
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.8218,
+          "cohens_kappa": 0.4212
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 1337,
+        "primary_vs_consensus_accuracy": 0.911,
+        "primary_vs_consensus_kappa": 0.3163,
+        "brier_score": 0.0593,
+        "ece": 0.0674,
+        "primary_mean_conf_when_judges_agree": 0.9413,
+        "primary_mean_conf_when_judges_disagree": 0.9108,
+        "n_judges_unanimous": 1337,
+        "n_judges_disagree": 290
+      }
+    },
+    "arbiter_authority_management": {
+      "type": "choice",
+      "krippendorff_alpha_all_models": 0.6767,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.8685,
+          "cohens_kappa": 0.6352
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.9275,
+          "cohens_kappa": 0.7845
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.8666,
+          "cohens_kappa": 0.6179
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 1410,
+        "primary_vs_consensus_accuracy": 0.9688,
+        "primary_vs_consensus_kappa": 0.8524,
+        "primary_mean_conf_when_judges_agree": 0.8884,
+        "primary_mean_conf_when_judges_disagree": 0.6839,
+        "n_judges_unanimous": 1410,
+        "n_judges_disagree": 217
+      }
+    },
+    "breach_type": {
+      "type": "choice",
+      "krippendorff_alpha_all_models": 0.3031,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.496,
+          "cohens_kappa": 0.2164
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.5734,
+          "cohens_kappa": 0.3194
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.6331,
+          "cohens_kappa": 0.418
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 1030,
+        "primary_vs_consensus_accuracy": 0.6184,
+        "primary_vs_consensus_kappa": 0.3628,
+        "primary_mean_conf_when_judges_agree": 0.6969,
+        "primary_mean_conf_when_judges_disagree": 0.6516,
+        "n_judges_unanimous": 1030,
+        "n_judges_disagree": 597
+      }
+    },
+    "breach_severity": {
+      "type": "score",
+      "krippendorff_alpha_all_models": 0.1574,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.3374,
+          "cohens_kappa": 0.1063
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.6238,
+          "cohens_kappa": 0.2778
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.4413,
+          "cohens_kappa": 0.2426
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 718,
+        "primary_vs_consensus_accuracy": 0.5836,
+        "primary_vs_consensus_kappa": 0.308,
+        "primary_mean_conf_when_judges_agree": 0.584,
+        "primary_mean_conf_when_judges_disagree": 0.5654,
+        "n_judges_unanimous": 718,
+        "n_judges_disagree": 909
+      }
+    },
+    "didactic_contract_made_explicit": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.4366,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.6915,
+          "cohens_kappa": 0.3297
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.8851,
+          "cohens_kappa": 0.6103
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.7621,
+          "cohens_kappa": 0.4918
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 1240,
+        "primary_vs_consensus_accuracy": 0.8782,
+        "primary_vs_consensus_kappa": 0.6504,
+        "brier_score": 0.0797,
+        "ece": 0.12,
+        "primary_mean_conf_when_judges_agree": 0.8776,
+        "primary_mean_conf_when_judges_disagree": 0.8214,
+        "n_judges_unanimous": 1240,
+        "n_judges_disagree": 387
+      }
+    },
+    "sociocultural_outcome": {
+      "type": "choice",
+      "krippendorff_alpha_all_models": 0.3867,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.6214,
+          "cohens_kappa": 0.5266
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.4929,
+          "cohens_kappa": 0.3925
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.386,
+          "cohens_kappa": 0.2904
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 628,
+        "primary_vs_consensus_accuracy": 0.7803,
+        "primary_vs_consensus_kappa": 0.7266,
+        "primary_mean_conf_when_judges_agree": 0.6658,
+        "primary_mean_conf_when_judges_disagree": 0.6547,
+        "n_judges_unanimous": 628,
+        "n_judges_disagree": 999
+      }
+    },
+    "epistemic_agency_shift": {
+      "type": "choice",
+      "krippendorff_alpha_all_models": 0.4636,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.5003,
+          "cohens_kappa": 0.3924
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.673,
+          "cohens_kappa": 0.5867
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.5452,
+          "cohens_kappa": 0.4504
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 887,
+        "primary_vs_consensus_accuracy": 0.7475,
+        "primary_vs_consensus_kappa": 0.6823,
+        "primary_mean_conf_when_judges_agree": 0.6266,
+        "primary_mean_conf_when_judges_disagree": 0.5408,
+        "n_judges_unanimous": 887,
+        "n_judges_disagree": 740
+      }
+    },
+    "collective_learning_depth": {
+      "type": "score",
+      "krippendorff_alpha_all_models": 0.5387,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.7333,
+          "cohens_kappa": 0.5456
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.6976,
+          "cohens_kappa": 0.4848
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.7732,
+          "cohens_kappa": 0.5926
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 1258,
+        "primary_vs_consensus_accuracy": 0.7838,
+        "primary_vs_consensus_kappa": 0.6181,
+        "primary_mean_conf_when_judges_agree": 0.508,
+        "primary_mean_conf_when_judges_disagree": 0.4903,
+        "n_judges_unanimous": 1258,
+        "n_judges_disagree": 369
+      }
+    },
+    "relies_on_visual_media": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.7609,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.8826,
+          "cohens_kappa": 0.7477
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.8691,
+          "cohens_kappa": 0.7282
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.9078,
+          "cohens_kappa": 0.8076
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 1477,
+        "primary_vs_consensus_accuracy": 0.914,
+        "primary_vs_consensus_kappa": 0.8167,
+        "brier_score": 0.0651,
+        "ece": 0.0736,
+        "primary_mean_conf_when_judges_agree": 0.8455,
+        "primary_mean_conf_when_judges_disagree": 0.7081,
+        "n_judges_unanimous": 1477,
+        "n_judges_disagree": 150
+      }
+    }
+  }
+}

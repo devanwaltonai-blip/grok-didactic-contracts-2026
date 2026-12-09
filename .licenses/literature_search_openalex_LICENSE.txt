@@ -1,0 +1,3 @@
+OpenAlex API & Literature Search License Notice
+Timestamp: 2026-12-08T16:41:00-05:00
+Notice: Please review the OpenAlex terms of service at https://help.openalex.org/ and always verify the individual license of any papers retrieved via the literature-search-openalex skill for usage or redistribution restrictions.

@@ -1,0 +1,48 @@
+# Stratified matured sampling plan for twitterapi.io (/twitter/tweet/advanced_search)
+# Wave 1 target: 100 matured threads (25 per stratum, >= 48-72h old) stored in data/study.sqlite.
+# Resumable: raise target_threads and re-run `grok-study harvest` to expand cleanly to 200+.
+#
+# Methodological controls:
+#   - min_age_days: 2 ensures threads have matured >= 48h to accumulate post-@grok replies
+#   - min_replies filters out dead-end threads with zero onlooker uptake
+#   - require_grok_reply: true excludes unanswered summons from breach analysis
+#   - request_delay_seconds: 5.2 paces requests smoothly under twitterapi.io rate limits
+#   - Unfiltered `grok_replies_baseline` stratum guards against viral-fail selection bias
+
+strata:
+  - name: public_arbitration_factcheck
+    description: "Users summoning @grok to verify truth or settle disputes"
+    query: '("@grok is this true" OR "@grok is this real" OR "@grok fact check") min_replies:2 -is:retweet lang:en'
+    query_type: Latest
+    max_pages: 5
+    target_threads: 25
+
+  - name: explanation_and_sensemaking
+    description: "Users summoning @grok to explain a post, meme, satire, or concept"
+    query: '("@grok explain" OR "@grok what does this mean" OR "@grok context") min_replies:2 -is:retweet lang:en'
+    query_type: Latest
+    max_pages: 5
+    target_threads: 25
+
+  - name: grok_replies_baseline
+    description: "Unfiltered baseline sample of direct replies authored by @grok with onlooker replies"
+    query: "from:grok filter:replies min_replies:2 lang:en"
+    query_type: Latest
+    max_pages: 5
+    target_threads: 25
+
+  - name: breach_and_pushback_enriched
+    description: "Threads where users push back on @grok, call out hallucinations, or apply Topaze nudging"
+    query: 'to:grok ("you hallucinated" OR "that is wrong" OR "not true" OR "made that up" OR "try again" OR "be honest" OR "stop lying" OR "satire") min_replies:1 -is:retweet lang:en'
+    query_type: Latest
+    max_pages: 5
+    target_threads: 25
+
+collection_limits:
+  max_replies_per_thread: 40
+  max_reply_pages_per_thread: 1
+  min_turns_per_thread: 3
+  require_grok_reply: true
+  min_age_days: 2
+  include_quoted_tweets: true
+  request_delay_seconds: 0.25

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-didactic-harness"
+version = "0.1.0"
+description = "Automated Learning Sciences & EDM study harness for analyzing human-@grok algorithmic didactic contracts on X using twitterapi.io and the Gemini Decisions API."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=3.5.0",
+    "httpx>=0.27.0",
+    "pyyaml>=6.0.1",
+    "python-dotenv>=1.0.1",
+    "numpy>=1.26.0",
+    "click>=8.1.7",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+grok-study = "grok_didactic.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

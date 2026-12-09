@@ -1,0 +1,38 @@
+# Small live pilot sampling plan (12 threads max across 4 strata)
+# Verifies twitterapi.io thread harvesting + Gemini Decisions API coding before full-scale runs.
+
+strata:
+  - name: public_arbitration_factcheck
+    description: "Users summoning @grok to verify truth or settle disputes"
+    query: '("@grok is this true" OR "@grok is this real" OR "@grok fact check") -is:retweet lang:en'
+    query_type: Latest
+    max_pages: 1
+    target_threads: 3
+
+  - name: explanation_and_sensemaking
+    description: "Users summoning @grok to explain a post, meme, or concept"
+    query: '("@grok explain" OR "@grok what does this mean" OR "@grok context") -is:retweet lang:en'
+    query_type: Latest
+    max_pages: 1
+    target_threads: 3
+
+  - name: grok_replies_baseline
+    description: "Unfiltered baseline sample of direct replies authored by @grok"
+    query: "from:grok filter:replies lang:en"
+    query_type: Latest
+    max_pages: 1
+    target_threads: 3
+
+  - name: breach_and_pushback_enriched
+    description: "Threads where users push back on @grok or call out hallucinations/absurdities"
+    query: 'to:grok ("you hallucinated" OR "that is wrong" OR "not true" OR "made that up" OR "try again" OR "be honest") -is:retweet lang:en'
+    query_type: Latest
+    max_pages: 1
+    target_threads: 3
+
+collection_limits:
+  max_replies_per_thread: 30
+  max_reply_pages_per_thread: 2
+  min_turns_per_thread: 3
+  include_quoted_tweets: true
+  request_delay_seconds: 0.4

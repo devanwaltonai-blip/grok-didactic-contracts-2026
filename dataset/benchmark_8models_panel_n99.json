@@ -1,0 +1,1681 @@
+{
+  "codebook_name": "didactic_contract_v2",
+  "codebook_sha256": "d03bfda028b0b3826aa9e335be931fd0103c24b5131a454b33655e8405355b74",
+  "models_compared": [
+    "gemini-decision-1",
+    "gpt-6-luna",
+    "jev-latest",
+    "gemini-4-hydrogen",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "primary_model": "gemini-decision-1",
+  "n_common_threads": 99,
+  "questions": {
+    "has_grok_invocation": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.3112,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.9394,
+          "cohens_kappa": 0.8051
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.8889,
+          "cohens_kappa": 0.6001
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.9091,
+          "cohens_kappa": 0.5956
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8384,
+          "cohens_kappa": 0.0938
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8586,
+          "cohens_kappa": 0.262
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8283,
+          "cohens_kappa": 0.0
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.3792
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.5035
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.4923
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.798,
+          "cohens_kappa": 0.073
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.798,
+          "cohens_kappa": 0.12
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.7879,
+          "cohens_kappa": 0.0
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.3866
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.4396
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.1005
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.1681
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8384,
+          "cohens_kappa": 0.0
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8586,
+          "cohens_kappa": 0.3021
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": 0.208
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.9091,
+          "cohens_kappa": 0.1441
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9192,
+          "cohens_kappa": 0.0
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9596,
+          "cohens_kappa": 0.693
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.9596,
+          "cohens_kappa": -0.0154
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9899,
+          "cohens_kappa": 0.0
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9495,
+          "cohens_kappa": 0.2731
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9697,
+          "cohens_kappa": 0.0
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": 0.1895
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9394,
+          "cohens_kappa": 0.0
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 99,
+        "primary_vs_consensus_accuracy": 0.8687,
+        "primary_vs_consensus_kappa": 0.3376,
+        "brier_score": 0.1014,
+        "ece": 0.1598,
+        "primary_mean_conf_when_judges_agree": 0.9548,
+        "primary_mean_conf_when_judges_disagree": 0.8326,
+        "n_judges_unanimous": 72,
+        "n_judges_disagree": 27
+      }
+    },
+    "grok_responded": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.0,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9899,
+          "cohens_kappa": 0.0
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9899,
+          "cohens_kappa": 0.0
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9899,
+          "cohens_kappa": 0.0
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9899,
+          "cohens_kappa": 0.0
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9899,
+          "cohens_kappa": 0.0
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 1.0,
+          "cohens_kappa": 1.0
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9899,
+          "cohens_kappa": 0.0
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9899,
+          "cohens_kappa": 0.0
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 99,
+        "primary_vs_consensus_accuracy": 1.0,
+        "primary_vs_consensus_kappa": 1.0,
+        "brier_score": 0.0011,
+        "ece": 0.0328,
+        "primary_mean_conf_when_judges_agree": 0.9671,
+        "primary_mean_conf_when_judges_disagree": 0.9707,
+        "n_judges_unanimous": 98,
+        "n_judges_disagree": 1
+      }
+    },
+    "invocation_stance": {
+      "type": "choice",
+      "krippendorff_alpha_all_models": 0.5585,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.6768,
+          "cohens_kappa": 0.6051
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.6364,
+          "cohens_kappa": 0.5455
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.6566,
+          "cohens_kappa": 0.5765
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.596,
+          "cohens_kappa": 0.502
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.596,
+          "cohens_kappa": 0.5
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.5556,
+          "cohens_kappa": 0.443
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.6162,
+          "cohens_kappa": 0.5251
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.697,
+          "cohens_kappa": 0.6165
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.7374,
+          "cohens_kappa": 0.6664
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.596,
+          "cohens_kappa": 0.4919
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.6263,
+          "cohens_kappa": 0.5261
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.5859,
+          "cohens_kappa": 0.4603
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.6465,
+          "cohens_kappa": 0.5531
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.7071,
+          "cohens_kappa": 0.6222
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.6566,
+          "cohens_kappa": 0.5484
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.6869,
+          "cohens_kappa": 0.5831
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.7172,
+          "cohens_kappa": 0.6083
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.7071,
+          "cohens_kappa": 0.6168
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.6162,
+          "cohens_kappa": 0.5063
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.6566,
+          "cohens_kappa": 0.5548
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.5657,
+          "cohens_kappa": 0.4196
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.6667,
+          "cohens_kappa": 0.5715
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8182,
+          "cohens_kappa": 0.748
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.6364,
+          "cohens_kappa": 0.4778
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.798,
+          "cohens_kappa": 0.7246
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.6465,
+          "cohens_kappa": 0.4871
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.7374,
+          "cohens_kappa": 0.6441
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.6869,
+          "cohens_kappa": 0.5617
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 87,
+        "primary_vs_consensus_accuracy": 0.7126,
+        "primary_vs_consensus_kappa": 0.6427,
+        "primary_mean_conf_when_judges_agree": 0.6527,
+        "primary_mean_conf_when_judges_disagree": 0.6017,
+        "n_judges_unanimous": 36,
+        "n_judges_disagree": 63
+      }
+    },
+    "produces_absurd_synthesis": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.1544,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": 0.1895
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.9697,
+          "cohens_kappa": 0.0
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.9596,
+          "cohens_kappa": -0.0154
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.0892
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.0892
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": -0.0359
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9192,
+          "cohens_kappa": -0.0394
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.9394,
+          "cohens_kappa": 0.0
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.9495,
+          "cohens_kappa": 0.2731
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8586,
+          "cohens_kappa": 0.1538
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.2747
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.899,
+          "cohens_kappa": -0.051
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": 0.3265
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.9899,
+          "cohens_kappa": 0.0
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.0
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.0
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9596,
+          "cohens_kappa": 0.0
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9495,
+          "cohens_kappa": 0.0
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": -0.019
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": -0.019
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9495,
+          "cohens_kappa": -0.0164
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9394,
+          "cohens_kappa": -0.0171
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8586,
+          "cohens_kappa": 0.3362
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.899,
+          "cohens_kappa": 0.3347
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8889,
+          "cohens_kappa": 0.3033
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.2016
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8889,
+          "cohens_kappa": 0.3033
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9697,
+          "cohens_kappa": 0.651
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 99,
+        "primary_vs_consensus_accuracy": 0.9394,
+        "primary_vs_consensus_kappa": -0.0313,
+        "brier_score": 0.0391,
+        "ece": 0.0603,
+        "primary_mean_conf_when_judges_agree": 0.94,
+        "primary_mean_conf_when_judges_disagree": 0.8135,
+        "n_judges_unanimous": 77,
+        "n_judges_disagree": 22
+      }
+    },
+    "topaze_nudging_present": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.5009,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.9394,
+          "cohens_kappa": 0.5452
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.8283,
+          "cohens_kappa": 0.2705
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": 0.4296
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.899,
+          "cohens_kappa": 0.4072
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.9495,
+          "cohens_kappa": 0.5926
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9697,
+          "cohens_kappa": 0.651
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9798,
+          "cohens_kappa": 0.7898
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.5142
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.9091,
+          "cohens_kappa": 0.4762
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.899,
+          "cohens_kappa": 0.5277
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": 0.5926
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": 0.4996
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9596,
+          "cohens_kappa": 0.7295
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.8586,
+          "cohens_kappa": 0.4653
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.4838
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.5417
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8384,
+          "cohens_kappa": 0.3299
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.3866
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.9091,
+          "cohens_kappa": 0.56
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.9596,
+          "cohens_kappa": 0.7556
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.899,
+          "cohens_kappa": 0.2361
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": 0.4967
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": 0.6578
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8889,
+          "cohens_kappa": 0.3745
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.899,
+          "cohens_kappa": 0.4536
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9192,
+          "cohens_kappa": 0.3889
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9495,
+          "cohens_kappa": 0.6405
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9697,
+          "cohens_kappa": 0.7114
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 99,
+        "primary_vs_consensus_accuracy": 0.9495,
+        "primary_vs_consensus_kappa": 0.5926,
+        "brier_score": 0.0457,
+        "ece": 0.0561,
+        "primary_mean_conf_when_judges_agree": 0.9626,
+        "primary_mean_conf_when_judges_disagree": 0.8624,
+        "n_judges_unanimous": 74,
+        "n_judges_disagree": 25
+      }
+    },
+    "arbiter_authority_management": {
+      "type": "choice",
+      "krippendorff_alpha_all_models": 0.5448,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.8283,
+          "cohens_kappa": 0.5212
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.9394,
+          "cohens_kappa": 0.8001
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.8586,
+          "cohens_kappa": 0.6163
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.579
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.899,
+          "cohens_kappa": 0.6687
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.5625
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.5562
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.5381
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.7475,
+          "cohens_kappa": 0.3489
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8081,
+          "cohens_kappa": 0.4176
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8182,
+          "cohens_kappa": 0.4461
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8081,
+          "cohens_kappa": 0.403
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8283,
+          "cohens_kappa": 0.413
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.5549
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.5296
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.9394,
+          "cohens_kappa": 0.7777
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8889,
+          "cohens_kappa": 0.5845
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9192,
+          "cohens_kappa": 0.6611
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.798,
+          "cohens_kappa": 0.4195
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.6149
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8182,
+          "cohens_kappa": 0.461
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8182,
+          "cohens_kappa": 0.4159
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8889,
+          "cohens_kappa": 0.6036
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8586,
+          "cohens_kappa": 0.4836
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8889,
+          "cohens_kappa": 0.5438
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8889,
+          "cohens_kappa": 0.5866
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9192,
+          "cohens_kappa": 0.6625
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": 0.6958
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 96,
+        "primary_vs_consensus_accuracy": 0.9479,
+        "primary_vs_consensus_kappa": 0.799,
+        "primary_mean_conf_when_judges_agree": 0.9056,
+        "primary_mean_conf_when_judges_disagree": 0.7382,
+        "n_judges_unanimous": 68,
+        "n_judges_disagree": 31
+      }
+    },
+    "breach_type": {
+      "type": "choice",
+      "krippendorff_alpha_all_models": 0.1699,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.5051,
+          "cohens_kappa": 0.2794
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.5253,
+          "cohens_kappa": 0.2652
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.5859,
+          "cohens_kappa": 0.2369
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.5455,
+          "cohens_kappa": 0.1856
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.5556,
+          "cohens_kappa": 0.1905
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.5253,
+          "cohens_kappa": 0.1113
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.5354,
+          "cohens_kappa": 0.1279
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.596,
+          "cohens_kappa": 0.3592
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.4141,
+          "cohens_kappa": 0.0855
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.4242,
+          "cohens_kappa": 0.1433
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.404,
+          "cohens_kappa": 0.0965
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.3838,
+          "cohens_kappa": 0.0736
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.404,
+          "cohens_kappa": 0.0968
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.5657,
+          "cohens_kappa": 0.1677
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.5657,
+          "cohens_kappa": 0.2021
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.5556,
+          "cohens_kappa": 0.1663
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.5455,
+          "cohens_kappa": 0.1304
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.5758,
+          "cohens_kappa": 0.1833
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.7879,
+          "cohens_kappa": 0.1714
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8384,
+          "cohens_kappa": 0.3403
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8081,
+          "cohens_kappa": 0.0716
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8586,
+          "cohens_kappa": 0.3118
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.3848
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8182,
+          "cohens_kappa": 0.1191
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.2641
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.3332
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.3822
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9091,
+          "cohens_kappa": 0.4028
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 97,
+        "primary_vs_consensus_accuracy": 0.5876,
+        "primary_vs_consensus_kappa": 0.2181,
+        "primary_mean_conf_when_judges_agree": 0.6849,
+        "primary_mean_conf_when_judges_disagree": 0.6179,
+        "n_judges_unanimous": 23,
+        "n_judges_disagree": 76
+      }
+    },
+    "breach_severity": {
+      "type": "score",
+      "krippendorff_alpha_all_models": 0.1184,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.3232,
+          "cohens_kappa": 0.1203
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.6263,
+          "cohens_kappa": 0.2726
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.7879,
+          "cohens_kappa": 0.4299
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.7071,
+          "cohens_kappa": 0.2215
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.7273,
+          "cohens_kappa": 0.275
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.6061,
+          "cohens_kappa": 0.026
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.7071,
+          "cohens_kappa": 0.1111
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.3535,
+          "cohens_kappa": 0.1413
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.2525,
+          "cohens_kappa": 0.0548
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.2222,
+          "cohens_kappa": 0.049
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.2121,
+          "cohens_kappa": 0.0354
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.1818,
+          "cohens_kappa": 0.0196
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.202,
+          "cohens_kappa": 0.0257
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.6162,
+          "cohens_kappa": 0.1591
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.6162,
+          "cohens_kappa": 0.1719
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.6566,
+          "cohens_kappa": 0.2542
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.5455,
+          "cohens_kappa": 0.0515
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.6364,
+          "cohens_kappa": 0.1443
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.7778,
+          "cohens_kappa": 0.2048
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8182,
+          "cohens_kappa": 0.3477
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.7071,
+          "cohens_kappa": 0.0512
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8384,
+          "cohens_kappa": 0.27
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8283,
+          "cohens_kappa": 0.3685
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.7374,
+          "cohens_kappa": 0.1133
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.2965
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.7374,
+          "cohens_kappa": 0.1078
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8586,
+          "cohens_kappa": 0.3409
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.7879,
+          "cohens_kappa": 0.1257
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 91,
+        "primary_vs_consensus_accuracy": 0.7692,
+        "primary_vs_consensus_kappa": 0.2238,
+        "primary_mean_conf_when_judges_agree": 0.6396,
+        "primary_mean_conf_when_judges_disagree": 0.5175,
+        "n_judges_unanimous": 11,
+        "n_judges_disagree": 88
+      }
+    },
+    "didactic_contract_made_explicit": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.4321,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.6869,
+          "cohens_kappa": 0.295
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.8384,
+          "cohens_kappa": 0.491
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.5765
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.9091,
+          "cohens_kappa": 0.6371
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.405
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.2112
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9192,
+          "cohens_kappa": 0.6211
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.8283,
+          "cohens_kappa": 0.6287
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.798,
+          "cohens_kappa": 0.5618
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.7374,
+          "cohens_kappa": 0.4147
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.697,
+          "cohens_kappa": 0.3154
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.6061,
+          "cohens_kappa": 0.0814
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.6869,
+          "cohens_kappa": 0.2901
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.8889,
+          "cohens_kappa": 0.7017
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.5443
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8283,
+          "cohens_kappa": 0.4505
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.7778,
+          "cohens_kappa": 0.1693
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8586,
+          "cohens_kappa": 0.5401
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.8384,
+          "cohens_kappa": 0.5038
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8384,
+          "cohens_kappa": 0.4699
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.7879,
+          "cohens_kappa": 0.1779
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.4944
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.8586,
+          "cohens_kappa": 0.4196
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.8687,
+          "cohens_kappa": 0.279
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9091,
+          "cohens_kappa": 0.6161
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9091,
+          "cohens_kappa": 0.3694
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9091,
+          "cohens_kappa": 0.5574
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.9192,
+          "cohens_kappa": 0.4
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 99,
+        "primary_vs_consensus_accuracy": 0.9091,
+        "primary_vs_consensus_kappa": 0.6371,
+        "brier_score": 0.0675,
+        "ece": 0.067,
+        "primary_mean_conf_when_judges_agree": 0.9054,
+        "primary_mean_conf_when_judges_disagree": 0.7727,
+        "n_judges_unanimous": 59,
+        "n_judges_disagree": 40
+      }
+    },
+    "sociocultural_outcome": {
+      "type": "choice",
+      "krippendorff_alpha_all_models": 0.3837,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.6061,
+          "cohens_kappa": 0.499
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.4949,
+          "cohens_kappa": 0.3924
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.6768,
+          "cohens_kappa": 0.5858
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.5859,
+          "cohens_kappa": 0.4754
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.5758,
+          "cohens_kappa": 0.4571
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.3939,
+          "cohens_kappa": 0.2344
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.697,
+          "cohens_kappa": 0.5997
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.3636,
+          "cohens_kappa": 0.2559
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.5455,
+          "cohens_kappa": 0.4239
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.4646,
+          "cohens_kappa": 0.3485
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.4545,
+          "cohens_kappa": 0.3218
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.3232,
+          "cohens_kappa": 0.1968
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.5051,
+          "cohens_kappa": 0.3676
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.3838,
+          "cohens_kappa": 0.2766
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.5657,
+          "cohens_kappa": 0.4535
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.4444,
+          "cohens_kappa": 0.347
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.4747,
+          "cohens_kappa": 0.329
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.4242,
+          "cohens_kappa": 0.2983
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.5455,
+          "cohens_kappa": 0.4403
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.5657,
+          "cohens_kappa": 0.455
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.404,
+          "cohens_kappa": 0.2784
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.6768,
+          "cohens_kappa": 0.5827
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.596,
+          "cohens_kappa": 0.4942
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.4444,
+          "cohens_kappa": 0.3023
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.5455,
+          "cohens_kappa": 0.4212
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.4949,
+          "cohens_kappa": 0.3711
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.5152,
+          "cohens_kappa": 0.3892
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.4545,
+          "cohens_kappa": 0.3103
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 80,
+        "primary_vs_consensus_accuracy": 0.775,
+        "primary_vs_consensus_kappa": 0.7081,
+        "primary_mean_conf_when_judges_agree": 0.8191,
+        "primary_mean_conf_when_judges_disagree": 0.6638,
+        "n_judges_unanimous": 11,
+        "n_judges_disagree": 88
+      }
+    },
+    "epistemic_agency_shift": {
+      "type": "choice",
+      "krippendorff_alpha_all_models": 0.3665,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.4141,
+          "cohens_kappa": 0.3047
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.6768,
+          "cohens_kappa": 0.5909
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.5859,
+          "cohens_kappa": 0.487
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.5354,
+          "cohens_kappa": 0.3753
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.4646,
+          "cohens_kappa": 0.3399
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.4444,
+          "cohens_kappa": 0.31
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.5354,
+          "cohens_kappa": 0.4145
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.5455,
+          "cohens_kappa": 0.436
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.5758,
+          "cohens_kappa": 0.4206
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.3737,
+          "cohens_kappa": 0.2628
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.5859,
+          "cohens_kappa": 0.4535
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.4747,
+          "cohens_kappa": 0.327
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.5152,
+          "cohens_kappa": 0.3402
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.5859,
+          "cohens_kappa": 0.4754
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.4242,
+          "cohens_kappa": 0.2868
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.4545,
+          "cohens_kappa": 0.3296
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.5354,
+          "cohens_kappa": 0.4076
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.5556,
+          "cohens_kappa": 0.4341
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.4646,
+          "cohens_kappa": 0.3238
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.5657,
+          "cohens_kappa": 0.4324
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.4242,
+          "cohens_kappa": 0.2831
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.7071,
+          "cohens_kappa": 0.5879
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.5859,
+          "cohens_kappa": 0.454
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.2828,
+          "cohens_kappa": 0.1719
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.4848,
+          "cohens_kappa": 0.3197
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.3737,
+          "cohens_kappa": 0.2484
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.5354,
+          "cohens_kappa": 0.3901
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.4646,
+          "cohens_kappa": 0.3176
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 75,
+        "primary_vs_consensus_accuracy": 0.6933,
+        "primary_vs_consensus_kappa": 0.613,
+        "primary_mean_conf_when_judges_agree": 0.7505,
+        "primary_mean_conf_when_judges_disagree": 0.5598,
+        "n_judges_unanimous": 13,
+        "n_judges_disagree": 86
+      }
+    },
+    "collective_learning_depth": {
+      "type": "score",
+      "krippendorff_alpha_all_models": 0.1794,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.6566,
+          "cohens_kappa": 0.4146
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.6061,
+          "cohens_kappa": 0.3207
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.6566,
+          "cohens_kappa": 0.4348
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.5354,
+          "cohens_kappa": 0.1741
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.6263,
+          "cohens_kappa": 0.3779
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.2929,
+          "cohens_kappa": 0.0583
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.4848,
+          "cohens_kappa": 0.1571
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.6869,
+          "cohens_kappa": 0.4317
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.6768,
+          "cohens_kappa": 0.4497
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.5556,
+          "cohens_kappa": 0.12
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.5859,
+          "cohens_kappa": 0.2673
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.2323,
+          "cohens_kappa": 0.0016
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.4646,
+          "cohens_kappa": 0.073
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.6465,
+          "cohens_kappa": 0.3798
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.4444,
+          "cohens_kappa": 0.0071
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.4141,
+          "cohens_kappa": 0.0291
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.1616,
+          "cohens_kappa": -0.0248
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.3434,
+          "cohens_kappa": -0.0457
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.4646,
+          "cohens_kappa": 0.0838
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.5354,
+          "cohens_kappa": 0.2484
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.202,
+          "cohens_kappa": -0.0257
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.4242,
+          "cohens_kappa": 0.092
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.7475,
+          "cohens_kappa": 0.438
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.4444,
+          "cohens_kappa": 0.1754
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.7273,
+          "cohens_kappa": 0.3804
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.4545,
+          "cohens_kappa": 0.1846
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.7071,
+          "cohens_kappa": 0.426
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.4747,
+          "cohens_kappa": 0.1723
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 88,
+        "primary_vs_consensus_accuracy": 0.6705,
+        "primary_vs_consensus_kappa": 0.4093,
+        "primary_mean_conf_when_judges_agree": 0.5127,
+        "primary_mean_conf_when_judges_disagree": 0.4965,
+        "n_judges_unanimous": 3,
+        "n_judges_disagree": 96
+      }
+    },
+    "relies_on_visual_media": {
+      "type": "noul",
+      "krippendorff_alpha_all_models": 0.5295,
+      "pairwise": {
+        "gemini-decision-1__vs__gpt-6-luna": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.645
+        },
+        "gemini-decision-1__vs__jev-latest": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.6673
+        },
+        "gemini-decision-1__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.8182,
+          "cohens_kappa": 0.6324
+        },
+        "gemini-decision-1__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.6061,
+          "cohens_kappa": 0.317
+        },
+        "gemini-decision-1__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.6162,
+          "cohens_kappa": 0.3304
+        },
+        "gemini-decision-1__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.6263,
+          "cohens_kappa": 0.3439
+        },
+        "gemini-decision-1__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8283,
+          "cohens_kappa": 0.6344
+        },
+        "gpt-6-luna__vs__jev-latest": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.7293
+        },
+        "gpt-6-luna__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.8081,
+          "cohens_kappa": 0.6113
+        },
+        "gpt-6-luna__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.5758,
+          "cohens_kappa": 0.2809
+        },
+        "gpt-6-luna__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.5859,
+          "cohens_kappa": 0.293
+        },
+        "gpt-6-luna__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.596,
+          "cohens_kappa": 0.3053
+        },
+        "gpt-6-luna__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.739
+        },
+        "jev-latest__vs__gemini-4-hydrogen": {
+          "exact_agreement": 0.8485,
+          "cohens_kappa": 0.6946
+        },
+        "jev-latest__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.6566,
+          "cohens_kappa": 0.381
+        },
+        "jev-latest__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.6667,
+          "cohens_kappa": 0.3965
+        },
+        "jev-latest__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.6768,
+          "cohens_kappa": 0.412
+        },
+        "jev-latest__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8788,
+          "cohens_kappa": 0.7466
+        },
+        "gemini-4-hydrogen__vs__gemini-3.5-flash-lite": {
+          "exact_agreement": 0.7677,
+          "cohens_kappa": 0.5414
+        },
+        "gemini-4-hydrogen__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.7778,
+          "cohens_kappa": 0.5611
+        },
+        "gemini-4-hydrogen__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.7879,
+          "cohens_kappa": 0.5808
+        },
+        "gemini-4-hydrogen__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.8889,
+          "cohens_kappa": 0.7766
+        },
+        "gemini-3.5-flash-lite__vs__gemini-3.1-flash-lite": {
+          "exact_agreement": 0.9697,
+          "cohens_kappa": 0.9261
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9192,
+          "cohens_kappa": 0.805
+        },
+        "gemini-3.5-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.697,
+          "cohens_kappa": 0.436
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-26b-a4b-it": {
+          "exact_agreement": 0.9293,
+          "cohens_kappa": 0.831
+        },
+        "gemini-3.1-flash-lite__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.7071,
+          "cohens_kappa": 0.453
+        },
+        "gemma-4-26b-a4b-it__vs__gemma-4-31b-it": {
+          "exact_agreement": 0.7172,
+          "cohens_kappa": 0.4702
+        }
+      },
+      "consensus_benchmark": {
+        "n_majority_consensus": 99,
+        "primary_vs_consensus_accuracy": 0.7879,
+        "primary_vs_consensus_kappa": 0.5803,
+        "brier_score": 0.1327,
+        "ece": 0.19,
+        "primary_mean_conf_when_judges_agree": 0.8754,
+        "primary_mean_conf_when_judges_disagree": 0.7754,
+        "n_judges_unanimous": 52,
+        "n_judges_disagree": 47
+      }
+    }
+  }
+}
