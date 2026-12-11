@@ -16,6 +16,14 @@ authors:
     given-names: Devan
     orcid: "https://orcid.org/0009-0009-4905-7976"
 version: 1.0.0
+doi: 10.5281/zenodo.25079114
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25079114
+    description: Concept DOI, always resolves to the latest version
+  - type: doi
+    value: 10.5281/zenodo.25079115
+    description: Version 1.0.0
 date-released: "2026-12-11"
 license: CC-BY-4.0
 repository-code: "https://github.com/devanwaltonai-blip/grok-didactic-contracts-2026"

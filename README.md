@@ -1,6 +1,7 @@
 # Four Tines, Three Handles: Public Algorithmic Didactic Contracts Dataset (`@grok` on X, 2026)
 
 [![Interactive Dataset Website](https://img.shields.io/badge/Interactive_Website-GitHub_Pages-1F4E79?style=for-the-badge)](https://devanwaltonai-blip.github.io/grok-didactic-contracts-2026/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25079114.svg)](https://doi.org/10.5281/zenodo.25079114)
 [![Dataset License: CC BY 4.0](https://img.shields.io/badge/Dataset-CC_BY_4.0-2A6FB8?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-47515F?style=for-the-badge)](LICENSE)
 
@@ -93,7 +94,7 @@ pytest -v             # Runs offline unit test suite (8/8 passing)
 
 If you use the data, codebook, or code, please cite the dataset:
 
-> Walton, D. (2026). *Four Tines, Three Handles: Public Algorithmic Didactic Contracts Dataset (@grok on X, 2026)* (Version 1.0.0) [Data set]. https://github.com/devanwaltonai-blip/grok-didactic-contracts-2026
+> Walton, D. (2026). *Four Tines, Three Handles: Public Algorithmic Didactic Contracts Dataset (@grok on X, 2026)* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25079114
 
 ```bibtex
 @dataset{walton_2026_four_tines,
@@ -102,11 +103,13 @@ If you use the data, codebook, or code, please cite the dataset:
                Contracts Dataset (@grok on X, 2026)},
   year      = {2026},
   version   = {1.0.0},
-  url       = {https://github.com/devanwaltonai-blip/grok-didactic-contracts-2026}
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25079114},
+  url       = {https://doi.org/10.5281/zenodo.25079114}
 }
 ```
 
-Author: Devan Walton ([ORCID 0009-0009-4905-7976](https://orcid.org/0009-0009-4905-7976)). GitHub's "Cite this repository" button reads the same information from [`CITATION.cff`](CITATION.cff).
+Author: Devan Walton ([ORCID 0009-0009-4905-7976](https://orcid.org/0009-0009-4905-7976)). The DOI `10.5281/zenodo.25079114` always resolves to the latest archived version; to cite version 1.0.0 exactly, use `10.5281/zenodo.25079115`. GitHub's "Cite this repository" button reads the same information from [`CITATION.cff`](CITATION.cff).
 
 ## License
 
