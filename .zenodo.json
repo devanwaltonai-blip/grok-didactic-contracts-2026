@@ -1,0 +1,32 @@
+{
+  "title": "Four Tines, Three Handles: Public Algorithmic Didactic Contracts Dataset (@grok on X, 2026)",
+  "upload_type": "dataset",
+  "description": "<p>An open, de-identified dataset of 1,743 public conversations from all twelve months of 2026 in which people on X asked the @grok chatbot to explain or fact-check something (33,564 posts).</p><p>1,627 threads are labeled by three independent AI classifier models (Google, OpenAI, TypeSafe) for whether the bot's answer broke down, how it broke down, and how the crowd responded. 2,459 individual replies in 200 threads are labeled for Epistemic Network Analysis and Markov sequence modeling. The release also includes the codebook, an eight-model benchmark panel, the coding harness, and reproducible figure scripts.</p><p>The public files contain no post text and no usernames; post IDs and reply structure are kept so that posts still public can be looked up again. Labels are machine consensus, not human gold-standard coding.</p><p>Interactive overview: <a href=\"https://devanwaltonai-blip.github.io/grok-didactic-contracts-2026/\">https://devanwaltonai-blip.github.io/grok-didactic-contracts-2026/</a></p><p>Licenses: dataset annotations, figures, and documentation are CC BY 4.0; code and codebooks are MIT.</p>",
+  "creators": [
+    {
+      "name": "Walton, Devan",
+      "orcid": "0009-0009-4905-7976"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "didactic contract",
+    "learning sciences",
+    "computer-supported collaborative learning",
+    "large language models",
+    "Grok",
+    "epistemic network analysis",
+    "sycophancy",
+    "automated qualitative coding",
+    "social media"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://devanwaltonai-blip.github.io/grok-didactic-contracts-2026/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

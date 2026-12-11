@@ -1,19 +1,23 @@
-# 🍴 Four Tines, Three Handles: Public Algorithmic Didactic Contracts Dataset (`@grok` on X, 2026)
+# Four Tines, Three Handles: Public Algorithmic Didactic Contracts Dataset (`@grok` on X, 2026)
 
-[![Interactive Dataset Website](https://img.shields.io/badge/Interactive_Website-GitHub_Pages-0F4D92?style=for-the-badge)](https://devanwaltonai-blip.github.io/grok-didactic-contracts-2026/)
-[![Dataset License: CC BY 4.0](https://img.shields.io/badge/Dataset-CC_BY_4.0-2B7A4B?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
-[![Code License: MIT](https://img.shields.io/badge/Code-MIT-EAB308?style=for-the-badge)](LICENSE)
+[![Interactive Dataset Website](https://img.shields.io/badge/Interactive_Website-GitHub_Pages-1F4E79?style=for-the-badge)](https://devanwaltonai-blip.github.io/grok-didactic-contracts-2026/)
+[![Dataset License: CC BY 4.0](https://img.shields.io/badge/Dataset-CC_BY_4.0-2A6FB8?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
+[![Code License: MIT](https://img.shields.io/badge/Code-MIT-47515F?style=for-the-badge)](LICENSE)
 
-> **Explore the interactive dataset portal, case-study replays, live filterable thread browser, and 6 research recipes:**
-> 👉 **[https://devanwaltonai-blip.github.io/grok-didactic-contracts-2026/](https://devanwaltonai-blip.github.io/grok-didactic-contracts-2026/)**
+> **Start with the interactive site.** It explains the findings in plain language, lets you step through real threads, and has a filterable sample of the data:
+> **[https://devanwaltonai-blip.github.io/grok-didactic-contracts-2026/](https://devanwaltonai-blip.github.io/grok-didactic-contracts-2026/)**
 
 ---
 
 ## Overview
 
-When X users summon `@grok` inside a public reply tree, human–AI dialogue unfolds in front of ratified overhearers who can audit the answer, supply counter-evidence, or turn a bot hallucination into ironic spectacle. This repository releases the de-identified full-year 2026 dataset, deductive codebook, multi-vendor calibrated coding harness, Epistemic Network Analysis (ENA) & Markov turn corpus, and reproducible figure scripts accompanying:
+**In plain words.** On X, anyone can reply to a post with "@grok is this true?" and the chatbot answers in front of everyone. Bystanders can accept the answer, check it, argue with it, or laugh at it. We collected 1,743 of these public conversations from across 2026 and labeled what the bot did and how the crowd reacted. About half the time the bot's answer broke down in some noticeable way (most often a made-up fact or a misread image), and this dataset records what people did next.
+
+**In research terms.** When X users summon `@grok` inside a public reply tree, human–AI dialogue unfolds in front of ratified overhearers who can audit the answer, supply counter-evidence, or turn a bot hallucination into ironic spectacle. This repository releases the de-identified full-year 2026 dataset, deductive codebook, multi-vendor calibrated coding harness, Epistemic Network Analysis (ENA) & Markov turn corpus, and reproducible figure scripts accompanying:
 
 > ***Four Tines, Three Handles: Public Algorithmic Didactic Contracts, Refractory Arbiters, and Collective Epistemic Repair Around `@grok` on X***
+
+The site's glossary maps each plain-language phrase to the research term used in the paper and data files (for example, "breakdown" = contract breach, "pressuring the bot" = Topaze nudging).
 
 ![Domain Stratification and Anti-Topaze Refractory Arbiter](figures/pub/fig1_domain_and_anti_topaze.png)
 
@@ -80,21 +84,31 @@ pytest -v             # Runs offline unit test suite (8/8 passing)
 ├── src/grok_didactic/      # Modular Python harvesting, Decisions API, multi-model, and ENA package
 ├── scripts/                # Statistical analysis, ENA/Markov, export, and figure generation scripts
 ├── tests/                  # Offline unit test suite
+├── CITATION.cff            # Citation metadata (author, ORCID, version)
 ├── .env.example            # Safe placeholder environment variables
 └── LICENSE                 # MIT (code) + CC BY 4.0 (dataset annotations & docs)
 ```
 
-## Citation & License
+## How to Cite
+
+If you use the data, codebook, or code, please cite the dataset:
+
+> Walton, D. (2026). *Four Tines, Three Handles: Public Algorithmic Didactic Contracts Dataset (@grok on X, 2026)* (Version 1.0.0) [Data set]. https://github.com/devanwaltonai-blip/grok-didactic-contracts-2026
+
+```bibtex
+@dataset{walton_2026_four_tines,
+  author    = {Walton, Devan},
+  title     = {Four Tines, Three Handles: Public Algorithmic Didactic
+               Contracts Dataset (@grok on X, 2026)},
+  year      = {2026},
+  version   = {1.0.0},
+  url       = {https://github.com/devanwaltonai-blip/grok-didactic-contracts-2026}
+}
+```
+
+Author: Devan Walton ([ORCID 0009-0009-4905-7976](https://orcid.org/0009-0009-4905-7976)). GitHub's "Cite this repository" button reads the same information from [`CITATION.cff`](CITATION.cff).
+
+## License
 
 - **Code, Codebooks & Scripts:** MIT License
 - **Derived Dataset Annotations, Figures & Documentation:** CC BY 4.0
-
-```bibtex
-@misc{four_tines_three_handles_2026,
-  title  = {Four Tines, Three Handles: Public Algorithmic Didactic Contracts,
-            Refractory Arbiters, and Collective Epistemic Repair Around @grok on X},
-  year   = {2026},
-  note   = {Dataset, Codebook v2.0, ENA/Markov Turns, and 8-Model Calibrated Benchmark},
-  url    = {https://github.com/devanwaltonai-blip/grok-didactic-contracts-2026}
-}
-```
